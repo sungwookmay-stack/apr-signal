@@ -32,6 +32,8 @@ class OfficialHoldingsHistory(unittest.TestCase):
         seed=json.loads(source.read_text())
         # Keep the test's dated fixture independent of later issuer seed refreshes.
         seed['apr_holdings_history']=[r for r in seed['apr_holdings_history'] if r['as_of'] in ('2026-11-17','2026-11-18')]
+        seed['holdings_as_of']='2026-11-18'
+        seed['holdings']=[dict(seed['apr_holdings_history'][-1])]
         previous={'apr_holdings_history':[
             {**seed['apr_holdings_history'][0], 'as_of':'2026-11-16'},
         ]}

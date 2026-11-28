@@ -4,37 +4,238 @@
   "status": "NYSE Arca 거래 중 (운용사 공식 확인)",
   "trading_confirmed": true,
   "inception_date": "2026-11-12",
-  "verified_on": "2026-11-26",
+  "verified_on": "2026-11-28",
   "official_data_state": "dated_issuer_data",
   "official_metrics": {
     "nav_usd": {
-      "value": 27.75,
-      "as_of": "2026-11-25"
+      "as_of": "2026-11-27",
+      "value": 28.25
     },
     "closing_market_price_usd": {
-      "value": 27.89,
-      "as_of": "2026-11-25"
+      "as_of": "2026-11-27",
+      "value": 28.38
     }
   },
   "holdings_publication_state": "published",
   "holdings": [
-    {"ticker":"A090430","name":"AMOREPACIFIC CORP","weight_pct":9.13,"shares":229,"market_value_usd":23890.59},
-    {"ticker":"A214450","name":"PHARMARESEARCH CO LTD","weight_pct":8.02,"shares":102,"market_value_usd":20992.37},
-    {"ticker":"A161890","name":"KOLMAR KOREA CO LTD","weight_pct":7.22,"shares":217,"market_value_usd":18887.22},
-    {"ticker":"A278470","name":"APR CORP/KOREA","weight_pct":5.79,"shares":86,"market_value_usd":15157.16},
-    {"ticker":"A251970","name":"PUMTECH KOREA CO LTD","weight_pct":5.7,"shares":258,"market_value_usd":14906.15},
-    {"ticker":"A086450","name":"DONGKOOK PHARMACEUTICAL","weight_pct":5.32,"shares":736,"market_value_usd":13908.1},
-    {"ticker":"A145020","name":"HUGEL INC","weight_pct":5.2,"shares":88,"market_value_usd":13599.76},
-    {"ticker":"A192820","name":"COSMAX INC","weight_pct":4.8,"shares":59,"market_value_usd":12562.12},
-    {"ticker":"A051900","name":"LG H&H","weight_pct":4.25,"shares":59,"market_value_usd":11105.0},
-    {"ticker":"A241710","name":"COSMECCA KOREA CO LTD","weight_pct":4.17,"shares":139,"market_value_usd":10901.96}
+    {
+      "ticker": "A090430",
+      "name": "AMOREPACIFIC CORP",
+      "weight_pct": 8.63,
+      "shares": 3664,
+      "market_value_usd": 390180.47
+    },
+    {
+      "ticker": "A214450",
+      "name": "PHARMARESEARCH CO LTD",
+      "weight_pct": 7.51,
+      "shares": 1632,
+      "market_value_usd": 339656.99
+    },
+    {
+      "ticker": "A161890",
+      "name": "KOLMAR KOREA CO LTD",
+      "weight_pct": 7.41,
+      "shares": 3472,
+      "market_value_usd": 334966.33
+    },
+    {
+      "ticker": "A278470",
+      "name": "APR CORP/KOREA",
+      "weight_pct": 6.81,
+      "shares": 1376,
+      "market_value_usd": 307971.45
+    },
+    {
+      "ticker": "A251970",
+      "name": "PUMTECH KOREA CO LTD",
+      "weight_pct": 5.35,
+      "shares": 4128,
+      "market_value_usd": 241852.71
+    },
+    {
+      "ticker": "A086450",
+      "name": "DONGKOOK PHARMACEUTICAL",
+      "weight_pct": 4.95,
+      "shares": 11776,
+      "market_value_usd": 223525.31
+    },
+    {
+      "ticker": "A192820",
+      "name": "COSMAX INC",
+      "weight_pct": 4.92,
+      "shares": 944,
+      "market_value_usd": 222217.24
+    },
+    {
+      "ticker": "A145020",
+      "name": "HUGEL INC",
+      "weight_pct": 4.88,
+      "shares": 1408,
+      "market_value_usd": 220435.68
+    },
+    {
+      "ticker": "A241710",
+      "name": "COSMECCA KOREA CO LTD",
+      "weight_pct": 4.44,
+      "shares": 2224,
+      "market_value_usd": 200769.12
+    },
+    {
+      "ticker": "A048410",
+      "name": "HYUNDAI BIOSCIENCE CO LT",
+      "weight_pct": 4.28,
+      "shares": 36672,
+      "market_value_usd": 193479.3
+    },
+    {
+      "ticker": "A340570",
+      "name": "T&L CO LTD",
+      "weight_pct": 4.02,
+      "shares": 8128,
+      "market_value_usd": 181918.02
+    },
+    {
+      "ticker": "A086900",
+      "name": "MEDY-TOX INC",
+      "weight_pct": 3.98,
+      "shares": 3344,
+      "market_value_usd": 179676.12
+    },
+    {
+      "ticker": "A051900",
+      "name": "LG H&H",
+      "weight_pct": 3.94,
+      "shares": 944,
+      "market_value_usd": 178126.52
+    },
+    {
+      "ticker": "EOLS",
+      "name": "EVOLUS INC",
+      "weight_pct": 3.74,
+      "shares": 23552,
+      "market_value_usd": 168867.84
+    },
+    {
+      "ticker": "A018290",
+      "name": "VT CO LTD",
+      "weight_pct": 3.59,
+      "shares": 17600,
+      "market_value_usd": 162301.69
+    },
+    {
+      "ticker": "A257720",
+      "name": "SILICON2 CO LTD",
+      "weight_pct": 3.32,
+      "shares": 6640,
+      "market_value_usd": 150102.75
+    },
+    {
+      "ticker": "A214150",
+      "name": "CLASSYS INC",
+      "weight_pct": 3.15,
+      "shares": 8384,
+      "market_value_usd": 142223.82
+    },
+    {
+      "ticker": "A214370",
+      "name": "CAREGEN CO LTD",
+      "weight_pct": 3.08,
+      "shares": 6192,
+      "market_value_usd": 139049.88
+    },
+    {
+      "ticker": "A483650",
+      "name": "D'ALBA GLOBAL CO LTD",
+      "weight_pct": 3.06,
+      "shares": 1360,
+      "market_value_usd": 138220.68
+    },
+    {
+      "ticker": "A336570",
+      "name": "WON TECH CO LTD",
+      "weight_pct": 2.65,
+      "shares": 45360,
+      "market_value_usd": 119827.82
+    },
+    {
+      "ticker": "A003350",
+      "name": "HANKOOK COSMETICS MANUFA",
+      "weight_pct": 2.63,
+      "shares": 11056,
+      "market_value_usd": 118975
+    },
+    {
+      "ticker": "A439090",
+      "name": "MANYO CO LTD",
+      "weight_pct": 2.38,
+      "shares": 8336,
+      "market_value_usd": 107770.28
+    },
+    {
+      "ticker": "A092730",
+      "name": "NEOPHARM CO LTD",
+      "weight_pct": 0.52,
+      "shares": 1360,
+      "market_value_usd": 23375.56
+    },
+    {
+      "ticker": "A200670",
+      "name": "HUMEDIX CO LTD",
+      "weight_pct": 0.47,
+      "shares": 1264,
+      "market_value_usd": 21205.99
+    },
+    {
+      "ticker": "A078520",
+      "name": "ABLE C&C",
+      "weight_pct": 0.44,
+      "shares": 2976,
+      "market_value_usd": 19904.5
+    }
   ],
   "apr_holdings_history": [
-    {"as_of":"2026-11-17","ticker":"A278470","name":"APR CORP/KOREA","weight_pct":5.89,"shares":86,"market_value_usd":14844.21},
-    {"as_of":"2026-11-18","ticker":"A278470","name":"APR CORP/KOREA","weight_pct":5.89,"shares":86,"market_value_usd":15159.58},
-    {"ticker":"A278470","name":"APR CORP/KOREA","weight_pct":5.82,"shares":86,"market_value_usd":15743.74,"as_of":"2026-11-19"},
-    {"ticker":"A278470","name":"APR CORP/KOREA","weight_pct":5.79,"shares":86,"market_value_usd":15157.16,"as_of":"2026-11-20"}
+    {
+      "as_of": "2026-11-17",
+      "ticker": "A278470",
+      "name": "APR CORP/KOREA",
+      "weight_pct": 5.89,
+      "shares": 86,
+      "market_value_usd": 14844.21
+    },
+    {
+      "as_of": "2026-11-18",
+      "ticker": "A278470",
+      "name": "APR CORP/KOREA",
+      "weight_pct": 5.89,
+      "shares": 86,
+      "market_value_usd": 15159.58
+    },
+    {
+      "ticker": "A278470",
+      "name": "APR CORP/KOREA",
+      "weight_pct": 5.82,
+      "shares": 86,
+      "market_value_usd": 15743.74,
+      "as_of": "2026-11-19"
+    },
+    {
+      "ticker": "A278470",
+      "name": "APR CORP/KOREA",
+      "weight_pct": 5.79,
+      "shares": 86,
+      "market_value_usd": 15157.16,
+      "as_of": "2026-11-20"
+    },
+    {
+      "ticker": "A278470",
+      "name": "APR CORP/KOREA",
+      "weight_pct": 6.81,
+      "shares": 1376,
+      "market_value_usd": 307971.45,
+      "as_of": "2026-11-27"
+    }
   ],
-  "holdings_as_of": "2026-11-20",
-  "holdings_scope": "issuer_top_10"
+  "holdings_as_of": "2026-11-27",
+  "holdings_scope": "issuer_full_25"
 }

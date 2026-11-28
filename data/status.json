@@ -24,7 +24,6 @@
     "external_weeks": 5
   },
   "errors": [
-    "KBTY 운용사 확인: HTTP Error 403: Forbidden",
     "뉴스 일본·중동 스킨부스터: HTTP Error 429: Too Many Requests"
   ],
   "data_policy": "모든 실측은 출처와 기준일 표시. 실패 시 이전값 유지·오류 표시.",
