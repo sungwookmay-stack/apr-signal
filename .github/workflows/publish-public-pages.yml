@@ -1,0 +1,47 @@
+name: APR SIGNAL - publish public dashboard
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'public-site/**'
+      - '.github/workflows/publish-public-pages.yml'
+  schedule:
+    # 09:20 and 01:20 KST, after existing collectors; no provider calls.
+    - cron: '20 0,16 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: apr-public-pages
+  cancel-in-progress: false
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build and validate public-only artifact
+        run: node public-site/build.mjs . _site "${GITHUB_SHA}"
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+  publish:
+    needs: package
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy validated public dashboard
+        id: deployment
+        uses: actions/deploy-pages@v4

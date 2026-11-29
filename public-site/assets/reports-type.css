@@ -1,0 +1,32 @@
+/* Keep larger type local to the research tab. Use the device's text preferences. */
+#reports { font-size: 1rem; line-height: 1.65; }
+#reports .intro h1 { font-size: clamp(1.875rem, 5vw, 2.625rem); line-height: 1.2; }
+#reports .intro .lead { font-size: 1rem; line-height: 1.65; }
+#reports .section-title h2 { font-size: clamp(1.25rem, 3vw, 1.5rem); line-height: 1.35; }
+#reports .section-split h3 { font-size: 1.125rem; line-height: 1.4; }
+#reports .subtle, #reports .under-note, #reports .section-title span {
+  font-size: .875rem; line-height: 1.65;
+}
+#reports p { overflow-wrap: anywhere; }
+#reports .panel.padded > p:not(.under-note),
+#reports .panel.padded > summary { font-size: 1rem; line-height: 1.65; }
+#reports .panel.padded > summary { padding-block: .2rem; }
+#reports .table-wrap { max-width: 100%; min-width: 0; overflow-x: auto; }
+#reports .fin-matrix { font-size: .9375rem; min-width: 36rem; }
+#reports .fin-matrix th, #reports .fin-matrix td { padding: .65rem .75rem; line-height: 1.5; }
+#reports .fin-matrix td:nth-child(3) { white-space: normal; overflow-wrap: anywhere; text-align: left; min-width: 11rem; }
+#reports .fin-matrix small { font-size: .875rem; }
+#reports #report-matrix { min-width: 25rem; }
+#reports #report-matrix td:nth-child(3) { text-align: right; white-space: nowrap; min-width: auto; }
+#reports .controls label, #reports .metric small { font-size: .875rem; line-height: 1.5; }
+#reports .controls .input { font-size: 1rem; line-height: 1.4; min-height: 2.75rem; }
+#reports .metric b { font-size: clamp(1.25rem, 4vw, 1.75rem); line-height: 1.3; overflow-wrap: anywhere; }
+@media (max-width: 600px) {
+  #reports .intro .lead, #reports .panel.padded > p:not(.under-note) { font-size: 1.0625rem; }
+  #reports .fin-matrix { font-size: 1rem; }
+  #report-value-form .controls {
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: .5rem .75rem; align-items: center;
+  }
+  #report-value-form .controls .input { width: 100%; min-width: 0; box-sizing: border-box; }
+}

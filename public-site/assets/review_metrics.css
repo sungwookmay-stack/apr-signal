@@ -1,0 +1,17 @@
+.review-panel{margin-block:1rem 1.25rem;scroll-margin-top:7rem}
+.review-panel h2{margin:0;font-size:1.25rem;overflow-wrap:anywhere}
+.review-panel .eyebrow{margin-bottom:.3rem}
+.review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.65rem;margin-block:.8rem}
+.review-card{border:1px solid #879a9360;border-radius:10px;padding:.75rem;min-width:0;overflow-wrap:anywhere}
+.review-card h3{font-size:1rem;margin:0 0 .35rem}
+.review-card p{margin:.3rem 0;font-size:.875rem}
+.review-card b{font-size:1.125rem;font-variant-numeric:tabular-nums}
+.review-card .review-data{color:inherit}
+.review-card .review-wrap{display:flex;flex-wrap:wrap;gap:.2rem .7rem}
+.review-detail{border-top:1px solid #879a9360;padding-top:.65rem}
+.review-detail summary{cursor:pointer;font-weight:600;font-size:.925rem}
+.review-detail .controls{padding-block:.6rem}
+.review-detail #apr-review-product{max-width:100%}
+.review-ledger{display:grid;gap:.35rem;margin-block:.4rem;font-size:.875rem}
+.review-ledger-row{display:flex;flex-wrap:wrap;gap:.25rem .8rem;padding:.42rem .2rem;border-bottom:1px solid #879a9340}
+.review-ledger-row time{min-width:6rem;font-weight:600}

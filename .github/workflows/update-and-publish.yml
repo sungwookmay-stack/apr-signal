@@ -3,6 +3,9 @@ name: APR SIGNAL - data refresh for private site
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'public-site/**'
+      - '.github/workflows/publish-public-pages.yml'
   schedule:
     # 07:30 Korea time (KST, UTC+9) = 22:30 UTC on the preceding date; daily. Cron execution may be delayed.
     - cron: '30 22 * * *'
@@ -117,7 +120,7 @@ jobs:
           PY_CHECK
           python scripts/store_snapshots.py
   build:
-    if: github.event_name != 'push' || (!contains(github.event.head_commit.message, '[trends-only-now]') && !contains(github.event.head_commit.message, '[kbty-dart-now]') && !contains(github.event.head_commit.message, '[fx-only-now]') && !contains(github.event.head_commit.message, '[customs-regional-expand]'))
+    if: github.event_name != 'push' || (!contains(github.event.head_commit.message, '[public-pages-only]') && !contains(github.event.head_commit.message, '[trends-only-now]') && !contains(github.event.head_commit.message, '[kbty-dart-now]') && !contains(github.event.head_commit.message, '[fx-only-now]') && !contains(github.event.head_commit.message, '[customs-regional-expand]'))
     runs-on: ubuntu-latest
     steps:
       - name: Checkout

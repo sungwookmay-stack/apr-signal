@@ -1,0 +1,8 @@
+.caution-panel{margin-block:1rem 1.5rem}
+.caution-panel h2{font-size:1.25rem;margin:0}
+.caution-filter{display:flex;align-items:center;gap:.5rem .8rem;flex-wrap:wrap}
+.caution-filter label{font-size:.9rem;font-weight:600}
+.caution-pill{display:inline-block;border:1px solid;border-radius:99px;padding:.14rem .48rem;font-size:.82rem;margin-bottom:.4rem;font-weight:650}
+.caution-pill[data-kind=down]{color:#9a2c39;background:#fff1f3}
+.caution-pill[data-kind=hold]{color:#795009;background:#fff7df}
+.caution-pill[data-kind=ok]{color:#245d53;background:#edf8f2}
