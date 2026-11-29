@@ -12,7 +12,7 @@
     "stock_last": "2026-11-27",
     "usd_fx_last": "2026-11-27",
     "eur_fx_last": "2026-11-27",
-    "generated_at_utc": "2026-11-28T15:12:34+00:00",
+    "generated_at_utc": "2026-11-29T03:10:26+00:00",
     "coverage_start": "2025-06-02",
     "complete": true,
     "errors": [],
@@ -7129,13 +7129,13 @@
     "last_fetch_failed": false,
     "history_verified_this_run": 0,
     "history_backfill_errors": [],
-    "last_checked_at_utc": "2026-11-27T23:24:06+00:00",
+    "last_checked_at_utc": "2026-11-29T03:10:13+00:00",
     "last_fetch_errors": [],
     "unverified_months": [
       "2025-08",
       "2026-02"
     ],
-    "last_successful_check_utc": "2026-11-27T23:24:06+00:00",
+    "last_successful_check_utc": "2026-11-29T03:10:13+00:00",
     "verification_method": "official_release_web_content_review",
     "publication_date": "2026-11-16"
   }
