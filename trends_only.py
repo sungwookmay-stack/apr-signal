@@ -136,15 +136,27 @@ def run():
     old = demand['trends']
     incoming, _ = update_trends(client, config, old, force_today=True)
     rows, updated = validated(old, incoming, config, today)
-    print(json.dumps({'attempted_date_kst': today, 'updated_markets': {
-        cc: bounds(rr) for cc, rr in sorted(updated.items())}, 'retained_markets': [
-        m['code'] for m in markets if m['code'] not in updated],
-        'monthly_attempted_credits': client.stats.get('attempted_credits', 0)}, ensure_ascii=False))
+    now = dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
+    retained = [m['code'] for m in markets if m['code'] not in updated]
+    health = {
+        'checked_at_utc': now,
+        'attempted_date_kst': today,
+        'outcome': ('updated' if not retained else 'partial') if updated else 'no_new_validated_observations',
+        'updated_markets': {cc: bounds(rr) for cc, rr in sorted(updated.items())},
+        'retained_markets': retained,
+        # Counts only: provider error strings can contain request details.
+        'provider_error_count': len(client.errors),
+        'monthly_attempted_credits': client.stats.get('attempted_credits', 0),
+    }
+    print(json.dumps(health, ensure_ascii=False))
+    status['trends_collection_health'] = health
     if not updated:
-        print('No newer validated market series. Retaining prior observations and recording attempted credits.')
+        # Persist the actual attempt without changing the series or its publication date.
+        bootstrap.update(status=status)
+        dump(status_path, status)
+        write(bootstrap_path, PREFIX + json.dumps(bootstrap, ensure_ascii=False, separators=(',', ':')) + ';\n')
         result('no_new_observations')
         return
-    now = dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
     demand['trends'] = rows
     demand['updated_at'] = now
     demand['api_credits_used_this_month'] = client.stats['attempted_credits']
