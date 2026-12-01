@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T03:39:15+00:00",
+  "updated_at": "2026-12-01T11:07:50+00:00",
   "official_url": "https://www.gafunds.com/kbty/",
   "sec_url": "https://www.sec.gov/Archives/edgar/data/919160/000121390026113359/ea0306550-01_485bpos.htm",
   "fund": "Guinness Atkinson K-Beauty ETF",
@@ -10,13 +10,13 @@
   "holdings_count_intended": 25,
   "status": "NYSE Arca 거래 중 (운용사 공식 확인)",
   "launch_expected": null,
-  "latest_price_usd": 28.38,
-  "price_date": "2026-11-27",
+  "latest_price_usd": 29.04,
+  "price_date": "2026-11-30",
   "aum_usd": null,
   "nav_usd": 28.25,
-  "apr_weight_pct": 6.81,
-  "apr_shares": 1376,
-  "apr_holding_as_of": "2026-11-27",
+  "apr_weight_pct": 6.92,
+  "apr_shares": 1374,
+  "apr_holding_as_of": "2026-11-30",
   "price_history": [
     {
       "date": "2026-11-12",
@@ -72,238 +72,27 @@
       "date": "2026-11-27",
       "close_usd": 28.38,
       "source": "Guinness Atkinson 운용사 공식 종가"
+    },
+    {
+      "date": "2026-11-30",
+      "close_usd": 29.04,
+      "source": "Yahoo Finance 비공식 일별시세"
     }
   ],
   "aum_history": [],
   "holdings": [
     {
-      "ticker": "A090430",
-      "name": "AMOREPACIFIC CORP",
-      "weight_pct": 8.63,
-      "shares": 3664,
-      "market_value_usd": 390180.47,
-      "as_of": "2026-11-27",
-      "source_url": "https://www.gafunds.com/kbty/"
-    },
-    {
-      "ticker": "A214450",
-      "name": "PHARMARESEARCH CO LTD",
-      "weight_pct": 7.51,
-      "shares": 1632,
-      "market_value_usd": 339656.99,
-      "as_of": "2026-11-27",
-      "source_url": "https://www.gafunds.com/kbty/"
-    },
-    {
-      "ticker": "A161890",
-      "name": "KOLMAR KOREA CO LTD",
-      "weight_pct": 7.41,
-      "shares": 3472,
-      "market_value_usd": 334966.33,
-      "as_of": "2026-11-27",
-      "source_url": "https://www.gafunds.com/kbty/"
-    },
-    {
-      "ticker": "A251970",
-      "name": "PUMTECH KOREA CO LTD",
-      "weight_pct": 5.35,
-      "shares": 4128,
-      "market_value_usd": 241852.71,
-      "as_of": "2026-11-27",
-      "source_url": "https://www.gafunds.com/kbty/"
-    },
-    {
-      "ticker": "A086450",
-      "name": "DONGKOOK PHARMACEUTICAL",
-      "weight_pct": 4.95,
-      "shares": 11776,
-      "market_value_usd": 223525.31,
-      "as_of": "2026-11-27",
-      "source_url": "https://www.gafunds.com/kbty/"
-    },
-    {
-      "ticker": "A192820",
-      "name": "COSMAX INC",
-      "weight_pct": 4.92,
-      "shares": 944,
-      "market_value_usd": 222217.24,
-      "as_of": "2026-11-27",
-      "source_url": "https://www.gafunds.com/kbty/"
-    },
-    {
-      "ticker": "A145020",
-      "name": "HUGEL INC",
-      "weight_pct": 4.88,
-      "shares": 1408,
-      "market_value_usd": 220435.68,
-      "as_of": "2026-11-27",
-      "source_url": "https://www.gafunds.com/kbty/"
-    },
-    {
-      "ticker": "A241710",
-      "name": "COSMECCA KOREA CO LTD",
-      "weight_pct": 4.44,
-      "shares": 2224,
-      "market_value_usd": 200769.12,
-      "as_of": "2026-11-27",
-      "source_url": "https://www.gafunds.com/kbty/"
-    },
-    {
-      "ticker": "A048410",
-      "name": "HYUNDAI BIOSCIENCE CO LT",
-      "weight_pct": 4.28,
-      "shares": 36672,
-      "market_value_usd": 193479.3,
-      "as_of": "2026-11-27",
-      "source_url": "https://www.gafunds.com/kbty/"
-    },
-    {
-      "ticker": "A340570",
-      "name": "T&L CO LTD",
-      "weight_pct": 4.02,
-      "shares": 8128,
-      "market_value_usd": 181918.02,
-      "as_of": "2026-11-27",
-      "source_url": "https://www.gafunds.com/kbty/"
-    },
-    {
-      "ticker": "A086900",
-      "name": "MEDY-TOX INC",
-      "weight_pct": 3.98,
-      "shares": 3344,
-      "market_value_usd": 179676.12,
-      "as_of": "2026-11-27",
-      "source_url": "https://www.gafunds.com/kbty/"
-    },
-    {
-      "ticker": "A051900",
-      "name": "LG H&H",
-      "weight_pct": 3.94,
-      "shares": 944,
-      "market_value_usd": 178126.52,
-      "as_of": "2026-11-27",
-      "source_url": "https://www.gafunds.com/kbty/"
-    },
-    {
-      "ticker": "EOLS",
-      "name": "EVOLUS INC",
-      "weight_pct": 3.74,
-      "shares": 23552,
-      "market_value_usd": 168867.84,
-      "as_of": "2026-11-27",
-      "source_url": "https://www.gafunds.com/kbty/"
-    },
-    {
-      "ticker": "A018290",
-      "name": "VT CO LTD",
-      "weight_pct": 3.59,
-      "shares": 17600,
-      "market_value_usd": 162301.69,
-      "as_of": "2026-11-27",
-      "source_url": "https://www.gafunds.com/kbty/"
-    },
-    {
-      "ticker": "A257720",
-      "name": "SILICON2 CO LTD",
-      "weight_pct": 3.32,
-      "shares": 6640,
-      "market_value_usd": 150102.75,
-      "as_of": "2026-11-27",
-      "source_url": "https://www.gafunds.com/kbty/"
-    },
-    {
-      "ticker": "A214150",
-      "name": "CLASSYS INC",
-      "weight_pct": 3.15,
-      "shares": 8384,
-      "market_value_usd": 142223.82,
-      "as_of": "2026-11-27",
-      "source_url": "https://www.gafunds.com/kbty/"
-    },
-    {
-      "ticker": "A214370",
-      "name": "CAREGEN CO LTD",
-      "weight_pct": 3.08,
-      "shares": 6192,
-      "market_value_usd": 139049.88,
-      "as_of": "2026-11-27",
-      "source_url": "https://www.gafunds.com/kbty/"
-    },
-    {
-      "ticker": "A483650",
-      "name": "D'ALBA GLOBAL CO LTD",
-      "weight_pct": 3.06,
-      "shares": 1360,
-      "market_value_usd": 138220.68,
-      "as_of": "2026-11-27",
-      "source_url": "https://www.gafunds.com/kbty/"
-    },
-    {
-      "ticker": "A336570",
-      "name": "WON TECH CO LTD",
-      "weight_pct": 2.65,
-      "shares": 45360,
-      "market_value_usd": 119827.82,
-      "as_of": "2026-11-27",
-      "source_url": "https://www.gafunds.com/kbty/"
-    },
-    {
-      "ticker": "A003350",
-      "name": "HANKOOK COSMETICS MANUFA",
-      "weight_pct": 2.63,
-      "shares": 11056,
-      "market_value_usd": 118975,
-      "as_of": "2026-11-27",
-      "source_url": "https://www.gafunds.com/kbty/"
-    },
-    {
-      "ticker": "A439090",
-      "name": "MANYO CO LTD",
-      "weight_pct": 2.38,
-      "shares": 8336,
-      "market_value_usd": 107770.28,
-      "as_of": "2026-11-27",
-      "source_url": "https://www.gafunds.com/kbty/"
-    },
-    {
-      "ticker": "A092730",
-      "name": "NEOPHARM CO LTD",
-      "weight_pct": 0.52,
-      "shares": 1360,
-      "market_value_usd": 23375.56,
-      "as_of": "2026-11-27",
-      "source_url": "https://www.gafunds.com/kbty/"
-    },
-    {
-      "ticker": "A200670",
-      "name": "HUMEDIX CO LTD",
-      "weight_pct": 0.47,
-      "shares": 1264,
-      "market_value_usd": 21205.99,
-      "as_of": "2026-11-27",
-      "source_url": "https://www.gafunds.com/kbty/"
-    },
-    {
-      "ticker": "A078520",
-      "name": "ABLE C&C",
-      "weight_pct": 0.44,
-      "shares": 2976,
-      "market_value_usd": 19904.5,
-      "as_of": "2026-11-27",
-      "source_url": "https://www.gafunds.com/kbty/"
-    },
-    {
       "ticker": "A278470",
       "name": "APR CORP/KOREA",
-      "weight_pct": 6.81,
-      "shares": 1376,
-      "market_value_usd": 307971.45,
-      "as_of": "2026-11-27",
+      "weight_pct": 6.92,
+      "shares": 1374,
+      "market_value_usd": 317846.71,
+      "as_of": "2026-11-30",
       "source_url": "https://www.gafunds.com/kbty/"
     }
   ],
   "errors": [],
-  "official_checked_at": "2026-11-30T03:39:15+00:00",
+  "official_checked_at": "2026-12-01T11:07:50+00:00",
   "official_data_state": "dated_issuer_data",
   "holdings_publication_state": "published",
   "launch_expected_date": null,
@@ -319,10 +108,10 @@
   },
   "trading_confirmed": true,
   "inception_date": "2026-11-12",
-  "price_source": "Guinness Atkinson 운용사 공식 종가",
+  "price_source": "Yahoo Finance 비공식 일별시세",
   "issuer_verified_on": "2026-11-28",
   "nav_as_of": "2026-11-27",
-  "holdings_scope": "issuer_full_25",
+  "holdings_scope": "issuer_apr_only",
   "apr_holdings_history": [
     {
       "as_of": "2026-11-17",
@@ -395,8 +184,17 @@
       "market_value_usd": 307971.45,
       "as_of": "2026-11-27",
       "source_url": "https://www.gafunds.com/kbty/"
+    },
+    {
+      "ticker": "A278470",
+      "name": "APR CORP/KOREA",
+      "weight_pct": 6.92,
+      "shares": 1374,
+      "market_value_usd": 317846.71,
+      "as_of": "2026-11-30",
+      "source_url": "https://www.gafunds.com/kbty/"
     }
   ],
-  "apr_market_value_usd": 307971.45,
-  "source_note": "가격: Guinness Atkinson 운용사 공식 종가. NAV: 운용사 공식 순자산가치. APR 비중·보유주식수: 운용사 날짜별 보유 내역. AUM: 확인 자료 없음. 미확인 항목은 표시하지 않음."
+  "apr_market_value_usd": 317846.71,
+  "source_note": "가격: Yahoo Finance 비공식 일별시세. NAV: 운용사 공식 순자산가치. APR 비중·보유주식수: 운용사 날짜별 보유 내역. AUM: 확인 자료 없음. 미확인 항목은 표시하지 않음."
 }

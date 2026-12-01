@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T03:39:15+00:00",
+  "updated_at": "2026-12-01T11:07:50+00:00",
   "countries": [
     {
       "code": "US",
@@ -129251,6 +129251,6 @@
   "watchlist": [],
   "retail": [],
   "api_mode": "free_api_sh",
-  "api_credits_used_this_month": 248,
+  "api_credits_used_this_month": 0,
   "note": "BSR=카테고리 내 판매 순위이지 판매량이 아님. Google Trends=국가·기간·검색 그룹 내 상대지수(0~100)."
 }
