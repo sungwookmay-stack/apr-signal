@@ -3,8 +3,8 @@
   "stock_code": "278470",
   "corp_code": "01190568",
   "unit": "shares; %",
-  "checked_at_utc": "2026-12-02T17:46:01+00:00",
-  "last_successful_check_utc": "2026-12-02T17:46:01+00:00",
+  "checked_at_utc": "2026-12-03T21:45:18+00:00",
+  "last_successful_check_utc": "2026-12-03T21:45:18+00:00",
   "status": "정상 조회",
   "ready": true,
   "endpoint_status": {
@@ -12,6 +12,21 @@
     "elestock": "정상 조회"
   },
   "filings": [
+    {
+      "type": "majorstock",
+      "type_label": "대량보유(5% 등) 보고",
+      "date": "2026-12-03",
+      "reporter": "BlackRockFundAdvisors",
+      "receipt_no": "20261203000458",
+      "shares_reported": 1882455,
+      "shares_change_reported": 1882455,
+      "ownership_pct": 5.03,
+      "ownership_pct_change": 5.03,
+      "reason": "신규보고의무 발생",
+      "report_type": "약식",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000458",
+      "provenance": "OpenDART public ownership disclosure; reporter-level observation"
+    },
     {
       "type": "elestock",
       "type_label": "임원·주요주주 소유 보고",
@@ -403,8 +418,8 @@
       "provenance": "OpenDART public ownership disclosure; reporter-level observation"
     }
   ],
-  "count": 26,
-  "new_disclosures": 0,
+  "count": 27,
+  "new_disclosures": 1,
   "notes": [
     "대량보유 보고와 임원·주요주주 소유보고는 보고 대상·기준이 달라 서로 합산하면 안 됩니다.",
     "공시상 보유주식 및 지분율은 보고자별 시점 자료이며, 증감이 모두 장내 매수·매도라는 의미가 아닙니다.",

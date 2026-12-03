@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T17:45:27+00:00",
+  "updated_at": "2026-12-03T21:43:29+00:00",
   "official_url": "https://www.gafunds.com/kbty/",
   "sec_url": "https://www.sec.gov/Archives/edgar/data/919160/000121390026113359/ea0306550-01_485bpos.htm",
   "fund": "Guinness Atkinson K-Beauty ETF",
@@ -10,13 +10,13 @@
   "holdings_count_intended": 25,
   "status": "NYSE Arca 거래 중 (운용사 공식 확인)",
   "launch_expected": null,
-  "latest_price_usd": 29.365,
-  "price_date": "2026-12-02",
+  "latest_price_usd": 29.43,
+  "price_date": "2026-12-03",
   "aum_usd": null,
   "nav_usd": 28.25,
-  "apr_weight_pct": 7.4,
+  "apr_weight_pct": 7.24,
   "apr_shares": 1374,
-  "apr_holding_as_of": "2026-12-01",
+  "apr_holding_as_of": "2026-12-02",
   "price_history": [
     {
       "date": "2026-11-12",
@@ -85,7 +85,12 @@
     },
     {
       "date": "2026-12-02",
-      "close_usd": 29.365,
+      "close_usd": 29.51,
+      "source": "Yahoo Finance 비공식 일별시세"
+    },
+    {
+      "date": "2026-12-03",
+      "close_usd": 29.43,
       "source": "Yahoo Finance 비공식 일별시세"
     }
   ],
@@ -94,15 +99,15 @@
     {
       "ticker": "A278470",
       "name": "APR CORP/KOREA",
-      "weight_pct": 7.4,
+      "weight_pct": 7.24,
       "shares": 1374,
-      "market_value_usd": 339547.26,
-      "as_of": "2026-12-01",
+      "market_value_usd": 338811.55,
+      "as_of": "2026-12-02",
       "source_url": "https://www.gafunds.com/kbty/"
     }
   ],
   "errors": [],
-  "official_checked_at": "2026-12-02T17:45:27+00:00",
+  "official_checked_at": "2026-12-03T21:43:29+00:00",
   "official_data_state": "dated_issuer_data",
   "holdings_publication_state": "published",
   "launch_expected_date": null,
@@ -211,9 +216,18 @@
       "market_value_usd": 339547.26,
       "as_of": "2026-12-01",
       "source_url": "https://www.gafunds.com/kbty/"
+    },
+    {
+      "ticker": "A278470",
+      "name": "APR CORP/KOREA",
+      "weight_pct": 7.24,
+      "shares": 1374,
+      "market_value_usd": 338811.55,
+      "as_of": "2026-12-02",
+      "source_url": "https://www.gafunds.com/kbty/"
     }
   ],
   "holdings_scope": "issuer_apr_only",
-  "apr_market_value_usd": 339547.26,
+  "apr_market_value_usd": 338811.55,
   "source_note": "가격: Yahoo Finance 비공식 일별시세. NAV: 운용사 공식 순자산가치. APR 비중·보유주식수: 운용사 날짜별 보유 내역. AUM: 확인 자료 없음. 미확인 항목은 표시하지 않음."
 }
