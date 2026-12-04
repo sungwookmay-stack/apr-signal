@@ -20,6 +20,20 @@ DAYS = {0, 2, 4, 5, 6}  # Mon Wed Fri Sat Sun, KST
 MARKETS = {'US':'com','GB':'co.uk','DE':'de','FR':'fr','IT':'it','ES':'es',
            'CA':'ca','JP':'co.jp','AE':'ae','SA':'sa','EG':'eg','BR':'com.br'}
 ENDPOINT = 'https://data.decodo.com/v1/scrape'
+RECOVERY_SCHEDULES = {'37 22 * * *': (7, 37), '47 23 * * *': (8, 47)}
+
+def recovery_mode(env):
+    return (env.get('GITHUB_EVENT_NAME') == 'schedule' and env.get('GITHUB_EVENT_SCHEDULE') in RECOVERY_SCHEDULES
+            or env.get('GITHUB_EVENT_NAME') == 'workflow_dispatch' and bool(env.get('APR_TOP50_RECOVERY_DATE')))
+
+def recovery_cap(env, month):
+    # Operator grants an explicit dated allocation from confirmed free provider credits.
+    # This is an allocation, not a claim of a provider balance API.
+    match = re.fullmatch(r'(\d{4}-\d{2}):([1-9][0-9]{0,2})', env.get('DECODO_VERIFIED_FREE_ALLOCATION',''))
+    if not match or match[1] != month:
+        return None
+    return min(MONTHLY_ATTEMPT_CAP, int(match[2]))
+
 MONTHLY_ATTEMPT_CAP = 300  # 12 countries x at most 23 selected days = 276
 
 
@@ -42,13 +56,17 @@ def eligibility(env, now, morning_cron):
     if (env.get('GITHUB_EVENT_NAME') == 'push' and
             env.get('DECODO_INITIAL_RUN') in ('initial-20261112','uae-recheck-20261112')):
         return None if now.astimezone(KST).date().isoformat() == '2026-11-12' else 'initial_run_expired'
-    if (env.get('GITHUB_EVENT_NAME') != 'schedule' or
-            env.get('GITHUB_EVENT_SCHEDULE') != morning_cron):
-        return 'not_morning_schedule'
-    if env.get('GITHUB_RUN_ATTEMPT') != '1':
-        return 'rerun_blocked'
     local = now.astimezone(KST)
     start = (7, 30)
+    if recovery_mode(env):
+        if env.get('GITHUB_EVENT_NAME') == 'workflow_dispatch':
+            if env.get('APR_TOP50_RECOVERY_DATE') != local.date().isoformat():
+                return 'recovery_date_not_today'
+        else:
+            start = RECOVERY_SCHEDULES[env['GITHUB_EVENT_SCHEDULE']]
+    elif (env.get('GITHUB_EVENT_NAME') != 'schedule' or
+          env.get('GITHUB_EVENT_SCHEDULE') != morning_cron):
+        return 'not_morning_schedule'
     if local.weekday() not in DAYS:
         return 'excluded_kst_day'
     if not (start <= (local.hour, local.minute) < (12, 0)):
@@ -161,7 +179,17 @@ def collect(state, env, now, morning_cron, persist, request=request_page):
     made = 0
     markets={'AE':MARKETS['AE']} if initial=='uae-recheck-20261112' else MARKETS
     pending=[(cc,domain) for cc,domain in markets.items() if cc not in daily]
-    capacity=max(0,MONTHLY_ATTEMPT_CAP-ledger.get(month,0))
+    if not pending:
+        return {'status':'skipped','reason':'already_reserved_today','attempts':0}
+    limit=MONTHLY_ATTEMPT_CAP
+    if recovery_mode(env):
+        # Never retry a partial/uncertain batch or treat stale/missing allocation as free usage.
+        if daily:
+            return {'status':'skipped','reason':'batch_already_started_today','attempts':0}
+        limit=recovery_cap(env, month)
+        if limit is None or limit-ledger.get(month,0)<len(pending):
+            return {'status':'paused','reason':'verified_free_allocation_unavailable','attempts':0}
+    capacity=max(0,limit-ledger.get(month,0))
     planned=pending[:capacity]
     if not planned and pending:
         return {'status':'paused','reason':'local_monthly_attempt_cap','attempts':0}
@@ -275,6 +303,9 @@ def main():
         state=json.loads(state_path.read_text())
     except FileNotFoundError:
         state={}
+    if recovery_mode(os.environ) and not all(isinstance(state.get(k),dict) for k in ('attempts_by_month','attempts_by_day')):
+        print(json.dumps({'status':'paused','reason':'missing_durable_reservation_ledger','attempts':0}))
+        return
     # Corrupt state is deliberately fatal: never reset an unknown budget ledger.
     now=dt.datetime.now(dt.timezone.utc)
     before=dict(state.get('latest_complete',{}))
@@ -293,6 +324,13 @@ def main():
                 subprocess.run(args,cwd=root,check=True,capture_output=True)
         reserved=True
     result=collect(state,os.environ,now,'30 22 * * *',persist)
+    if recovery_mode(os.environ) and not result['attempts']:
+        # A blocked/no-op recovery must leave the last real source unchanged.
+        print(json.dumps(result))
+        return
+    if result.get('reason')=='already_reserved_today':
+        print(json.dumps(result))
+        return
     public_path=root/'data'/'top50.json'
     try:
         public=json.loads(public_path.read_text())
