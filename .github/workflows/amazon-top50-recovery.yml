@@ -1,0 +1,58 @@
+name: APR Amazon Top50 recovery (data only)
+
+on:
+  schedule:
+    - cron: '37 22 * * *'
+    - cron: '47 23 * * *'
+  workflow_dispatch:
+    inputs:
+      top50_recovery_date:
+        description: 'Amazon-only recovery today in KST (YYYY-MM-DD)'
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+# Serialize with the existing APR collector and its durable daily reservation.
+concurrency:
+  group: apr-signal-pages
+  cancel-in-progress: false
+
+jobs:
+  top50_recovery_only:
+    if: >-
+      github.ref_name == github.event.repository.default_branch &&
+      ((github.event_name == 'schedule' && (github.event.schedule == '37 22 * * *' || github.event.schedule == '47 23 * * *')) ||
+      (github.event_name == 'workflow_dispatch' && inputs.top50_recovery_date != ''))
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify free allocation and collection gates without API requests
+        run: python -m unittest discover -s tests -p test_decodo_top50.py -v
+      - name: Collect Amazon Top50 only under the shared daily reservation
+        env:
+          DECODO_TOP50_ENABLED: 'true'
+          DECODO_PUBLIC_USE_AUTHORIZED: 'true'
+          DECODO_FREE_PLAN_CONFIRMED: 'true'
+          DECODO_API_KEY: ${{ secrets.DECODO_API_KEY }}
+          DECODO_VERIFIED_FREE_ALLOCATION: ${{ vars.DECODO_VERIFIED_FREE_ALLOCATION }}
+          GITHUB_EVENT_SCHEDULE: ${{ github.event.schedule }}
+          APR_TOP50_RECOVERY_DATE: ${{ inputs.top50_recovery_date }}
+        run: python decodo_top50.py
+      - name: Validate Top50 view and persist only Amazon observations
+        run: |
+          node tests/smoke_top50.cjs
+          git add -- state/decodo_top50.json data/top50.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'data: refresh Amazon Top50 observations [skip ci]'
+            git push
+          fi

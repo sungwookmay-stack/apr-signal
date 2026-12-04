@@ -122,4 +122,42 @@ class Tests(unittest.TestCase):
         def forbidden(*a): self.fail('unexpected request')
         with self.assertRaises(OSError): collect({},ENV,NOW,CRON,save,forbidden)
 
+class RecoveryTests(unittest.TestCase):
+    def setUp(self):
+        self.now=dt.datetime(2026,12,3,23,47,tzinfo=dt.timezone.utc)
+        self.env=dict(ENV,GITHUB_EVENT_SCHEDULE='47 23 * * *',DECODO_VERIFIED_FREE_ALLOCATION='2026-12:24')
+    def no_request(self,*args):
+        self.fail('unexpected API request')
+    def no_save(self,*args):
+        self.fail('unexpected reservation')
+    def call(self,env=None,state=None,now=None):
+        return collect(state if state is not None else {},env if env is not None else self.env,
+                       now if now is not None else self.now,CRON,self.no_save,self.no_request)
+    def test_backup_window_and_weekday(self):
+        self.assertEqual(self.call(now=self.now-dt.timedelta(minutes=1))['reason'],'outside_morning_window')
+        self.assertEqual(self.call(now=self.now+dt.timedelta(hours=4))['reason'],'outside_morning_window')
+        self.assertEqual(self.call(now=self.now+dt.timedelta(days=4))['reason'],'excluded_kst_day')
+    def test_verified_budget_required_and_enforced(self):
+        for v in ['', '2026-11:300','2026-12:11','2026-12:-1']:
+            self.assertEqual(self.call(env=dict(self.env,DECODO_VERIFIED_FREE_ALLOCATION=v))['reason'],'verified_free_allocation_unavailable')
+        self.assertEqual(self.call(state={'attempts_by_month':{'2026-12':13}})['reason'],'verified_free_allocation_unavailable')
+    def test_no_retries_even_if_partial(self):
+        for prior in [['US'],list(MARKETS)]:
+            self.assertEqual(self.call(state={'attempts_by_day':{'2026-12-04':prior}})['attempts'],0)
+    def test_manual_only_for_today_and_first_run(self):
+        env=dict(self.env,GITHUB_EVENT_NAME='workflow_dispatch',APR_TOP50_RECOVERY_DATE='2026-12-03')
+        self.assertEqual(self.call(env=env)['reason'],'recovery_date_not_today')
+        env.update(APR_TOP50_RECOVERY_DATE='2026-12-04',GITHUB_RUN_ATTEMPT='2')
+        self.assertEqual(self.call(env=env)['reason'],'rerun_blocked')
+    def test_reserve_full_batch_before_any_request(self):
+        state={}; order=[]
+        def reserve(s): order.append(('reserve',len(s['attempts_by_day']['2026-12-04'])))
+        def request(token,domain):
+            self.assertEqual(order[0],('reserve',12))
+            order.append(('provider',domain))
+            return page(domain)
+        self.assertEqual(collect(state,self.env,self.now,CRON,reserve,request)['attempts'],12)
+        self.assertEqual(state['attempts_by_month']['2026-12'],12)
+        self.assertEqual(self.call(state=state)['reason'],'already_reserved_today')
+
 if __name__=='__main__': unittest.main()
