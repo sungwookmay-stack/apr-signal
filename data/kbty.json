@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T03:45:16+00:00",
+  "updated_at": "2026-12-06T03:24:36+00:00",
   "official_url": "https://www.gafunds.com/kbty/",
   "sec_url": "https://www.sec.gov/Archives/edgar/data/919160/000121390026113359/ea0306550-01_485bpos.htm",
   "fund": "Guinness Atkinson K-Beauty ETF",
@@ -10,7 +10,7 @@
   "holdings_count_intended": 25,
   "status": "NYSE Arca 거래 중 (운용사 공식 확인)",
   "launch_expected": null,
-  "latest_price_usd": 28.8469,
+  "latest_price_usd": 28.85,
   "price_date": "2026-12-04",
   "aum_usd": null,
   "nav_usd": 28.25,
@@ -95,7 +95,7 @@
     },
     {
       "date": "2026-12-04",
-      "close_usd": 28.8469,
+      "close_usd": 28.85,
       "source": "Yahoo Finance 비공식 일별시세"
     }
   ],
@@ -112,7 +112,7 @@
     }
   ],
   "errors": [],
-  "official_checked_at": "2026-12-05T03:45:16+00:00",
+  "official_checked_at": "2026-12-06T03:24:36+00:00",
   "official_data_state": "dated_issuer_data",
   "holdings_publication_state": "published",
   "launch_expected_date": null,
@@ -250,7 +250,6 @@
       "source_url": "https://www.gafunds.com/kbty/"
     }
   ],
-  "holdings_scope": "issuer_apr_only",
   "apr_market_value_usd": 319510.72,
   "source_note": "가격: Yahoo Finance 비공식 일별시세. NAV: 운용사 공식 순자산가치. APR 비중·보유주식수: 운용사 날짜별 보유 내역. AUM: 확인 자료 없음. 미확인 항목은 표시하지 않음."
 }
