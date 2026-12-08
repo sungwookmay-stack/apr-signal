@@ -1,7 +1,7 @@
 {
   "method": "2026-11; SMA5/20/60/120/200 BB20±2σ RSI14 MACD12/26/9 Ichimoku9/26/52 shift26 ATR14 + 3-stage bottom classifier (no lookahead)",
   "bottom": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "stage": "하락 추세 / 바닥 신호 미확인",
     "kind": "unknown",
     "score": 1,
@@ -33,35 +33,35 @@
         "passed": false,
         "points": 0,
         "max_points": 1,
-        "detail": "최근 MACD 히스토그램 9,208 · 3개 관측값 연속 상승 여부"
+        "detail": "최근 MACD 히스토그램 7,080 · 3개 관측값 연속 상승 여부"
       },
       {
         "name": "RSI 40 이상으로 복귀·상승",
         "passed": false,
         "points": 0,
         "max_points": 1,
-        "detail": "RSI(14) 55.4 · 30 미만은 과매도일 뿐 바닥 아님"
+        "detail": "RSI(14) 54.0 · 30 미만은 과매도일 뿐 바닥 아님"
       },
       {
         "name": "5일 이동평균 회복",
         "passed": false,
         "points": 0,
         "max_points": 1,
-        "detail": "종가 306,500원 / 5일선 318,300원"
+        "detail": "종가 302,000원 / 5일선 317,300원"
       },
       {
         "name": "20일선 3거래일 유지",
         "passed": true,
         "points": 1,
         "max_points": 1,
-        "detail": "현재 20일선 271,625원 · 단일 장중 돌파로 미확정"
+        "detail": "현재 20일선 274,550원 · 단일 장중 돌파로 미확정"
       },
       {
         "name": "10일 전고점·거래량 돌파",
         "passed": false,
         "points": 0,
         "max_points": 1,
-        "detail": "이전 10일 최고종가 330,500원 / 거래량배수 0.70"
+        "detail": "이전 10일 최고종가 330,500원 / 거래량배수 0.42"
       }
     ],
     "data_ready": true,
@@ -96,12 +96,12 @@
       "recent_20d_low": 218500,
       "recent_20d_low_date": "2026-11-17",
       "prev_20d_low": 218500,
-      "ma5": 318300,
-      "ma20": 271625,
-      "ma60": 308083,
+      "ma5": 317300,
+      "ma20": 274550,
+      "ma60": 306833,
       "prior_10d_high_close": 330500,
-      "atr14": 21809,
-      "drawdown_60d_pct": -19.4
+      "atr14": 21429,
+      "drawdown_60d_pct": -20.6
     },
     "note": "과매도·투매는 저점 후보에 불과합니다. RSI 상승 다이버전스/저점 재확인 이후 5·20일선 회복과 거래량 동반 전고점 돌파를 구분해 판정합니다. 단계별 규칙은 과거 수익률로 검증된 승률 또는 가격 예측이 아닙니다.",
     "not_prediction": true,
@@ -10471,10 +10471,38 @@
       "prior20_low": 218500.0,
       "atr_pct": 7.12,
       "atr14": 21808.59
+    },
+    {
+      "date": "2026-12-07",
+      "close": 302000.0,
+      "ma5": 317300.0,
+      "ma20": 274550.0,
+      "ma60": 306833.33,
+      "ma120": 345904.17,
+      "ma200": 354337.5,
+      "bb_upper": 346068.46,
+      "bb_mid": 274550.0,
+      "bb_lower": 203031.54,
+      "rsi14": 53.96,
+      "macd": 9191.8236,
+      "macd_signal": 2111.3432,
+      "macd_hist": 7080.4805,
+      "tenkan": 306750.0,
+      "kijun": 280750.0,
+      "cloud_a": 294000.0,
+      "cloud_b": 353000.0,
+      "volume_ratio20": 0.42,
+      "volume": 163715.0,
+      "volume_ma20": 393932.45,
+      "volume_ratio_prior20": 0.41,
+      "prior20_high": 343000.0,
+      "prior20_low": 218500.0,
+      "atr_pct": 7.1,
+      "atr14": 21429.41
     }
   ],
   "last": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "label": "중립 / 확인 대기",
     "kind": "neutral",
     "score": 0,
@@ -10521,7 +10549,7 @@
     "risk_elevated": true,
     "macd_improving": false,
     "add_criteria": "반등 감시: RSI 상승·MACD 히스토그램 개선·5일선 회복 중 2개 이상. 20일선 접근·볼린저 하단 복귀 시 분할 검토. 120·200일선 아래에서는 반등 실패 위험 상승.",
-    "risk_reference": 262883,
+    "risk_reference": 259141,
     "risk_note": "종가 - 2×ATR은 변동성 참고 가격이며 손절 주문 가격을 뜻하지 않습니다.",
     "overheat": false,
     "not_advice": true,
@@ -10531,8 +10559,8 @@
     "bottom_kind": "unknown",
     "source": "네이버 금융 (일별 종가)"
   },
-  "valid_high_low": 370,
+  "valid_high_low": 371,
   "invalid_high_low_days": 0,
-  "data_days": 370,
+  "data_days": 371,
   "has_real_data": true
 }
