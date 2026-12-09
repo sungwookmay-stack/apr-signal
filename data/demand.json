@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T07:49:56+00:00",
+  "updated_at": "2026-12-09T07:00:34+00:00",
   "countries": [
     {
       "code": "US",
@@ -134066,7 +134066,7 @@
     }
   ],
   "trends_status": [
-    "API.SH Google Trends: 16개국 검색지수 새로고침"
+    "공식 CSV 데이터 없음 — Google Trends 원본 링크 이용"
   ],
   "amazon": [],
   "amazon_status": [

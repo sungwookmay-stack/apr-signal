@@ -13516,7 +13516,7 @@
       "status": "attempt_reserved"
     }
   },
-  "status": "excluded_kst_day",
+  "status": "outside_morning_window",
   "schedule": "월·수·금·토·일 07:30 KST",
   "limit": 50
 }
