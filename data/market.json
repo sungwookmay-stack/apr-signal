@@ -12,7 +12,7 @@
     "stock_last": "2026-12-08",
     "usd_fx_last": "2026-12-07",
     "eur_fx_last": "2026-12-07",
-    "generated_at_utc": "2026-12-08T07:50:08+00:00",
+    "generated_at_utc": "2026-12-09T00:52:48+00:00",
     "coverage_start": "2025-06-02",
     "complete": true,
     "errors": [],
@@ -4845,8 +4845,8 @@
     },
     {
       "date": "2026-12-08",
-      "close_krw": 291500,
-      "volume": 231596,
+      "close_krw": 293000,
+      "volume": 239251,
       "open_krw": 297500,
       "high_krw": 299000,
       "low_krw": 283500,
@@ -4854,7 +4854,7 @@
       "eurkrw": 1425.84,
       "fx_usd_date": "2026-12-07",
       "fx_eur_date": "2026-12-07",
-      "close_usd": 222.125
+      "close_usd": 223.268
     }
   ],
   "fx": [
