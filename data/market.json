@@ -10,9 +10,9 @@
       "EUR": "ECB official historical CSV ZIP"
     },
     "stock_last": "2026-12-11",
-    "usd_fx_last": "2026-12-09",
-    "eur_fx_last": "2026-12-09",
-    "generated_at_utc": "2026-12-11T07:12:57+00:00",
+    "usd_fx_last": "2026-12-10",
+    "eur_fx_last": "2026-12-10",
+    "generated_at_utc": "2026-12-11T11:43:07+00:00",
     "coverage_start": "2025-06-02",
     "complete": true,
     "errors": [],
@@ -4876,24 +4876,24 @@
       "open_krw": 291500,
       "high_krw": 315000,
       "low_krw": 290000,
-      "usdkrw": 1319.411765,
-      "eurkrw": 1435.52,
-      "fx_usd_date": "2026-12-09",
-      "fx_eur_date": "2026-12-09",
-      "close_usd": 229.2688
+      "usdkrw": 1322.2386,
+      "eurkrw": 1435.29,
+      "fx_usd_date": "2026-12-10",
+      "fx_eur_date": "2026-12-10",
+      "close_usd": 228.7787
     },
     {
       "date": "2026-12-11",
-      "close_krw": 292500,
-      "volume": 204390,
+      "close_krw": 295500,
+      "volume": 210742,
       "open_krw": 290500,
       "high_krw": 297500,
       "low_krw": 278500,
-      "usdkrw": 1319.411765,
-      "eurkrw": 1435.52,
-      "fx_usd_date": "2026-12-09",
-      "fx_eur_date": "2026-12-09",
-      "close_usd": 221.6897
+      "usdkrw": 1322.2386,
+      "eurkrw": 1435.29,
+      "fx_usd_date": "2026-12-10",
+      "fx_eur_date": "2026-12-10",
+      "close_usd": 223.4846
     }
   ],
   "fx": [
@@ -6856,6 +6856,11 @@
       "date": "2026-12-09",
       "usdkrw": 1319.411765,
       "eurkrw": 1435.52
+    },
+    {
+      "date": "2026-12-10",
+      "usdkrw": 1322.2386,
+      "eurkrw": 1435.29
     }
   ],
   "logistics": {
@@ -7299,13 +7304,13 @@
     "last_fetch_failed": false,
     "history_verified_this_run": 0,
     "history_backfill_errors": [],
-    "last_checked_at_utc": "2026-12-10T10:41:24+00:00",
+    "last_checked_at_utc": "2026-12-11T11:42:54+00:00",
     "last_fetch_errors": [],
     "unverified_months": [
       "2025-08",
       "2026-02"
     ],
-    "last_successful_check_utc": "2026-12-10T10:41:24+00:00",
+    "last_successful_check_utc": "2026-12-11T11:42:54+00:00",
     "verification_method": "official_release_web_content_review",
     "publication_date": "2026-11-16"
   }
