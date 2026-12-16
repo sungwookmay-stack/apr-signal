@@ -12,12 +12,10 @@
     "stock_last": "2026-12-16",
     "usd_fx_last": "2026-12-15",
     "eur_fx_last": "2026-12-15",
-    "generated_at_utc": "2026-12-16T09:56:50+00:00",
+    "generated_at_utc": "2026-12-16T22:15:38+00:00",
     "coverage_start": "2025-06-02",
     "complete": true,
-    "errors": [
-      "해상수출 운송비용 최신 확인 실패: 관세청 최신 발표: 관세청 최신 발표 목록 확인 실패: IncompleteRead,TimeoutError / NLIC: NLIC tables not accessible or changed (마지막 관측 유지)"
-    ],
+    "errors": [],
     "logistics_source": "관세청 공식 보도자료 · 해상수출 평균 운송비용",
     "note": "주가는 수정주가 또는 공급사 종가. USD 환산=원화 종가/당일 또는 직전 최신 USD/KRW 환율. FX는 중앙은행 참고 환율(서울외국환중개 매매기준율과 다를 수 있음)."
   },
@@ -4926,7 +4924,7 @@
     {
       "date": "2026-12-16",
       "close_krw": 297500,
-      "volume": 175266,
+      "volume": 176380,
       "open_krw": 300500,
       "high_krw": 307500,
       "low_krw": 292500,
