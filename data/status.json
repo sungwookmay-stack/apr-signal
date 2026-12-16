@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-16T07:05:02+00:00",
+  "generated_at_utc": "2026-12-16T09:56:19+00:00",
   "timezone": "Asia/Seoul",
   "price_last": "2026-12-16",
   "price_coverage_start": "2025-06-02",
@@ -24,12 +24,11 @@
     "external_weeks": 8
   },
   "errors": [
-    "뉴스 일본·중동 스킨부스터: HTTP Error 429: Too Many Requests",
-    "뉴스 미국 뷰티기기·신제품: HTTP Error 429: Too Many Requests"
+    "KBTY 운용사 확인: The read operation timed out",
+    "뉴스 미국 오프라인 유통: HTTP Error 429: Too Many Requests",
+    "뉴스 미국 뷰티기기·신제품: HTTP Error 429: Too Many Requests",
+    "뉴스 브라질 메디큐브: HTTP Error 429: Too Many Requests",
+    "해상수출 운송비용 최신 확인 실패: 관세청 최신 발표: 관세청 최신 발표 목록 확인 실패: IncompleteRead,TimeoutError / NLIC: NLIC tables not accessible or changed (마지막 관측 유지)"
   ],
-  "data_policy": "모든 실측은 출처와 기준일 표시. 실패 시 이전값 유지·오류 표시.",
-  "afternoon_updated_at_utc": "2026-12-16T07:05:02+00:00",
-  "afternoon_price_date": "2026-12-16",
-  "afternoon_verified_same_day": true,
-  "afternoon_note": "공개 일봉 기준 당일 장마감 자료 확인"
+  "data_policy": "모든 실측은 출처와 기준일 표시. 실패 시 이전값 유지·오류 표시."
 }
