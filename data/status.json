@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-16T22:15:45+00:00",
+  "generated_at_utc": "2026-12-17T02:41:59+00:00",
   "timezone": "Asia/Seoul",
   "price_last": "2026-12-16",
   "price_coverage_start": "2025-06-02",
-  "fx_last": "2026-12-15",
+  "fx_last": "2026-12-16",
   "technical_last": "2026-12-16",
   "technical_ohlc_days": 378,
   "kbty_status": "NYSE Arca 거래 중 (운용사 공식 확인)",
@@ -23,16 +23,6 @@
     "retail_metrics": 6,
     "external_weeks": 8
   },
-  "errors": [
-    "KBTY 운용사 확인: The read operation timed out",
-    "뉴스 미국 오프라인 유통: HTTP Error 429: Too Many Requests",
-    "뉴스 미국 뷰티기기·신제품: HTTP Error 429: Too Many Requests",
-    "뉴스 브라질 메디큐브: HTTP Error 429: Too Many Requests",
-    "해상수출 운송비용 최신 확인 실패: 관세청 최신 발표: 관세청 최신 발표 목록 확인 실패: IncompleteRead,TimeoutError / NLIC: NLIC tables not accessible or changed (마지막 관측 유지)"
-  ],
-  "data_policy": "모든 실측은 출처와 기준일 표시. 실패 시 이전값 유지·오류 표시.",
-  "afternoon_updated_at_utc": "2026-12-16T22:15:45+00:00",
-  "afternoon_price_date": "2026-12-16",
-  "afternoon_verified_same_day": false,
-  "afternoon_note": "당일 종가 미확인 또는 휴장: 마지막 확인 거래일의 지표만 표시"
+  "errors": [],
+  "data_policy": "모든 실측은 출처와 기준일 표시. 실패 시 이전값 유지·오류 표시."
 }
