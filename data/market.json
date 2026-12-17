@@ -9,10 +9,10 @@
       "USD": "ECB official historical CSV ZIP (EUR/KRW ÷ EUR/USD)",
       "EUR": "ECB official historical CSV ZIP"
     },
-    "stock_last": "2026-12-16",
+    "stock_last": "2026-12-17",
     "usd_fx_last": "2026-12-16",
     "eur_fx_last": "2026-12-16",
-    "generated_at_utc": "2026-12-17T02:42:11+00:00",
+    "generated_at_utc": "2026-12-17T19:11:15+00:00",
     "coverage_start": "2025-06-02",
     "complete": true,
     "errors": [],
@@ -4933,6 +4933,19 @@
       "fx_usd_date": "2026-12-16",
       "fx_eur_date": "2026-12-16",
       "close_usd": 220.1251
+    },
+    {
+      "date": "2026-12-17",
+      "close_krw": 299500,
+      "volume": 163902,
+      "open_krw": 298000,
+      "high_krw": 307500,
+      "low_krw": 294500,
+      "usdkrw": 1351.504111,
+      "eurkrw": 1446.65,
+      "fx_usd_date": "2026-12-16",
+      "fx_eur_date": "2026-12-16",
+      "close_usd": 221.6049
     }
   ],
   "fx": [
