@@ -1,7 +1,7 @@
 {
   "attempts_by_month": {
     "2026-11": 133,
-    "2026-12": 12
+    "2026-12": 24
   },
   "attempts_by_day": {
     "2026-11-12": [
@@ -162,6 +162,20 @@
       "BR"
     ],
     "2026-12-04": [
+      "US",
+      "GB",
+      "DE",
+      "FR",
+      "IT",
+      "ES",
+      "CA",
+      "JP",
+      "AE",
+      "SA",
+      "EG",
+      "BR"
+    ],
+    "2026-12-18": [
       "US",
       "GB",
       "DE",
@@ -3324,58 +3338,51 @@
   },
   "latest_checks": {
     "US": {
-      "checked_at_utc": "2026-12-04T01:52:17.197265+00:00",
-      "status": "complete_50",
-      "elapsed_seconds": 22.42
+      "checked_at_utc": "2026-12-18T01:40:37.090327+00:00",
+      "status": "attempt_reserved"
     },
     "GB": {
-      "checked_at_utc": "2026-12-04T01:52:17.197265+00:00",
-      "status": "complete_50",
-      "elapsed_seconds": 46.0
+      "checked_at_utc": "2026-12-18T01:40:37.090327+00:00",
+      "status": "attempt_reserved"
     },
     "DE": {
-      "checked_at_utc": "2026-12-04T01:52:17.197265+00:00",
-      "status": "complete_50",
-      "elapsed_seconds": 51.67
+      "checked_at_utc": "2026-12-18T01:40:37.090327+00:00",
+      "status": "attempt_reserved"
     },
     "FR": {
-      "checked_at_utc": "2026-12-04T01:52:17.197265+00:00",
-      "status": "complete_50",
-      "elapsed_seconds": 21.46
+      "checked_at_utc": "2026-12-18T01:40:37.090327+00:00",
+      "status": "attempt_reserved"
     },
     "IT": {
-      "checked_at_utc": "2026-12-04T01:52:17.197265+00:00",
-      "status": "complete_50",
-      "elapsed_seconds": 21.53
+      "checked_at_utc": "2026-12-18T01:40:37.090327+00:00",
+      "status": "attempt_reserved"
     },
     "ES": {
-      "checked_at_utc": "2026-12-04T01:52:17.197265+00:00",
-      "status": "complete_50",
-      "elapsed_seconds": 21.52
+      "checked_at_utc": "2026-12-18T01:40:37.090327+00:00",
+      "status": "attempt_reserved"
     },
     "CA": {
-      "checked_at_utc": "2026-12-04T01:52:17.197265+00:00",
-      "status": "http_error",
-      "http_status": 429
+      "checked_at_utc": "2026-12-18T01:40:37.090327+00:00",
+      "status": "attempt_reserved"
     },
     "JP": {
-      "checked_at_utc": "2026-12-04T01:52:17.197265+00:00",
+      "checked_at_utc": "2026-12-18T01:40:37.090327+00:00",
       "status": "attempt_reserved"
     },
     "AE": {
-      "checked_at_utc": "2026-12-04T01:52:17.197265+00:00",
+      "checked_at_utc": "2026-12-18T01:40:37.090327+00:00",
       "status": "attempt_reserved"
     },
     "SA": {
-      "checked_at_utc": "2026-12-04T01:52:17.197265+00:00",
+      "checked_at_utc": "2026-12-18T01:40:37.090327+00:00",
       "status": "attempt_reserved"
     },
     "EG": {
-      "checked_at_utc": "2026-12-04T01:52:17.197265+00:00",
+      "checked_at_utc": "2026-12-18T01:40:37.090327+00:00",
       "status": "attempt_reserved"
     },
     "BR": {
-      "checked_at_utc": "2026-12-04T01:52:17.197265+00:00",
+      "checked_at_utc": "2026-12-18T01:40:37.090327+00:00",
       "status": "attempt_reserved"
     }
   },
