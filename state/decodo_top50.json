@@ -207,7 +207,7 @@
   "latest_complete": {
     "US": {
       "country": "US",
-      "observed_at_utc": "2026-12-18T01:40:37.090327+00:00",
+      "observed_at_utc": "2026-12-19T01:32:08.066730+00:00",
       "category": "beauty",
       "limit": 50,
       "provider": "Decodo",
@@ -227,13 +227,13 @@
         },
         {
           "rank": 3,
-          "asin": "B0DGTMR754",
-          "title": "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen, Plump & Hydrate | Overnight Face Mask for Glass Glow Skin - Hydra"
+          "asin": "B0B2RM68G2",
+          "title": "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & Plumping (4ea) | Overnight Hydrogel Hydrating Face Masks, Glass Skin, Gi"
         },
         {
           "rank": 4,
-          "asin": "B0B2RM68G2",
-          "title": "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & Plumping (4ea) | Overnight Hydrogel Hydrating Face Masks, Glass Skin, Gi"
+          "asin": "B0DGTMR754",
+          "title": "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen, Plump & Hydrate | Overnight Face Mask for Glass Glow Skin - Hydra"
         },
         {
           "rank": 5,
@@ -247,18 +247,18 @@
         },
         {
           "rank": 7,
-          "asin": "B0BJS1NVKM",
-          "title": "Kitsch Satin Scrunchies for Women - Softer Than Silk, No-Damage Ponytail Holders for Hair | Eucalyptus, 6pcs"
-        },
-        {
-          "rank": 8,
           "asin": "B01MRH7MR4",
           "title": "Burt's Bees Lip Balm, Stocking Stuffer, Beeswax, 4 Tubes, 0.15 Oz | Four Flavors, Lip Moisturizer with Beeswax, Tint-Free, Na"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "asin": "B07L5QGF38",
           "title": "Cleverfy Shower Steamers, Stocking Stuffers for Women and Men, 6 Pack | Aromatherapy, Christmas & Birthday Gifts | for Teens,"
+        },
+        {
+          "rank": 9,
+          "asin": "B0BJS1NVKM",
+          "title": "Kitsch Satin Scrunchies for Women - Softer Than Silk, No-Damage Ponytail Holders for Hair | Eucalyptus, 6pcs"
         },
         {
           "rank": 10,
@@ -272,8 +272,8 @@
         },
         {
           "rank": 12,
-          "asin": "B09GYRBHBP",
-          "title": "Kitsch Elastic Hair Ties for Women - Black No-Damage Rubber Bands | Small Thick Hair Ponytail Holders and Hair Elastics, 12pc"
+          "asin": "B09W18N3GT",
+          "title": "Sol de Janeiro Cheirosa Hair & Body Perfume Mist | Hair & Body Spray for Women"
         },
         {
           "rank": 13,
@@ -282,28 +282,28 @@
         },
         {
           "rank": 14,
-          "asin": "B09W18N3GT",
-          "title": "Sol de Janeiro Cheirosa Hair & Body Perfume Mist | Hair & Body Spray for Women"
+          "asin": "B09GYRBHBP",
+          "title": "Kitsch Elastic Hair Ties for Women - Black No-Damage Rubber Bands | Small Thick Hair Ponytail Holders and Hair Elastics, 12pc"
         },
         {
           "rank": 15,
-          "asin": "B00VK5SG46",
-          "title": "Burt's Bees Classics Gift Set, 6 Products in Giftable Tin | Cuticle Cream, Hand Salve, Lip Balm, Res-Q Ointment, Hand Repair"
-        },
-        {
-          "rank": 16,
           "asin": "B07PBXXNCY",
           "title": "Clean Skin Club Clean Towels XL®, 100% USDA Biobased Face Towel, Disposable Face Towelette, Eczema Association Accepted, Make"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "asin": "B0GHMZXX8Y",
           "title": "medicube Multi Balm Stick PDRN Collagen Volume, Firming Face & Body Blam | Volufiline, NAD Stick Balm for the Look of Fine Li"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "asin": "B00U2VQZDS",
           "title": "Neutrogena Makeup Remover Wipes, 2 Pack of 25 Ct | Daily Ultra-Soft Face Cleansing Towelettes, Gently Remove Oil & Waterproof"
+        },
+        {
+          "rank": 18,
+          "asin": "B07GGR1N4Y",
+          "title": "Aceoce Manicure Set Nail Clippers Set Gifts for Men Manicure Pedicure Kit | Stainless Steel Finger Toe Nail Clippers,Mens Acc"
         },
         {
           "rank": 19,
@@ -312,53 +312,53 @@
         },
         {
           "rank": 20,
-          "asin": "B08H3JPH74",
-          "title": "Maybelline Lash Sensational Sky High Mascara, Volumizing, Blackest Black | Lengthening, Defining, Curling, Multiplying, Build"
-        },
-        {
-          "rank": 21,
           "asin": "B0CM2PPNMW",
           "title": "medicube Collagen Jelly Cream, Moisturizing Cream for Plump Skin, 3.71fl.oz | Freeze-Dried Hydrolyzed Collagen & Niacinamide"
         },
         {
-          "rank": 22,
-          "asin": "B0C42HJRBF",
-          "title": "Summer Fridays Lip Butter Balm - Moisturizing Lip Gloss for Instant Shine + Sheer Color - With Nourishing Shea Butter - Every"
-        },
-        {
-          "rank": 23,
-          "asin": "B07GGR1N4Y",
-          "title": "Aceoce Manicure Set Nail Clippers Set Gifts for Men Manicure Pedicure Kit | Stainless Steel Finger Toe Nail Clippers,Mens Acc"
-        },
-        {
-          "rank": 24,
+          "rank": 21,
           "asin": "B0DFRL3GHB",
           "title": "EADEM Tinted Lip Balm, Moisturizing Lip Gloss Tube for Women, Butter Mochi | Le Chouchou, Lip Softening Balm with Cooling Met"
         },
         {
-          "rank": 25,
-          "asin": "B09541P9WH",
-          "title": "Amazon Essentials Cotton Swabs, 500 Count (Previously Amazon Basics)"
+          "rank": 22,
+          "asin": "B08H3JPH74",
+          "title": "Maybelline Lash Sensational Sky High Mascara, Volumizing, Blackest Black | Lengthening, Defining, Curling, Multiplying, Build"
         },
         {
-          "rank": 26,
+          "rank": 23,
+          "asin": "B0C42HJRBF",
+          "title": "Summer Fridays Lip Butter Balm - Moisturizing Lip Gloss for Instant Shine + Sheer Color - With Nourishing Shea Butter - Every"
+        },
+        {
+          "rank": 24,
           "asin": "B0FM2CCBS1",
           "title": "eos Cashmere Body Mist- Vanilla, Body Spray for Women, Vegan, 6 fl oz"
         },
         {
-          "rank": 27,
+          "rank": 25,
+          "asin": "B00VK5SG46",
+          "title": "Burt's Bees Classics Gift Set, 6 Products in Giftable Tin | Cuticle Cream, Hand Salve, Lip Balm, Res-Q Ointment, Hand Repair"
+        },
+        {
+          "rank": 26,
           "asin": "B0DBF65JYY",
           "title": "medicube PDRN Pink Peptide Serum with Salmon DNA, Firmer, Even-Looking Skin | Pink Glow Serum with Peptides & Niacinamide for"
         },
         {
+          "rank": 27,
+          "asin": "B09QP658PT",
+          "title": "eos Shea Better Hand Cream - Vanilla Cashmere, Instant Hydration,  2.5 oz | Blend of Nourishing Butters & Oils, 100% Vegan &"
+        },
+        {
           "rank": 28,
-          "asin": "B01N9SPQHQ",
-          "title": "La Roche-Posay Toleriane Double Repair Face Moisturizer | Daily face cream with glycerin, niacinamide and ceramide for all sk"
+          "asin": "B09541P9WH",
+          "title": "Amazon Essentials Cotton Swabs, 500 Count (Previously Amazon Basics)"
         },
         {
           "rank": 29,
-          "asin": "B09QP658PT",
-          "title": "eos Shea Better Hand Cream - Vanilla Cashmere, Instant Hydration,  2.5 oz | Blend of Nourishing Butters & Oils, 100% Vegan &"
+          "asin": "B0DYTQ5GYQ",
+          "title": "medicube Facial Cleanser Zero Pore Capsule Foam Cleanser | Daily Gentle Face Wash for Pore, Skin Texture Care, AHA BHA PHA fo"
         },
         {
           "rank": 30,
@@ -367,109 +367,109 @@
         },
         {
           "rank": 31,
-          "asin": "B09CLLD99K",
-          "title": "MRS. MEYER'S CLEAN DAY Liquid Hand Soap, Snowdrop, 12.5 fl oz, 3 Pack | Moisturizing Liquid Hand Soap, Softens and Cleans Han"
+          "asin": "B01N9SPQHQ",
+          "title": "La Roche-Posay Toleriane Double Repair Face Moisturizer | Daily face cream with glycerin, niacinamide and ceramide for all sk"
         },
         {
           "rank": 32,
-          "asin": "B0DYTQ5GYQ",
-          "title": "medicube Facial Cleanser Zero Pore Capsule Foam Cleanser | Daily Gentle Face Wash for Pore, Skin Texture Care, AHA BHA PHA fo"
-        },
-        {
-          "rank": 33,
           "asin": "B00T0C9XRK",
           "title": "essence Lash Princess False Lash Effect Mascara, Black (Pack of 1) | Volumizing & Lengthening, Clump-Free Fiber Brush, Define"
         },
         {
-          "rank": 34,
+          "rank": 33,
           "asin": "B09542G9ZN",
           "title": "Amazon Essentials 100% Cotton Rounds, 100 Count (Previously Amazon Basics)"
         },
         {
+          "rank": 34,
+          "asin": "B07S1BNNYD",
+          "title": "HAPPY NUTS Comfort Cream Anti Chafing Deodorant - Stocking Stuffer for Men | Ultimate Gifts for Men - Whole Body Odor Control"
+        },
+        {
           "rank": 35,
-          "asin": "B0CPT8W3RV",
-          "title": "grace & stella Retinol Under Eye Patches for Wrinkles (Purple,24 Pairs) | Retinol & Hyaluronic Acid Gel Under Eye Masks - Tha"
+          "asin": "B0148PKYXU",
+          "title": "O'Keeffe's Working Hands Hand Cream for Extreme Dryness - 3 oz Tube (2 Pack) - Repairing Skincare for Cracked, Dry Hands"
         },
         {
           "rank": 36,
-          "asin": "B0F2GSXSHJ",
-          "title": "Kitsch Hair Taming Wand – With Biotin, Aloe & Vitamin E - 18mL | Fly Away Stick For Hair – Clear Hair Mascara for Flyaways, B"
-        },
-        {
-          "rank": 37,
           "asin": "B07SRRLVQ1",
           "title": "Aquaphor Lip Repair Stick, Value Pack, 2 x 0.17 OZ | Lip Balm Moisturizers with Jojoba Oil and Shea Butter, Immediate Dry Lip"
         },
         {
-          "rank": 38,
+          "rank": 37,
           "asin": "B0BYBHRZ7T",
           "title": "Dr. Scholl's® Tired, Achy Feet Soothing & Reviving Foot Mask, 3 Pair, Warming Booties"
         },
         {
-          "rank": 39,
-          "asin": "B0DBZS6MHK",
-          "title": "TYMO Automatic Rotating Curling Iron, TYMO CURLPRO Beach Waves Hair Curler | 500 Million Ionic Curling Wand, Dual Voltage, Po"
-        },
-        {
-          "rank": 40,
-          "asin": "B07GB3NVN1",
-          "title": "Native Aluminum-Free Deodorant for Women & Men, Coconut & Vanilla, 2.65oz | Contains Naturally Derived Ingredients | 100-Hour"
-        },
-        {
-          "rank": 41,
-          "asin": "B0FKGJYFC8",
-          "title": "Dr.Althea 345 Relief Cream, 1.69 Fl Oz (Ver.2 - Pack of 1) | Instant Hydration, Blemish & Post-Acne Vegan Face Moisturizer fo"
-        },
-        {
-          "rank": 42,
-          "asin": "B0D442G15L",
-          "title": "e.l.f. Squeeze Me More Lip Balm Duo, Mango, Watermelon | Moisturizing Balm For A Sheer Tint Of Color, Made With Hyaluronic Ac"
-        },
-        {
-          "rank": 43,
-          "asin": "B0CL8W1HZQ",
-          "title": "e.l.f. Glow Reviver Lip Oil, Tinted, Hydrating & Non-Sticky, Pink Quartz | High-Shine Tinted Lip Oil, Hydrating, Infused with"
-        },
-        {
-          "rank": 44,
-          "asin": "B011KMZ2WW",
-          "title": "O'Keeffe's Working Hands Hand Cream, 3 oz Travel Size Tube, 1 Pack | Extreme Dryness, Repairing Skincare, Cracked, Dry Hands"
-        },
-        {
-          "rank": 45,
+          "rank": 38,
           "asin": "B07JRG42D9",
           "title": "Victoria's Secret Body Fragrance Mist, Bare Vanilla - 8.4 fl oz"
         },
         {
-          "rank": 46,
+          "rank": 39,
+          "asin": "B07GB3NVN1",
+          "title": "Native Aluminum-Free Deodorant for Women & Men, Coconut & Vanilla, 2.65oz | Contains Naturally Derived Ingredients | 100-Hour"
+        },
+        {
+          "rank": 40,
           "asin": "B0DG1DQ2S7",
           "title": "Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum, 1.01 fl oz | Facial Serum for Blemish-Prone & Oily-Prone Skin, Lightwei"
         },
         {
-          "rank": 47,
+          "rank": 41,
+          "asin": "B0DBZS6MHK",
+          "title": "TYMO Automatic Rotating Curling Iron, TYMO CURLPRO Beach Waves Hair Curler | 500 Million Ionic Curling Wand, Dual Voltage, Po"
+        },
+        {
+          "rank": 42,
           "asin": "B07GKVBQDG",
           "title": "Neutrogena Makeup Remover Towelettes, Daily Single Face Towelettes, 20 Ct | Makeup Remover, Makeup Removing Cleansing Wipes,"
         },
         {
-          "rank": 48,
+          "rank": 43,
           "asin": "B000P22TIY",
           "title": "Nautica Voyage Eau de Toilette, Men's Fragrance, 3.3 fl oz"
         },
         {
+          "rank": 44,
+          "asin": "B0CPT8W3RV",
+          "title": "grace & stella Retinol Under Eye Patches for Wrinkles (Purple,24 Pairs) | Retinol & Hyaluronic Acid Gel Under Eye Masks - Tha"
+        },
+        {
+          "rank": 45,
+          "asin": "B0D442G15L",
+          "title": "e.l.f. Squeeze Me More Lip Balm Duo, Mango, Watermelon | Moisturizing Balm For A Sheer Tint Of Color, Made With Hyaluronic Ac"
+        },
+        {
+          "rank": 46,
+          "asin": "B0FKGJYFC8",
+          "title": "Dr.Althea 345 Relief Cream, 1.69 Fl Oz (Ver.2 - Pack of 1) | Instant Hydration, Blemish & Post-Acne Vegan Face Moisturizer fo"
+        },
+        {
+          "rank": 47,
+          "asin": "B0CL8W1HZQ",
+          "title": "e.l.f. Glow Reviver Lip Oil, Tinted, Hydrating & Non-Sticky, Pink Quartz | High-Shine Tinted Lip Oil, Hydrating, Infused with"
+        },
+        {
+          "rank": 48,
+          "asin": "B0DSQXZN79",
+          "title": "Burt's Bees Essentials Kit Gift Set, 5 Travel Size Products | Deep Cleansing Cream, Hand Salve, Body Lotion, Foot Cream and O"
+        },
+        {
           "rank": 49,
-          "asin": "B071914GGL",
-          "title": "The Ordinary Glycolic Acid 7% Exfoliating Toner, Brightening and Smoothing Daily Toner for More Even-Looking Skin Tone"
+          "asin": "B0FJSNWNLW",
+          "title": "grace & stella Under Eye Serum Roller with Cooling Metal Ball (15ml) | Brightening Caffeine Eye Serum For Puffy Eyes Treatmen"
         },
         {
           "rank": 50,
-          "asin": "B0G38FGSKL",
-          "title": "medicube Hydrogel Eye Patches with PDRN, Caffeine & Collagen (60 Counts) | PDRN Retinol & Collagen Gel Mask - Eye Patches for"
+          "asin": "B08T7DSZYD",
+          "title": "e.l.f. SKIN Holy Hydration! Hydrated Ever After Skincare Mini Kit, Travel | Airplane-Friendly Hydrating Set with Makeup Remov"
         }
       ]
     },
     "GB": {
       "country": "GB",
-      "observed_at_utc": "2026-12-18T01:40:37.090327+00:00",
+      "observed_at_utc": "2026-12-19T01:32:08.066730+00:00",
       "category": "beauty",
       "limit": 50,
       "provider": "Decodo",
@@ -504,53 +504,53 @@
         },
         {
           "rank": 6,
-          "asin": "B0G38FGSKL",
-          "title": "medicube Eye Patch PDRN Caffeine Collagen - Firming Gel Patches, 30 Pairs | Age-Defying Care with Retinol & Collagen - Gel Pa"
-        },
-        {
-          "rank": 7,
-          "asin": "B0B7JYQGSQ",
-          "title": "Sanctuary Spa Lost In The Moment Gift Set, Vegan, Gift For Women, Gift For Her, Womens Gift Sets"
-        },
-        {
-          "rank": 8,
           "asin": "B0DBF65JYY",
           "title": "medicube PDRN Pink Peptide Serum with Salmon DNA | Pink Glow Serum - Peptides & Niacinamide for Hydration & Firm-Looking Skin"
         },
         {
-          "rank": 9,
-          "asin": "B0H29TKMKJ",
-          "title": "Lynx Black Duo Gift Set"
+          "rank": 7,
+          "asin": "B0G38FGSKL",
+          "title": "medicube Eye Patch PDRN Caffeine Collagen - Firming Gel Patches, 30 Pairs | Age-Defying Care with Retinol & Collagen - Gel Pa"
         },
         {
-          "rank": 10,
+          "rank": 8,
           "asin": "B000VOLKEA",
           "title": "Calvin Klein CKIN2U For Him, Eau de Toilette for Men, Aromatic Fragrance With Notes of Tangelo, Pimiento, Cool Musk’s, Medium"
         },
         {
-          "rank": 11,
+          "rank": 9,
           "asin": "B073CWSQ51",
           "title": "COLOR WOW Dream Coat Supernatural Spray. The Anti-frizz GOAT with amazing humidity-proofing powers"
         },
         {
-          "rank": 12,
-          "asin": "B0CYCFRZKD",
-          "title": "grace & stella Under Eye Patches - Perfect Gifts for Women (12 Pairs) | Eye Masks for Puffy Eyes and Dark Circles, Bacheloret"
-        },
-        {
-          "rank": 13,
+          "rank": 10,
           "asin": "B000JCDV32",
           "title": "Cerruti 1881 Femme Eau De Toilette Spray For Women"
         },
         {
-          "rank": 14,
+          "rank": 11,
+          "asin": "B0H29TKMKJ",
+          "title": "Lynx Black Duo Gift Set"
+        },
+        {
+          "rank": 12,
           "asin": "B0B9YHX8DX",
           "title": "Wonderskin Lip Stain – Long Lasting, Waterproof, Lip Tint Peel Off Masque | Transfer-proof warm rose lip tint with comfortabl"
         },
         {
+          "rank": 13,
+          "asin": "B0B7JYQGSQ",
+          "title": "Sanctuary Spa Lost In The Moment Gift Set, Vegan, Gift For Women, Gift For Her, Womens Gift Sets"
+        },
+        {
+          "rank": 14,
+          "asin": "B0CYCFRZKD",
+          "title": "grace & stella Under Eye Patches - Perfect Gifts for Women (12 Pairs) | Eye Masks for Puffy Eyes and Dark Circles, Bacheloret"
+        },
+        {
           "rank": 15,
-          "asin": "B01M6UUOY2",
-          "title": "Garnier Micellar Water 700ml, All-in-One Face Cleanser & Makeup Remover | Sensitive Skin Gentle Face and Eye Makeup Remover,"
+          "asin": "B0GD6R7CFJ",
+          "title": "BIODANCE Collagen Peptide Hydrogel Under Eye Patches. 60 Counts | [Deep Absorption with Advanced Hydrogel] - Eye Masks for Da"
         },
         {
           "rank": 16,
@@ -559,23 +559,23 @@
         },
         {
           "rank": 17,
-          "asin": "B0GD6R7CFJ",
-          "title": "BIODANCE Collagen Peptide Hydrogel Under Eye Patches. 60 Counts | [Deep Absorption with Advanced Hydrogel] - Eye Masks for Da"
+          "asin": "B01M6UUOY2",
+          "title": "Garnier Micellar Water 700ml, All-in-One Face Cleanser & Makeup Remover | Sensitive Skin Gentle Face and Eye Makeup Remover,"
         },
         {
           "rank": 18,
-          "asin": "B0D1G7XF9X",
-          "title": "medicube Zero Pore Blackhead Mud Mask - Pore Cleansing & Gentle Exfoliating | Blackhead-Removing Clay Mask with AHA BHA PHA,"
-        },
-        {
-          "rank": 19,
           "asin": "B0DWMSM6Y9",
           "title": "medicube Eye Cream with Salmon DNA PDRN & Pink Peptides | 99% Purity Retinol for Fine Lines - PDRN & Niacinamide for Uneven S"
         },
         {
+          "rank": 19,
+          "asin": "B0D1G7XF9X",
+          "title": "medicube Zero Pore Blackhead Mud Mask - Pore Cleansing & Gentle Exfoliating | Blackhead-Removing Clay Mask with AHA BHA PHA,"
+        },
+        {
           "rank": 20,
-          "asin": "B0C7W6GW8P",
-          "title": "e.l.f. Squeeze Me Lip Balm, Moisturising Lip Balm For A Sheer Tint Of Colour, Infused With Hyaluronic Acid, Vegan & Cruelty-f"
+          "asin": "B003TNITJO",
+          "title": "BOSS Bottled Night - Eau de Toilette for Him - Woody Fragrance with Notes of Birch Leaf, Cardamom and Musk - Medium Longevity"
         },
         {
           "rank": 21,
@@ -584,103 +584,103 @@
         },
         {
           "rank": 22,
+          "asin": "B0C7W6GW8P",
+          "title": "e.l.f. Squeeze Me Lip Balm, Moisturising Lip Balm For A Sheer Tint Of Colour, Infused With Hyaluronic Acid, Vegan & Cruelty-f"
+        },
+        {
+          "rank": 23,
           "asin": "B0GVQ6NYR3",
           "title": "medicube PDRN Collagen Gua Sha Neck Wrinkle Cream - Firming, Contour Care | Built-In Gua Sha Massager with Volufiline 5% - Fo"
         },
         {
-          "rank": 23,
+          "rank": 24,
           "asin": "B00JR76TKW",
           "title": "Maybelline Concealer Instant Anti Age Eraser Eye | Ultra Blendable Formula, Dermatologist Tested, Suitable For Sensitive Skin"
         },
         {
-          "rank": 24,
-          "asin": "B003TNITJO",
-          "title": "BOSS Bottled Night - Eau de Toilette for Him - Woody Fragrance with Notes of Birch Leaf, Cardamom and Musk - Medium Longevity"
-        },
-        {
           "rank": 25,
-          "asin": "B00UYJHLFY",
-          "title": "Rimmel 60 Seconds Super Shine Nail Polish, 315 Queen Of Tarts, Quick-Dry Nail Polish, Ultra-Shiny Finish, Easy to Apply, Vibr"
-        },
-        {
-          "rank": 26,
-          "asin": "B07C5HVQSL",
-          "title": "Spa Luxetique Christmas Gifts for Women, 8pcs Rose Spa Bath Gift Sets with Body Lotion, Body Butter, Bath Bombs, Birthday Gif"
-        },
-        {
-          "rank": 27,
-          "asin": "B0FJYJRPBM",
-          "title": "Starface Star Balm® Very Vanilla, Hydrating Lip Balm & Moisturiser, 0.15 oz | Long-Lasting Hydration, Soothes Chapped Lips •"
-        },
-        {
-          "rank": 28,
-          "asin": "B000SDQ224",
-          "title": "Eylure DYBROW Eyebrow Dye Kit, Dark Brown"
-        },
-        {
-          "rank": 29,
-          "asin": "B0G35QMQ82",
-          "title": "Schwarzkopf LIVE Intense Colour Hair Dye, 099 Deep Black"
-        },
-        {
-          "rank": 30,
-          "asin": "B07C5R51Q9",
-          "title": "CeraVe Hydrating Cleanser, for normal to dry skin, contains Hyaluronic Acid and 3 essential ceramides, facial cleanser for se"
-        },
-        {
-          "rank": 31,
-          "asin": "B07NBPSNC4",
-          "title": "Just for men Moustache & Beard Dark Brown Dye | Eliminates grey for a thicker & fuller look, made with coconut oil & aloe ver"
-        },
-        {
-          "rank": 32,
-          "asin": "B0BPXT3GBN",
-          "title": "medicube Triple Collagen Cream for Hydrating & Firming | Moisturizer with Hyaluronic Acid, Premium Elastin, Shea Butter - Wri"
-        },
-        {
-          "rank": 33,
-          "asin": "B09C1B7BH5",
-          "title": "medicube Facial Cleanser Zero Foam Cleanser for Pore & Excess Oil Care | Daily Gentle Cleansing Foam - Excess Sebum Control,"
-        },
-        {
-          "rank": 34,
-          "asin": "B0FPDB8ZGS",
-          "title": "by Amazon Cotton Buds, 100% Cotton, 200 Units"
-        },
-        {
-          "rank": 35,
           "asin": "B0C9G33R77",
           "title": "Sanctuary Spa Spa Day Discovery Gift Set, Vegan, Gift For Women, Birthday Gift, Womens Gift Sets, Self Care Gift"
         },
         {
+          "rank": 26,
+          "asin": "B00UYJHLFY",
+          "title": "Rimmel 60 Seconds Super Shine Nail Polish, 315 Queen Of Tarts, Quick-Dry Nail Polish, Ultra-Shiny Finish, Easy to Apply, Vibr"
+        },
+        {
+          "rank": 27,
+          "asin": "B07C5HVQSL",
+          "title": "Spa Luxetique Christmas Gifts for Women, 8pcs Rose Spa Bath Gift Sets with Body Lotion, Body Butter, Bath Bombs, Birthday Gif"
+        },
+        {
+          "rank": 28,
+          "asin": "B0FJYJRPBM",
+          "title": "Starface Star Balm® Very Vanilla, Hydrating Lip Balm & Moisturiser, 0.15 oz | Long-Lasting Hydration, Soothes Chapped Lips •"
+        },
+        {
+          "rank": 29,
+          "asin": "B07C5R51Q9",
+          "title": "CeraVe Hydrating Cleanser, for normal to dry skin, contains Hyaluronic Acid and 3 essential ceramides, facial cleanser for se"
+        },
+        {
+          "rank": 30,
+          "asin": "B000SDQ224",
+          "title": "Eylure DYBROW Eyebrow Dye Kit, Dark Brown"
+        },
+        {
+          "rank": 31,
+          "asin": "B0BPXT3GBN",
+          "title": "medicube Triple Collagen Cream for Hydrating & Firming | Moisturizer with Hyaluronic Acid, Premium Elastin, Shea Butter - Wri"
+        },
+        {
+          "rank": 32,
+          "asin": "B09C1B7BH5",
+          "title": "medicube Facial Cleanser Zero Foam Cleanser for Pore & Excess Oil Care | Daily Gentle Cleansing Foam - Excess Sebum Control,"
+        },
+        {
+          "rank": 33,
+          "asin": "B07NBPSNC4",
+          "title": "Just for men Moustache & Beard Dark Brown Dye | Eliminates grey for a thicker & fuller look, made with coconut oil & aloe ver"
+        },
+        {
+          "rank": 34,
+          "asin": "B0G35QMQ82",
+          "title": "Schwarzkopf LIVE Intense Colour Hair Dye, 099 Deep Black"
+        },
+        {
+          "rank": 35,
+          "asin": "B0G11L8F7C",
+          "title": "medicube PDRN Pink Peptide Ampoule Sheet Mask 6EA | Sheet Mask for Uneven Skin Tone Care, Glow & Hydration - Korean Skincare,"
+        },
+        {
           "rank": 36,
-          "asin": "B0C7N36SRY",
-          "title": "Rimmel Lasting Finish 35Hr Foundation 200 Soft Beige, Full Coverage, Hydrating, SPF20, Hyaluronic Acid, Vitamin E, 2% Niacina"
+          "asin": "B0FPDB8ZGS",
+          "title": "by Amazon Cotton Buds, 100% Cotton, 200 Units"
         },
         {
           "rank": 37,
+          "asin": "B0054QM152",
+          "title": "HUGO Just Different - Eau de Toilette for Him - Aromatic Fragrance with Notes of Iced Mint, Freesia, Basil, and Cashmeran - M"
+        },
+        {
+          "rank": 38,
           "asin": "B08WR5G8SN",
           "title": "Miss So...? Mini Galore Womens Body fragrance Gift Set 4x50ml"
         },
         {
-          "rank": 38,
-          "asin": "B0DSLLKXKZ",
-          "title": "Mylee Gel Nail Polish 8ml [Queen Of Hearts] - UV/LED Soak-Off Nail Art | Manicure Pedicure for Professional, Salon & Home Use"
-        },
-        {
           "rank": 39,
-          "asin": "B00M9B66BU",
-          "title": "REVLON PROFESSIONAL UniqOne Hair Treatment | All-in-One Heat Moisturizing Leave-In with 10 Benefits, Repair for Damaged Hair,"
+          "asin": "B0C7N36SRY",
+          "title": "Rimmel Lasting Finish 35Hr Foundation 200 Soft Beige, Full Coverage, Hydrating, SPF20, Hyaluronic Acid, Vitamin E, 2% Niacina"
         },
         {
           "rank": 40,
-          "asin": "B0GHMZXX8Y",
-          "title": "medicube PDRN Pink Collagen Volume Multi Balm Stick - Face & Body Balm | Volufiline, PDRN, NAD, Collagen - Under-Eyes, Neck,"
+          "asin": "B0H76BSZ12",
+          "title": "Original Source Socks N’ Suds Gift Set with Crisp Apple and Lemon & Tea Tree Shower Gels, 100% Natural Fragrance, Vegan Body"
         },
         {
           "rank": 41,
-          "asin": "B0054QM152",
-          "title": "HUGO Just Different - Eau de Toilette for Him - Aromatic Fragrance with Notes of Iced Mint, Freesia, Basil, and Cashmeran - M"
+          "asin": "B00M9B66BU",
+          "title": "REVLON PROFESSIONAL UniqOne Hair Treatment | All-in-One Heat Moisturizing Leave-In with 10 Benefits, Repair for Damaged Hair,"
         },
         {
           "rank": 42,
@@ -694,44 +694,44 @@
         },
         {
           "rank": 44,
-          "asin": "B08CFSS35N",
-          "title": "Rimmel Lasting Finish 8HR Lip Liner, Cappuccino, Highly Pigmented Formula, Long-Wearing Creamy Colour, Precise Application an"
+          "asin": "B0GHMZXX8Y",
+          "title": "medicube PDRN Pink Collagen Volume Multi Balm Stick - Face & Body Balm | Volufiline, PDRN, NAD, Collagen - Under-Eyes, Neck,"
         },
         {
           "rank": 45,
-          "asin": "B07VRLPNY1",
-          "title": "Revolution Precise Brow Pencil, Dark Brown, 0.05g | Dual-Sided, Ultra-Fine Pencil Tool, Includes Spoolie Brush, Vegan & Cruel"
+          "asin": "B0DSLLKXKZ",
+          "title": "Mylee Gel Nail Polish 8ml [Queen Of Hearts] - UV/LED Soak-Off Nail Art | Manicure Pedicure for Professional, Salon & Home Use"
         },
         {
           "rank": 46,
-          "asin": "B0G11L8F7C",
-          "title": "medicube PDRN Pink Peptide Ampoule Sheet Mask 6EA | Sheet Mask for Uneven Skin Tone Care, Glow & Hydration - Korean Skincare,"
-        },
-        {
-          "rank": 47,
           "asin": "B00BJ0QHFW",
           "title": "Jimmy Choo Flash Eau de Parfum"
         },
         {
+          "rank": 47,
+          "asin": "B0CW1W968T",
+          "title": "Sanctuary Spa Signature Treats Gift Set, Vegan, Gift For Women, Birthday Gift, Womens Gift Sets, Self Care Gift"
+        },
+        {
           "rank": 48,
-          "asin": "B0H76BSZ12",
-          "title": "Original Source Socks N’ Suds Gift Set with Crisp Apple and Lemon & Tea Tree Shower Gels, 100% Natural Fragrance, Vegan Body"
+          "asin": "B07VRLPNY1",
+          "title": "Revolution Precise Brow Pencil, Dark Brown, 0.05g | Dual-Sided, Ultra-Fine Pencil Tool, Includes Spoolie Brush, Vegan & Cruel"
         },
         {
           "rank": 49,
-          "asin": "B07L5WH74Y",
-          "title": "Garnier Hair Food Multi-use, 3-in-1 Hair Treatment Mask, Coconut, 400ml | Up to 48H Anti- Frizz, 97% Natural Origin Ingredien"
+          "asin": "B08CFSS35N",
+          "title": "Rimmel Lasting Finish 8HR Lip Liner, Cappuccino, Highly Pigmented Formula, Long-Wearing Creamy Colour, Precise Application an"
         },
         {
           "rank": 50,
-          "asin": "B09P1Z8TKZ",
-          "title": "NIVEA Double Effect Waterproof Eye Make-Up Remover, 125 ml | Daily Use Face Cleanser with Cornflower Extract and Biotin, Regu"
+          "asin": "B07D395945",
+          "title": "Tangle Teezer Ultimate Detangler Hairbrush - For Wet & Dry Hair - Detangling Brush for All Hair Types - Two-Tiered Teeth Redu"
         }
       ]
     },
     "DE": {
       "country": "DE",
-      "observed_at_utc": "2026-12-04T01:52:17.197265+00:00",
+      "observed_at_utc": "2026-12-19T01:32:08.066730+00:00",
       "category": "beauty",
       "limit": 50,
       "provider": "Decodo",
@@ -741,259 +741,259 @@
       "items": [
         {
           "rank": 1,
-          "asin": "B08P4YPB8Q",
-          "title": "Maybelline New York Sky High Mascara für extreme Länge & volles Volumen, Tower Flex Bürste für Definition bis in die Spitzen,"
+          "asin": "B0B2RM68G2",
+          "title": "BIODANCE Bio-Collagen Real Deep Mask for Pore Treatment (4ea) | Kollagen Maske mit Oligo-Hyaluron, verfeinert Poren, strafft,"
         },
         {
           "rank": 2,
-          "asin": "B0B2RM68G2",
-          "title": "Biodance Bio-Collagen Real Deep Mask 4er Pack - Gesichtsmasken, Maske Gesicht, Gesichtsmaske Frauen, Gesichtsmaske, Face Mask"
-        },
-        {
-          "rank": 3,
-          "asin": "B0DK4Y2YP3",
-          "title": "celimax The Vita A Retinal Shot Tightening Booster, 15ml | 0,1% Retinal, 3% Matryxyl, Hochwirksames Retinoid, Anti-Aging, Por"
-        },
-        {
-          "rank": 4,
-          "asin": "B09V8JNGD4",
-          "title": "Mixa Creme für trockene, raue & unebene Haut, Urea Cica Repair + Jar, 400ml | Mit 10% Urea & Aminosäure, reparierende Bodylot"
-        },
-        {
-          "rank": 5,
-          "asin": "B000RPLZAM",
-          "title": "Boss Bottled Eau de Toilette für Männer"
-        },
-        {
-          "rank": 6,
-          "asin": "B09V7Z4TJG",
-          "title": "medicube Zero Pore Pad 2.0 Peeling Tonerpads für Porenpflege | Doppelseitiges Gesichtspad mit 4,5% AHA & 0,45% BHA, Milchsäur"
-        },
-        {
-          "rank": 7,
-          "asin": "B0BFQ9RD5B",
-          "title": "d'alba Piedmont Italienischer Weißer Trüffel First Spray Serum (100ml) | Feuchtigkeitsspendendes Gesichtsspray, Strahlende Ha"
-        },
-        {
-          "rank": 8,
-          "asin": "B0BJFLVCZK",
-          "title": "La Roche-Posay Cicaplast Baume B5+ Reparierender Wundpflege-Balsam, 100 ml | Bei geschädigter, gereizter Haut, SOS-Pflege ohn"
-        },
-        {
-          "rank": 9,
-          "asin": "B01MDTVZTZ",
-          "title": "THE ORDINARY Niacinamid 10% + Zink 1%, 30ml"
-        },
-        {
-          "rank": 10,
-          "asin": "B0DCZXV6HL",
-          "title": "Tangle Teezer Ultimate Detangler Haarbürste – Nasses & Trockenes Haar – Entwirrungsbürste für Alle Haartypen – Zweistufige Bo"
-        },
-        {
-          "rank": 11,
-          "asin": "B07H3GLW6Q",
-          "title": "Wella Professionals KOLESTON PERFECT Pure Naturals - 6/0 Dunkelblond (60ml) | Permanente Haarfarbe, Professionelle Coloration"
-        },
-        {
-          "rank": 12,
-          "asin": "B09SZ5JX2Y",
-          "title": "d'alba Piedmont Weißer Trüffel Double Serum All-in-one Multi Balm | Vegane Hautpflege, 3-in-1 Augenpflege mit Weißem Trüffel"
-        },
-        {
-          "rank": 13,
-          "asin": "B00017Y63O",
-          "title": "Biotherm Lait Corporel L'Original, Bodylotion für trockene Haut | Mit Life Plankton, feuchtigkeitsspendende Bodylotion, 48h F"
-        },
-        {
-          "rank": 14,
-          "asin": "B09JVNZVH3",
-          "title": "Beauty of Joseon Relief Sun Rice SPF Sonnencreme | Tägliche koreanische Hautpflege und feuchtigkeitsspendender koreanischer S"
-        },
-        {
-          "rank": 15,
-          "asin": "B093VK76NH",
-          "title": "KIKO Milano 3D Hydra Lipgloss - Farbton 32 Pearly Natural Rose | Feuchtigkeitsspendend | 3D-Volumeneffekt | Nicht Klebrig | F"
-        },
-        {
-          "rank": 16,
-          "asin": "B00CZCD63O",
-          "title": "REVLON PROFESSIONAL EQUAVE Hydro Instant Detangling Conditioner, 200 ml, entwirrender Leave in Sprühconditioner für normales"
-        },
-        {
-          "rank": 17,
-          "asin": "B08DJ18C85",
-          "title": "Remington Haartrockner Ionen [leicht, Diffusor & Stylingdüse] schwarz (2200W, Keramik-Ionen: schonendes Styling & gleichmäßig"
-        },
-        {
-          "rank": 18,
-          "asin": "B0C466CNT2",
-          "title": "Lip Smacker, Coca Cola Tin Collection, Lippenbalsam Set | 6 Geschmacksrichtungen von Coca-Cola, Fanta und Sprite in Sammlerbo"
-        },
-        {
-          "rank": 19,
-          "asin": "B078VBX61T",
-          "title": "Jean & Len Handseife Rosemary & Ginger, ohne Parabene, 250 ml | Reinigt beanspruchte Hände, für die tägliche Anwendung, Flüss"
-        },
-        {
-          "rank": 20,
-          "asin": "B0B7RQ46LD",
-          "title": "CeraVe porentiefe Reinigung Waschgel für das Gesicht gegen Pickel, 236 ml | Für zu Unreinheiten neigende Haut. Befreit Poren"
-        },
-        {
-          "rank": 21,
-          "asin": "B07FTXBNVL",
-          "title": "Real Techniques Everyday Essentials Brush & Sponge Set, 5 Stück | Pinselset mit Makeup Schwamm für Foundation, Blush und Lids"
-        },
-        {
-          "rank": 22,
-          "asin": "B0F2TQW9QD",
-          "title": "BIONOBLE Rosmarinöl Haare Bio - Haaröl Wachstum, Kopfhaut Öl, Bart - 50ml | 100% Natürlich, Hexanfrei - Rosmarin Öl, Rosemary"
-        },
-        {
-          "rank": 23,
-          "asin": "B07FFGQY8V",
-          "title": "Wella Professionals KOLESTON OPTIMAL Pure Naturals - 8/0 Hellblond (60ml) | Coloration mit bis zu 100 Prozent Grauabdeckung u"
-        },
-        {
-          "rank": 24,
-          "asin": "B083JKPCFB",
-          "title": "Kérastase Genesis Serum ml | Anti-Chute Fortifiant für geschwächtes Haar"
-        },
-        {
-          "rank": 25,
-          "asin": "B0GD6R7CFJ",
-          "title": "Biodance Collagen Peptide Augenpads, Anti-Falten-Pads für Gesicht und Lachfalten, Augenmaske gegen feine Linien, Tränensäcke"
-        },
-        {
-          "rank": 26,
-          "asin": "B00M9B66BU",
-          "title": "REVLON PROFESSIONAL UniqOne Hair Treatment Classic, Sprühkur für mehr Volumen, Geschmeidigkeit & bessere Kämmbarkeit, Haarpfl"
-        },
-        {
-          "rank": 27,
-          "asin": "B09QXNHHK5",
-          "title": "Ninabella Haarbürste ohne Ziepen - Detangler Bürste, Entwirrbürste & Lockenbürste für feines und langes Haar - Haarbürste Dam"
-        },
-        {
-          "rank": 28,
-          "asin": "B003JSEGNC",
-          "title": "Effaclar Schäumendes Reinigungsgel für zu Akne neigende Haut | Reinigungsgel gegen Pickel & Mitesser. Reguliert Talg, mattier"
-        },
-        {
-          "rank": 29,
-          "asin": "B01LEJ5MSK",
-          "title": "COSRX Advanced Snail 92% All in One Cream | Schneckenschleim Creme mit Hyaluron | Anti Pickel Anti Falten Gesichtscreme | für"
-        },
-        {
-          "rank": 30,
-          "asin": "B0FVT77ZLL",
-          "title": "Anua Pdrn Collagen Glow Facial Serum Spray, Korean Skincare, 100ml | Feuchtigkeitsspendender Gesichtsspray, mit Hyaluronsäure"
-        },
-        {
-          "rank": 31,
-          "asin": "B0DWFLY18Y",
-          "title": "Anua PDRN Hyaluronic Acid 100 Moisturizing Cream, 60ml | Leichte, Feuchtigkeitsspendende Gesichtscreme mit Lachs-DNA für Glas"
-        },
-        {
-          "rank": 32,
           "asin": "B0HHN5815F",
           "title": "Rituals Sakura Kleines Geschenkset, Kirschblüten-Bade- und Körperpflege | Premium Luxus-Set | Kirschblüte & Reismilch-Duft |"
         },
         {
-          "rank": 33,
-          "asin": "B086GHJFJY",
-          "title": "REMINGTON Haartrockner AC9140B PROluxe Midnight | 150 km/h Luftstrom Für Schnelles Trocknen, OPTIheat-Technologie, Ionenpfleg"
+          "rank": 3,
+          "asin": "B08P4YPB8Q",
+          "title": "Maybelline New York Sky High Mascara für extreme Länge & volles Volumen, Tower Flex Bürste für Definition bis in die Spitzen,"
         },
         {
-          "rank": 34,
-          "asin": "B06Y1YBBMV",
-          "title": "Wella Professionals FUSION INTENSE Repair Shampoo (1l) | Tiefenreinigungsshampoo, Haarshampoo für bessere Kämmbarkeit, Haarpf"
+          "rank": 4,
+          "asin": "B09TRKPCT1",
+          "title": "Satin Naturel 4 Luxuriöse Bio Badebomben, Wellness Geschenkset | Vegane Premium-Badekugeln mit Bio-Sheabutter - ein verwöhnen"
         },
         {
-          "rank": 35,
-          "asin": "B0DBF65JYY",
-          "title": "medicube PDRN Pink Peptid Serum mit Lachs-DNA 30ml | Glow Serum, Peptide, Niacinamid, Feuchtigkeit, Straffende Pflege, Ebenmä"
+          "rank": 5,
+          "asin": "B0DK4Y2YP3",
+          "title": "celimax The Vita A Retinal Shot Tightening Booster, 15ml | 0,1% Retinal, 3% Matryxyl, Hochwirksames Retinoid, Anti-Aging, Por"
         },
         {
-          "rank": 36,
+          "rank": 6,
+          "asin": "B0GD6R7CFJ",
+          "title": "BIODANCE Collagen Peptide Eye Patches for Fine Lines (60 count) | Augenpads gegen Falten & Lachfalten, Kollagen, Peptide & Ex"
+        },
+        {
+          "rank": 7,
+          "asin": "B00017Y63O",
+          "title": "Biotherm Lait Corporel L'Original, Bodylotion für trockene Haut | Mit Life Plankton, feuchtigkeitsspendende Bodylotion, 48h F"
+        },
+        {
+          "rank": 8,
+          "asin": "B09V7Z4TJG",
+          "title": "medicube Zero Pore Pad 2.0 Peeling Tonerpads für Porenpflege | Doppelseitiges Gesichtspad mit 4,5% AHA & 0,45% BHA, Milchsäur"
+        },
+        {
+          "rank": 9,
+          "asin": "B07DBS1RV9",
+          "title": "KIKO Milano 3D Hydra Lipgloss - Farbton 17 Pearly Mauve | Feuchtigkeitsspendend | 3D-Volumeneffekt | Nicht Klebrig | Flockier"
+        },
+        {
+          "rank": 10,
+          "asin": "B07S9JFN7W",
+          "title": "KIKO Milano Lip Volume Tutu Rose - Farbton Tutu Rose | Lippenpflege | Volumeneffekt | Natürliche Farbe | Langanhaltend"
+        },
+        {
+          "rank": 11,
+          "asin": "B078VBX61T",
+          "title": "Jean & Len Handseife Rosemary & Ginger, ohne Parabene, 250 ml | Reinigt beanspruchte Hände, für die tägliche Anwendung, Flüss"
+        },
+        {
+          "rank": 12,
+          "asin": "B0BFQ9RD5B",
+          "title": "d'alba Piedmont Italienischer Weißer Trüffel First Spray Serum (100ml) | Feuchtigkeitsspendendes Gesichtsspray, Strahlende Ha"
+        },
+        {
+          "rank": 13,
+          "asin": "B08DJ18C85",
+          "title": "Remington Haartrockner Ionen [leicht, Diffusor & Stylingdüse] schwarz (2200W, Keramik-Ionen: schonendes Styling & gleichmäßig"
+        },
+        {
+          "rank": 14,
+          "asin": "B0C466CNT2",
+          "title": "Lip Smacker, Coca Cola Tin Collection, Lippenbalsam Set | 6 Geschmacksrichtungen von Coca-Cola, Fanta und Sprite in Sammlerbo"
+        },
+        {
+          "rank": 15,
+          "asin": "B0DFM8RG6B",
+          "title": "RITUALS Sakura Duschschaum Vorteilspack, Kirschblüte, 3 x 200 ml | Reichhaltiger Duschschaum, luxuriöse Reinigung, Signature-"
+        },
+        {
+          "rank": 16,
           "asin": "B0DRCQ4PBG",
           "title": "Wavytalk Thermobürste Rundbürste Blowout Boost für trockenes Haar Volumen | Für Blowouts, Wellen & Pony-Styling, Ionentechnik"
         },
         {
-          "rank": 37,
-          "asin": "B07D395945",
-          "title": "Tangle Teezer Ultimate Detangler Haarbürste – Für Nasses & Trockenes Haar – Entwirrungsbürste für Alle Haartypen – Zweistufig"
+          "rank": 17,
+          "asin": "B01MDTVZTZ",
+          "title": "THE ORDINARY Niacinamid 10% + Zink 1%, 30ml"
         },
         {
-          "rank": 38,
-          "asin": "B071914GGL",
-          "title": "The Ordinary Glycolic Acid 7% Exfoliating Toner, Aufhellender und glättender täglicher Toner für einen gleichmäßigeren Hautto"
+          "rank": 18,
+          "asin": "B09SZ5JX2Y",
+          "title": "d'alba Piedmont Weißer Trüffel Double Serum All-in-one Multi Balm | Vegane Hautpflege, 3-in-1 Augenpflege mit Weißem Trüffel"
         },
         {
-          "rank": 39,
-          "asin": "B0FKGJYFC8",
-          "title": "Dr. Althea 345 Relief Cream, Feuchtigkeits-Gel-Creme mit Niacinamid und Panthenol für empfindliche Haut, 50 ml"
+          "rank": 19,
+          "asin": "B083JKPCFB",
+          "title": "Kérastase Genesis Serum ml | Anti-Chute Fortifiant für geschwächtes Haar"
         },
         {
-          "rank": 40,
-          "asin": "B0DX122DHW",
-          "title": "Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum, 30ml | Gesichtsserum für Unreine & Empfindliche Haut, Hydratisierende H"
+          "rank": 20,
+          "asin": "B07MZBQJHG",
+          "title": "Ninabella Haarbürste ohne Ziepen - Detangler Bürste, Entwirrbürste & Lockenbürste für feines und langes Haar - Haarbürste Dam"
         },
         {
-          "rank": 41,
-          "asin": "B01N5QC1CL",
-          "title": "M. Asam Magic Finish Make Up Mousse Classic (30ml) | 4-in-1 Primer, Make up, Puder & Concealer, Kaschiert, Gleicht aus, Versc"
-        },
-        {
-          "rank": 42,
+          "rank": 21,
           "asin": "B0CN4YS3PT",
           "title": "Kneipp Aroma-Pflegedusche So schön, dass es Dich gibt, Duschgel mit natürlichen Extrakten aus Kornblume, Malve und natürlich"
         },
         {
-          "rank": 43,
-          "asin": "B0BBXZ2LYF",
-          "title": "Neutrogena Sofort einziehende Handcreme, 75 ml | Leichte und nicht fettende Feuchtigkeitscreme, Handcreme mit Glycerin + Vita"
+          "rank": 22,
+          "asin": "B0HHN6MHTV",
+          "title": "Rituals Ayurveda Kleines Geschenkset, Badepflege mit Rose und Mandel | Premium Selbstpflege-Set | Indische Rose & Süßalmandel"
         },
         {
-          "rank": 44,
-          "asin": "B01MYEZPC8",
-          "title": "The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides), Hyaluronsäure + B5 (mit Ceramiden), Tiefenwirksames Hydrationsserum fü"
+          "rank": 23,
+          "asin": "B07FFJ3MY3",
+          "title": "Wella Professionals KOLESTON PERFECT Pure Naturals - 7/0 Mittelblond (60ml) | Professionelle Coloration mit bis zu 100% Graua"
         },
         {
-          "rank": 45,
-          "asin": "B0CX9CW6B1",
-          "title": "Kneipp Geschenkset Schaumbad Lieblinge - Geschenkpackung mit 3 beliebten Badezusätzen von Kneipp - Enthält 2x Aroma-Pflegesch"
+          "rank": 24,
+          "asin": "B07D395945",
+          "title": "Tangle Teezer Ultimate Detangler Haarbürste – Für Nasses & Trockenes Haar – Entwirrungsbürste für Alle Haartypen – Zweistufig"
         },
         {
-          "rank": 46,
-          "asin": "B0D9WDQ5SC",
-          "title": "Yeauty Energy Elixir Eye Pad Mask - Anti-Aging Augenpads mit Vitamin C | Kühlende Augenmaske gegen Augenringe & Schwellungen"
+          "rank": 25,
+          "asin": "B0FFN9SMND",
+          "title": "L'OCCITANE - Handcreme - Leichte Textur und zarter Duft - Made in France"
         },
         {
-          "rank": 47,
-          "asin": "B0D1G7XF9X",
-          "title": "medicube Zero Pore Blackhead Mud Maske für Porenreinigung | AHA BHA PHA Tonerde-Maske, Poren& Mitesserpflege, kühlendes Hautg"
+          "rank": 26,
+          "asin": "B00007KQF8",
+          "title": "Boss Bottled Eau de Toilette für Männer"
         },
         {
-          "rank": 48,
-          "asin": "B00AI7COA4",
-          "title": "Rexona Maximum Protection Anti Transpirant Deo Creme Clean Scent 45 ml | Deodorant mit 96 Stunden Schutz vor Schweiß und Körp"
+          "rank": 27,
+          "asin": "B09JVNZVH3",
+          "title": "Beauty of Joseon Relief Sun Rice SPF Sonnencreme | Tägliche koreanische Hautpflege und feuchtigkeitsspendender koreanischer S"
         },
         {
-          "rank": 49,
+          "rank": 28,
+          "asin": "B0GV4SG697",
+          "title": "Kneipp Duschglück Geschenkset - für ein besonderes Duscherlebnis - 3x 75ml"
+        },
+        {
+          "rank": 29,
+          "asin": "B0BWJV7BBC",
+          "title": "Geschenke für Frauen, SPA LUXETIQUE Weihnachtsgeschenke, 8tlg Rosenduft Bade Geschenkset Frauen, Geburtstagsgeschenk, Wellnes"
+        },
+        {
+          "rank": 30,
+          "asin": "B0H2Z86F3X",
+          "title": "essence JUICY BOMB mini shiny lipgloss set, sofortiges Ergebnis, Nr. (30ml) | Sofortiges Ergebnis, Mini-Lipgloss-Set mit Anhä"
+        },
+        {
+          "rank": 31,
+          "asin": "B0CM2ZP6G5",
+          "title": "Vavabox A-Z Personalisierte Kosmetiktasche - Geschenk Frauen, Schwarz M | Geburtstagsgeschenk für Freundin Schwester Mädchen"
+        },
+        {
+          "rank": 32,
+          "asin": "B0DX122DHW",
+          "title": "Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum, 30ml | Gesichtsserum für Unreine & Empfindliche Haut, Hydratisierende H"
+        },
+        {
+          "rank": 33,
+          "asin": "B09V8JNGD4",
+          "title": "Mixa Creme für trockene, raue & unebene Haut, Urea Cica Repair + Jar, 400ml | Mit 10% Urea & Aminosäure, reparierende Bodylot"
+        },
+        {
+          "rank": 34,
+          "asin": "B0F2TQW9QD",
+          "title": "BIONOBLE Rosmarinöl Haare Bio - Haaröl Wachstum, Kopfhaut Öl, Bart - 50ml | 100% Natürlich, Hexanfrei - Rosmarin Öl, Rosemary"
+        },
+        {
+          "rank": 35,
           "asin": "B0FL19R14K",
           "title": "MERODA® Changing Foundation SPF 30 [LIGHT TO MEDIUM SKIN] - Foundation Color Changing - Farbwechselnde Foundation für Reife H"
         },
         {
+          "rank": 36,
+          "asin": "B08ZXY1B7H",
+          "title": "MUGLER Alien Eau de Parfum für Damen, holzig-blumig, duftet nach Amber | Steht für Selbstentfaltung und Strahlkraft; verkörpe"
+        },
+        {
+          "rank": 37,
+          "asin": "B0D1G7XF9X",
+          "title": "medicube Zero Pore Blackhead Mud Maske für Porenreinigung | AHA BHA PHA Tonerde-Maske, Poren& Mitesserpflege, kühlendes Hautg"
+        },
+        {
+          "rank": 38,
+          "asin": "B0DCZXV6HL",
+          "title": "Tangle Teezer Ultimate Detangler Haarbürste – Nasses & Trockenes Haar – Entwirrungsbürste für Alle Haartypen – Zweistufige Bo"
+        },
+        {
+          "rank": 39,
+          "asin": "B0DBF65JYY",
+          "title": "medicube PDRN Pink Peptid Serum mit Lachs-DNA 30ml | Glow Serum, Peptide, Niacinamid, Feuchtigkeit, Straffende Pflege, Ebenmä"
+        },
+        {
+          "rank": 40,
+          "asin": "B0BQJBFZT2",
+          "title": "Old Spice Captain 3-in-1 Duschgel & Shampoo für Männer, 1L, langanhaltender, frischer Duft in Parfümqualität, Tiefenreinigung"
+        },
+        {
+          "rank": 41,
+          "asin": "B0D2KNGFZP",
+          "title": "BLOOMORA Gemischte Augenpads (30 Paare) - Eye Pads mit Niacinamid & Hyaluron - Augenpads Gegen Augenringe - Augenringe Entfer"
+        },
+        {
+          "rank": 42,
+          "asin": "B0B18RNMDZ",
+          "title": "Wella Professionals Shinefinity Glaze – Haarschonende Tönung – demi-permanent, pH-neutral & ohne Ammoniak - Für natürlichen G"
+        },
+        {
+          "rank": 43,
+          "asin": "B0G52CKKMT",
+          "title": "Maybelline New York Sky Tubes Mascara, maximale Länge, Schwarz, 7,2 ml | Tubing-Technologie für maximale Länge, mit Sheabutte"
+        },
+        {
+          "rank": 44,
+          "asin": "B0GCC2JV65",
+          "title": "medicube NAD EGF Straffendes Serum für Gesicht & Hals | Anti-Aging Serum, EGF Peptid, NAD, Kollagen, Elastizitätspflege, Pore"
+        },
+        {
+          "rank": 45,
+          "asin": "B0HC32JXQ4",
+          "title": "48000Pcs 60Farben Bedazzling Kit Strasssteine für Nägel, 3mm Glitzersteine Bedazzler Kit mit Pinzette & Wachsstift,Flatback J"
+        },
+        {
+          "rank": 46,
+          "asin": "B00CZCD63O",
+          "title": "REVLON PROFESSIONAL Equave Hydro Instant Detangling Conditioner | Entwirrender 2-Phasen Leave In Conditioner für normales bis"
+        },
+        {
+          "rank": 47,
+          "asin": "B0CS68SFRB",
+          "title": "by Amazon Sensitive Handseife Nachfüllpack, 2 x 1000 ml"
+        },
+        {
+          "rank": 48,
+          "asin": "B071914GGL",
+          "title": "The Ordinary Glycolic Acid 7% Exfoliating Toner, Aufhellender und glättender täglicher Toner für einen gleichmäßigeren Hautto"
+        },
+        {
+          "rank": 49,
+          "asin": "B0DCZ6R4KM",
+          "title": "Parima Weihnachtsgeschenke für Teenager Mädchen, Buchstaben Kosmetiktasch L | Geschenke für Teenager Mädchen, Kosmetiktasche"
+        },
+        {
           "rank": 50,
-          "asin": "B01D4M09VA",
-          "title": "L'Oréal Paris Ansatz-Kaschierspray für stufenlose und natürliche Übergänge, Kaschiert bis zur nächsten Haarwäsche, Magic Reto"
+          "asin": "B0FJLNLKSJ",
+          "title": "d'alba Piedmont Weißer Trüffel Intensive The Real Augenpads (68 Stück) | Gegen Tränensäcke und Augenringe, Anti-Aging, Feucht"
         }
       ]
     },
     "FR": {
       "country": "FR",
-      "observed_at_utc": "2026-12-18T01:40:37.090327+00:00",
+      "observed_at_utc": "2026-12-19T01:32:08.066730+00:00",
       "category": "beauty",
       "limit": 50,
       "provider": "Decodo",
@@ -1053,13 +1053,13 @@
         },
         {
           "rank": 11,
-          "asin": "B01MDTVZTZ",
-          "title": "The Ordinary Niacinamide 10% + Zinc 1%, Brightening & Smoothing Serum for Blemish-Prone Skin, 30ml"
+          "asin": "B0B9NK1ZRX",
+          "title": "So…? Unique Grande Mini Mist Coffret Cadeau Brume Corporelle Parfumée Pour Femme (6x50ml)"
         },
         {
           "rank": 12,
-          "asin": "B0B9NK1ZRX",
-          "title": "So…? Unique Grande Mini Mist Coffret Cadeau Brume Corporelle Parfumée Pour Femme (6x50ml)"
+          "asin": "B01MDTVZTZ",
+          "title": "The Ordinary Niacinamide 10% + Zinc 1%, Brightening & Smoothing Serum for Blemish-Prone Skin, 30ml"
         },
         {
           "rank": 13,
@@ -1068,63 +1068,63 @@
         },
         {
           "rank": 14,
-          "asin": "B00T0C9XRK",
-          "title": "essence Lash PRINCESS false lash effect mascara effet faux cils (12ml) | Mascara volumateur avec brosse fibrée conique, Effet"
-        },
-        {
-          "rank": 15,
           "asin": "B0GHMZXX8Y",
           "title": "medicube Stick Baume Multi Volume PDRN Pink Collagène Visage & Corps | Volufiline, PDRN, NAD, Collagène, Soin yeux, cou, fron"
         },
         {
-          "rank": 16,
+          "rank": 15,
           "asin": "B0GHPFNC84",
-          "title": "Mixa Cica Réparation, 10 % d’urée, 400 ml | Répare dès la 1re utilisation, réduit les rugosités de 90 %, 100 h d’hydratation,"
+          "title": "Mixa Crème Cica Réparation Peaux Très Sèches Rugueuses Visage Corps 400ml | Répare dès la 1re utilisation, réduit les rugosit"
         },
         {
-          "rank": 17,
-          "asin": "B0GTMZYTXC",
-          "title": "Maybelline New York Cils Sensationnel Mascara Body Brick Brown 9,75ml | Brosse incurvée double hélice, Tenue 24h sans transfe"
-        },
-        {
-          "rank": 18,
-          "asin": "B0D1G7XF9X",
-          "title": "medicube Zero Pore Masque Argile Points Noirs Soin des Pores | Masque à l’argile AHA BHA PHA, Soin des pores, Points noirs, E"
-        },
-        {
-          "rank": 19,
-          "asin": "B071914GGL",
-          "title": "The Ordinary Tonique Exfoliant à l'Acide Glycolique 7%"
-        },
-        {
-          "rank": 20,
+          "rank": 16,
           "asin": "B0DXFVSWVJ",
           "title": "CARRYBOO - 540 Coton Pads Bébé 100% Bio - Ultra Doux pour Peaux Sensibles | Hypoallergénique - Change & Toilette - Fabriqués"
         },
         {
-          "rank": 21,
+          "rank": 17,
+          "asin": "B00T0C9XRK",
+          "title": "essence Lash PRINCESS false lash effect mascara effet faux cils (12ml) | Mascara volumateur avec brosse fibrée conique, Effet"
+        },
+        {
+          "rank": 18,
+          "asin": "B071914GGL",
+          "title": "The Ordinary Tonique Exfoliant à l'Acide Glycolique 7%"
+        },
+        {
+          "rank": 19,
           "asin": "B0GCC2JV65",
           "title": "medicube Sérum Raffermissant NAD EGF Visage & Cou 30 ml | Sérum anti-âge, Peptide EGF, NAD, Collagène, pour l'élasticité de l"
         },
         {
-          "rank": 22,
-          "asin": "B00JWVCHF4",
-          "title": "Garnier Olia Coloration Permanente Sans Ammoniaque Châtain Foncé 3.0 | 60% huiles naturelles, Technologie ODS, Améliore quali"
+          "rank": 20,
+          "asin": "B0D1G7XF9X",
+          "title": "medicube Zero Pore Masque Argile Points Noirs Soin des Pores | Masque à l’argile AHA BHA PHA, Soin des pores, Points noirs, E"
         },
         {
-          "rank": 23,
+          "rank": 21,
+          "asin": "B0GTMZYTXC",
+          "title": "Maybelline New York Cils Sensationnel Mascara Body Brick Brown 9,75ml | Brosse incurvée double hélice, Tenue 24h sans transfe"
+        },
+        {
+          "rank": 22,
           "asin": "B07DBS1RV9",
           "title": "KIKO Milano 3D Hydra Lipgloss - Teinte 17 Pearly Mauve | Hydratant | Effet Volume 3D | Non Collant | Applicateur Floqué | Lon"
         },
         {
-          "rank": 24,
+          "rank": 23,
           "asin": "B00AI7COA4",
           "title": "REXONA Maximum Protection Déodorant Femme Stick Clean Scent 45ml | Anti-Transpirant, 96h d'efficacité Anti-Transpiration & An"
         },
         {
+          "rank": 24,
+          "asin": "B00JWVCHF4",
+          "title": "Garnier Olia Coloration Permanente Sans Ammoniaque Châtain Foncé 3.0 | 60% huiles naturelles, Technologie ODS, Améliore quali"
+        },
+        {
           "rank": 25,
-          "asin": "B0CZ5VPJ81",
-          "title": "NYX Professional Makeup Buttermelt Blush Poudre Fondante Feeling Butta | Texture fondante crème-poudre, Tenue 12h sans transf"
+          "asin": "B0B7RQ46LD",
+          "title": "CeraVe - Gel Moussant Anti-Imperfections - Purifie la Peau en douceur et Réduit les Imperfections - Acide Salicylique, Argile"
         },
         {
           "rank": 26,
@@ -1133,18 +1133,18 @@
         },
         {
           "rank": 27,
-          "asin": "B0B7RQ46LD",
-          "title": "CeraVe - Gel Moussant Anti-Imperfections - Purifie la Peau en douceur et Réduit les Imperfections - Acide Salicylique, Argile"
+          "asin": "B0CZ5VPJ81",
+          "title": "NYX Professional Makeup Buttermelt Blush Poudre Fondante Feeling Butta | Texture fondante crème-poudre, Tenue 12h sans transf"
         },
         {
           "rank": 28,
-          "asin": "B0BRMYHMS5",
-          "title": "medicube Masque Wrapping Collagène Peel Off Nuit 75 ml | Soin hydratation & élasticité avec collagène hydrolysé, Pour un tein"
+          "asin": "B0DDCHNPBR",
+          "title": "BaByliss Smooth Finish 1200 – Brosse Soufflante 4‑en‑1 pour Sécher, Lisser, Donner du Volume & Coiffer, Technologie Ionique &"
         },
         {
           "rank": 29,
-          "asin": "B0DTKCN3Z4",
-          "title": "medicube Crème Capsule PDRN Pink Collagène ADN de Saumon | Crème légère éclat, PDRN, Niacinamide, Hydratation, Soin du teint"
+          "asin": "B0BRMYHMS5",
+          "title": "medicube Masque Wrapping Collagène Peel Off Nuit 75 ml | Soin hydratation & élasticité avec collagène hydrolysé, Pour un tein"
         },
         {
           "rank": 30,
@@ -1153,13 +1153,13 @@
         },
         {
           "rank": 31,
-          "asin": "B0BLCZX6XP",
-          "title": "Maybelline New York - Instant Effaceur - Anti-cernes/Correcteur Fluide - Teinte : Beige Rosé (01) - 6,8 ml"
+          "asin": "B088WCR8M3",
+          "title": "Azzaro Sport Eau de Toilette - Parfum pour homme frais et pur - Fragrance agrumée, aromatique et boisée - Pour un port quotid"
         },
         {
           "rank": 32,
-          "asin": "B0DDCHNPBR",
-          "title": "BaByliss Smooth Finish 1200 – Brosse Soufflante 4‑en‑1 pour Sécher, Lisser, Donner du Volume & Coiffer, Technologie Ionique &"
+          "asin": "B0BLCZX6XP",
+          "title": "Maybelline New York - Instant Effaceur - Anti-cernes/Correcteur Fluide - Teinte : Beige Rosé (01) - 6,8 ml"
         },
         {
           "rank": 33,
@@ -1168,8 +1168,8 @@
         },
         {
           "rank": 34,
-          "asin": "B07S9JFN7W",
-          "title": "KIKO Milano Lip Volume Tutu Rose - Teinte Tutu Rose | Soin des Lèvres | Effet Volume | Couleur Naturelle | Longue Tenue"
+          "asin": "B0DTKCN3Z4",
+          "title": "medicube Crème Capsule PDRN Pink Collagène ADN de Saumon | Crème légère éclat, PDRN, Niacinamide, Hydratation, Soin du teint"
         },
         {
           "rank": 35,
@@ -1178,43 +1178,43 @@
         },
         {
           "rank": 36,
-          "asin": "B088WCR8M3",
-          "title": "Azzaro Sport Eau de Toilette - Parfum pour homme frais et pur - Fragrance agrumée, aromatique et boisée - Pour un port quotid"
-        },
-        {
-          "rank": 37,
           "asin": "B0038E8OOO",
           "title": "essence LONG-LASTING eye pencil crayon yeux longue tenue, pratique (0.28g) | Longue tenue, Regard mis en valeur, Eyeliner, Mé"
         },
         {
+          "rank": 37,
+          "asin": "B07S9JFN7W",
+          "title": "KIKO Milano Lip Volume Tutu Rose - Teinte Tutu Rose | Soin des Lèvres | Effet Volume | Couleur Naturelle | Longue Tenue"
+        },
+        {
           "rank": 38,
-          "asin": "B0DWMSM6Y9",
-          "title": "medicube Sérum Contour des Yeux PDRN ADN de Saumon & Pink Peptides | Rétinol 99%, PDRN, Niacinamide, Hydratation, Soin des ri"
-        },
-        {
-          "rank": 39,
-          "asin": "B07P9TJL9V",
-          "title": "Lotus Coton-Tiges en Papier et Coton Bio - Sachet 160 Bâtonnets | Coton 100% bio - Multi-usages - Sachet refermable Minigrip"
-        },
-        {
-          "rank": 40,
           "asin": "B00QJQ7SDQ",
           "title": "Maybelline New York Mascara Cil Sensational Volume Noir Very Black 9,4ml | Brosse 6 tailles picots, Enrichi huile de rose, Ci"
         },
         {
-          "rank": 41,
-          "asin": "B0DGTMR754",
-          "title": "medicube Masque Gel PDRN Pink Collagène ADN de Saumon x4 | Masque de nuit, Effet peau de verre, Hydratation, Élasticité, Ferm"
+          "rank": 39,
+          "asin": "B0DWMSM6Y9",
+          "title": "medicube Sérum Contour des Yeux PDRN ADN de Saumon & Pink Peptides | Rétinol 99%, PDRN, Niacinamide, Hydratation, Soin des ri"
         },
         {
-          "rank": 42,
+          "rank": 40,
           "asin": "B07KGT94LB",
           "title": "Maybelline New York Tattoo Liner Crayon Gel Yeux Waterproof 36h Deep Onyx | Effet tatouage longue tenue, Ultra saturé en pigm"
         },
         {
-          "rank": 43,
+          "rank": 41,
           "asin": "B0DBF65JYY",
           "title": "medicube Sérum PDRN Pink Peptides à l'ADN de Saumon | Sérum éclat, Peptides, Niacinamide, Hydratation, Soin raffermissant, Te"
+        },
+        {
+          "rank": 42,
+          "asin": "B07P9TJL9V",
+          "title": "Lotus Coton-Tiges en Papier et Coton Bio - Sachet 160 Bâtonnets | Coton 100% bio - Multi-usages - Sachet refermable Minigrip"
+        },
+        {
+          "rank": 43,
+          "asin": "B0DGTMR754",
+          "title": "medicube Masque Gel PDRN Pink Collagène ADN de Saumon x4 | Masque de nuit, Effet peau de verre, Hydratation, Élasticité, Ferm"
         },
         {
           "rank": 44,
@@ -1223,23 +1223,23 @@
         },
         {
           "rank": 45,
-          "asin": "B007BJEKIQ",
-          "title": "BaByliss Boucleur 32mm Curling Iron-Cylindre à revêtement Pro Satin Touch,10 réglages de température,Montée en température ra"
-        },
-        {
-          "rank": 46,
           "asin": "B07RB9GXGR",
           "title": "BIONOBLE Huile de Jojoba Bio - Cheveux, Visage, Corps, Peau, Barbe - 50ml | Pressée à Froid, 100% Pure - Équilibre le Sébum,"
         },
         {
+          "rank": 46,
+          "asin": "B007BJEKIQ",
+          "title": "BaByliss Boucleur 32mm Curling Iron-Cylindre à revêtement Pro Satin Touch,10 réglages de température,Montée en température ra"
+        },
+        {
           "rank": 47,
-          "asin": "B0FVG27N2W",
-          "title": "Garnier Fructis Méthode Boucles Gelée 100H d'Hydratation & Définition 370ml | Gelée capillaire coiffante & hydratante, Acide"
+          "asin": "B0748GK317",
+          "title": "WONDERBOX Moments en Duo pour 2 Personnes - Plus de 3000 Activités : Gastronomie, Bien-être, Sport, Loisirs - Idée Cadeau Cou"
         },
         {
           "rank": 48,
-          "asin": "B0D98PWHXN",
-          "title": "Revlon Sèche-cheveux volumisant Salon One-step - RVDR5222AMZ | technologie IONIQUE et CÉRAMIQUE, cheveux longs et mi-longs, p"
+          "asin": "B0FVG27N2W",
+          "title": "Garnier Fructis Méthode Boucles Gelée 100H d'Hydratation & Définition 370ml | Gelée capillaire coiffante & hydratante, Acide"
         },
         {
           "rank": 49,
@@ -1248,14 +1248,14 @@
         },
         {
           "rank": 50,
-          "asin": "B0748GK317",
-          "title": "WONDERBOX Moments en Duo pour 2 Personnes - Plus de 3000 Activités : Gastronomie, Bien-être, Sport, Loisirs - Idée Cadeau Cou"
+          "asin": "B09716YCGX",
+          "title": "L'OREAL PROFESSIONNEL - Masque Metal Detox - Cheveux Secs & Abîmés | Cheveux Lisses & Bouclés à Frisés, Naturels & Colorés -"
         }
       ]
     },
     "IT": {
       "country": "IT",
-      "observed_at_utc": "2026-12-18T01:40:37.090327+00:00",
+      "observed_at_utc": "2026-12-19T01:32:08.066730+00:00",
       "category": "beauty",
       "limit": 50,
       "provider": "Decodo",
@@ -1295,13 +1295,13 @@
         },
         {
           "rank": 7,
-          "asin": "B0D1G7XF9X",
-          "title": "medicube Zero Pore Blackhead Mud Facial Mask | Maschera all'Argilla Coreanaz Rinfrescante, Restringe i Pori, Formula Rapida 3"
+          "asin": "B0GCC2JV65",
+          "title": "medicube NAD EGF Firming Serum for Face & Neck | Siero Anti-Età con Peptide & Collagene, Riduce Le Linee dell'Età, Migliora E"
         },
         {
           "rank": 8,
-          "asin": "B0GCC2JV65",
-          "title": "medicube NAD EGF Firming Serum for Face & Neck | Siero Anti-Età con Peptide & Collagene, Riduce Le Linee dell'Età, Migliora E"
+          "asin": "B0D1G7XF9X",
+          "title": "medicube Zero Pore Blackhead Mud Facial Mask | Maschera all'Argilla Coreanaz Rinfrescante, Restringe i Pori, Formula Rapida 3"
         },
         {
           "rank": 9,
@@ -1310,33 +1310,33 @@
         },
         {
           "rank": 10,
-          "asin": "B0DTKCN3Z4",
-          "title": "medicube Capsule Cream with Salmon DNA PDRN Pink Collagen | Crema Idratante Leggera con PDRN e Niacinamide, Migliora Tono e T"
-        },
-        {
-          "rank": 11,
-          "asin": "B0DK4Y2YP3",
-          "title": "celimax The Vita A Retinal Shot Tightening Booster, 15ml | 0,1% Retinal, 3% Matryxyl, Retinoide ad Alta Potenza, Anti-Età, Mi"
-        },
-        {
-          "rank": 12,
-          "asin": "B0DWMSM6Y9",
-          "title": "medicube Eye Serum with Salmon DNA PDRN & Pink Peptides | Retinolo al 99% per Linee Sottili, PDRN e Niacinamide per Tono dell"
-        },
-        {
-          "rank": 13,
           "asin": "B0DGTMR754",
           "title": "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen | Maschera da notte, effetto pelle di vetro, idratazione, elastici"
         },
         {
+          "rank": 11,
+          "asin": "B0DTKCN3Z4",
+          "title": "medicube Capsule Cream with Salmon DNA PDRN Pink Collagen | Crema Idratante Leggera con PDRN e Niacinamide, Migliora Tono e T"
+        },
+        {
+          "rank": 12,
+          "asin": "B0DK4Y2YP3",
+          "title": "celimax The Vita A Retinal Shot Tightening Booster, 15ml | 0,1% Retinal, 3% Matryxyl, Retinoide ad Alta Potenza, Anti-Età, Mi"
+        },
+        {
+          "rank": 13,
+          "asin": "B0DWMSM6Y9",
+          "title": "medicube Eye Serum with Salmon DNA PDRN & Pink Peptides | Retinolo al 99% per Linee Sottili, PDRN e Niacinamide per Tono dell"
+        },
+        {
           "rank": 14,
-          "asin": "B0G11L8F7C",
-          "title": "medicube PDRN Pink Peptide Ampoule Sheet Mask 6EA | Maschera in Tessuto per Pelle Non Uniforme, Glow e Idratazione, Skincare"
+          "asin": "B017NHI25M",
+          "title": "ghd bodyguard, Spray Termoprotettore | Formula leggera invisibile, strato protettivo termico, aiuta a prevenire il sollevamen"
         },
         {
           "rank": 15,
-          "asin": "B017NHI25M",
-          "title": "ghd bodyguard, Spray Termoprotettore | Formula leggera invisibile, strato protettivo termico, aiuta a prevenire il sollevamen"
+          "asin": "B00ST2GSRK",
+          "title": "La Roche-Posay Cicaplast Baume B5+ Balsamo Viso e Corpo Riparatore, 40 ml | Adatto a Pelli Secche e Sensibili, Azione Anti-ro"
         },
         {
           "rank": 16,
@@ -1345,18 +1345,18 @@
         },
         {
           "rank": 17,
-          "asin": "B00ST2GSRK",
-          "title": "La Roche-Posay Cicaplast Baume B5+ Balsamo Viso e Corpo Riparatore, 40 ml | Adatto a Pelli Secche e Sensibili, Azione Anti-ro"
+          "asin": "B0G11L8F7C",
+          "title": "medicube PDRN Pink Peptide Ampoule Sheet Mask 6EA | Maschera in Tessuto per Pelle Non Uniforme, Glow e Idratazione, Skincare"
         },
         {
           "rank": 18,
-          "asin": "B001EYA1XM",
-          "title": "Calvin Klein Ck Be Eau De Toilette"
+          "asin": "B0007506U2",
+          "title": "Catwalk by TIGI Curls Rock Amplifier, Crema Styling, 150ml | Definente idratante anti-crespo per capelli ricci e mossi natura"
         },
         {
           "rank": 19,
-          "asin": "B0007506U2",
-          "title": "Catwalk by TIGI Curls Rock Amplifier, Crema Styling, 150ml | Definente idratante anti-crespo per capelli ricci e mossi natura"
+          "asin": "B00HAOP8UQ",
+          "title": "Calvin Klein CK One Eau de Toilette Unisex"
         },
         {
           "rank": 20,
@@ -1365,8 +1365,8 @@
         },
         {
           "rank": 21,
-          "asin": "B00HAOP8UQ",
-          "title": "Calvin Klein CK One Eau de Toilette Unisex"
+          "asin": "B001EYA1XM",
+          "title": "Calvin Klein Ck Be Eau De Toilette"
         },
         {
           "rank": 22,
@@ -1385,28 +1385,28 @@
         },
         {
           "rank": 25,
-          "asin": "B0CQKGL28D",
-          "title": "essence THE slim STICK lunga durata lunga tenuta finish naturale (1,7 g) | Tenuta a lunga durata, Ultra pigmentato, Risultati"
+          "asin": "B0BRMYHMS5",
+          "title": "medicube Wrapping Mask Collagen Overnight Peel Off Facial Mask | Idrata & Rassoda, Aiuta a Migliorare Tonicità e Luminosità d"
         },
         {
           "rank": 26,
+          "asin": "B0CQKGL28D",
+          "title": "essence THE slim STICK 102 Over The Nude, lunga durata, carne, 1.7 g | colore intenso, Ultra pigmentato, risultato immediato,"
+        },
+        {
+          "rank": 27,
+          "asin": "B002SSDHUW",
+          "title": "Elizabeth Arden Green Tea Crema Corpo Idratante 500ml | Crema corpo idratante con miele e tè verde che idrata, rivitalizza e"
+        },
+        {
+          "rank": 28,
           "asin": "B07S9JFN7W",
           "title": "KIKO Milano Lip Volume Tutu Rose - Tonalità Tutu Rose | Crema Labbra | Effetto Volumizzante | Colore Naturale | Lunga Tenuta"
         },
         {
-          "rank": 27,
+          "rank": 29,
           "asin": "B0FQC3MF3Q",
           "title": "VEGCOO 640 Pezzi Ciglia Finte Extension Ciglia, 30D-40D-50D-60D Curl Ciglia Finte Ciuffetti, 8-16mm Kit di Extension per Cigl"
-        },
-        {
-          "rank": 28,
-          "asin": "B00KLXFUW4",
-          "title": "Maybelline New York Correttore Multi-Uso, Idratante e con Coprenza Modulabile, Imperfezioni e Occhiaie Coperte, Con Bacche di"
-        },
-        {
-          "rank": 29,
-          "asin": "B0BRMYHMS5",
-          "title": "medicube Wrapping Mask Collagen Overnight Peel Off Facial Mask | Idrata & Rassoda, Aiuta a Migliorare Tonicità e Luminosità d"
         },
         {
           "rank": 30,
@@ -1415,68 +1415,68 @@
         },
         {
           "rank": 31,
-          "asin": "B004E65W36",
-          "title": "Mugler, Alien, Eau de Parfum Donna, Fragranza Ambrata Legnosa e Floreale | Gelsomino Sambac, Cashmeran e Ambra Bianca, Iconic"
+          "asin": "B00KLXFUW4",
+          "title": "Maybelline New York Correttore Multi-Uso, Idratante e con Coprenza Modulabile, Imperfezioni e Occhiaie Coperte, Con Bacche di"
         },
         {
           "rank": 32,
-          "asin": "B0BSHDHD47",
-          "title": "Lip Smacker, Assortimento Burrocacao Labbra, 6 Gusti Coca-Cola | Balsamo Labbra Idratante Profumato in Lattina da Collezione,"
+          "asin": "B00GSUCEJ6",
+          "title": "Ess. I Love Extreme Mascara Crazy Volume | Mascara volumizzante con texture cremosa, Con scovolino extra large in plastica, C"
         },
         {
           "rank": 33,
-          "asin": "B0759PFNP6",
-          "title": "Rilastil Xerolact Crema Mani Riparatrice, Trattamento Restitutivo, Nutriente e Protettiva con Burro di Karité per Pelli Sensi"
-        },
-        {
-          "rank": 34,
           "asin": "B0CCYNPK3L",
           "title": "ghd platinum+, Piastra per Capelli Intelligente 26 mm | Styler Intelligente con Predictive Technology, 75% di luminosità in p"
         },
         {
-          "rank": 35,
-          "asin": "B0B8K33S59",
-          "title": "Garnier Olia Tinta Capelli Colorazione Permanente Senza Ammoniaca, Castano | Fragranza Delicata, Copre il 100% dei Capelli Bi"
-        },
-        {
-          "rank": 36,
+          "rank": 34,
           "asin": "B08M58SWB1",
           "title": "NYX Professional Makeup The Brow Glue, Gel Trasparente per Sopracciglia Effetto Laminazione, Per Ciglia Scolpite dal Finish N"
         },
         {
-          "rank": 37,
-          "asin": "B00GSUCEJ6",
-          "title": "Ess. I Love Extreme Mascara Crazy Volume | Tenuta a lunga durata, Effetto volume estremo, Effetto allungante, Effetto incurva"
+          "rank": 35,
+          "asin": "B004E65W36",
+          "title": "Mugler, Alien, Eau de Parfum Donna, Fragranza Ambrata Legnosa e Floreale | Gelsomino Sambac, Cashmeran e Ambra Bianca, Iconic"
         },
         {
-          "rank": 38,
+          "rank": 36,
+          "asin": "B0759PFNP6",
+          "title": "Rilastil Xerolact Crema Mani Riparatrice, Trattamento Restitutivo, Nutriente e Protettiva con Burro di Karité per Pelli Sensi"
+        },
+        {
+          "rank": 37,
           "asin": "B0038E8OOO",
           "title": "Essence Longlasting - Matita occhi lunga tenuta, 0.28 g, Nero (01 Black Fever), 1 pezzo"
         },
         {
-          "rank": 39,
-          "asin": "B002SSDHUW",
-          "title": "Elizabeth Arden Green Tea Crema Corpo Idratante 500ml | Crema corpo idratante con miele e tè verde che idrata, rivitalizza e"
-        },
-        {
-          "rank": 40,
+          "rank": 38,
           "asin": "B0BPXT3GBN",
           "title": "medicube Triple Collagen Cream | Crema Idratante con Acido Ialuronico & Burro di Karité, Effetto Rassodante contro Segni Del"
         },
         {
+          "rank": 39,
+          "asin": "B0B55QPJNR",
+          "title": "Garnier Olia Tinta Capelli, Colorazione Permanente Senza Ammoniaca, Copre il 100% dei Capelli Bianchi, Con Oli di Fiore di Or"
+        },
+        {
+          "rank": 40,
+          "asin": "B0CZ5HLDK9",
+          "title": "NYX Professional Makeup Buttermelt Powder Blush fino a 12 ore, miscelazione senza cuciture, resistente allo sbiadimento e al"
+        },
+        {
           "rank": 41,
-          "asin": "B07B4J4RW7",
-          "title": "WALTZ7 - Set di bombe da doccia, 16 pezzi con 8 fragranze, tavolette doccia per l’aromaterapia con oli essenziali naturali, s"
+          "asin": "B0FDKZ5Z6Z",
+          "title": "L'Oréal Paris Crema Viso Giorno Revitalift Laser, Per Tutti i Tipi di Pelle, Azione Antirughe e Anti-Età, Pelle più Soda e To"
         },
         {
           "rank": 42,
-          "asin": "B0G4D3TNBF",
-          "title": "L'Oréal Paris Glass Skin Maschera in Idrogel, Per Tutti i Tipi di Pelle, Pelle Luminosa e Radiosa, Risultati Istantanei, Tren"
+          "asin": "B0BSHDHD47",
+          "title": "Lip Smacker, Assortimento Burrocacao Labbra, 6 Gusti Coca-Cola | Balsamo Labbra Idratante Profumato in Lattina da Collezione,"
         },
         {
           "rank": 43,
-          "asin": "B0CZ5HLDK9",
-          "title": "NYX Professional Makeup Buttermelt Powder Blush fino a 12 ore, miscelazione senza cuciture, resistente allo sbiadimento e al"
+          "asin": "B0G4D3TNBF",
+          "title": "L'Oréal Paris Glass Skin Maschera in Idrogel, Per Tutti i Tipi di Pelle, Pelle Luminosa e Radiosa, Risultati Istantanei, Tren"
         },
         {
           "rank": 44,
@@ -1485,13 +1485,13 @@
         },
         {
           "rank": 45,
-          "asin": "B09JCR23LP",
-          "title": "Fria K-Beauty Maschera Viso Giappone con estratto di Zenzero, Cannella e Pimpinella, Effetto Purificante e Sebo Equilibrante"
+          "asin": "B000VJXIVI",
+          "title": "Neutrogena Formula Norvegese Balsamo Labbra Stick con Blister, 4.8 g | Burrocacao protettivo e idratante, Per labbra secche e"
         },
         {
           "rank": 46,
-          "asin": "B0FDKZ5Z6Z",
-          "title": "L'Oréal Paris Crema Viso Giorno Revitalift Laser, Per Tutti i Tipi di Pelle, Azione Antirughe e Anti-Età, Pelle più Soda e To"
+          "asin": "B09JCR23LP",
+          "title": "Fria K-Beauty Maschera Viso Giappone con estratto di Zenzero, Cannella e Pimpinella, Effetto Purificante e Sebo Equilibrante"
         },
         {
           "rank": 47,
@@ -1510,14 +1510,14 @@
         },
         {
           "rank": 50,
-          "asin": "B000VJXIVI",
-          "title": "Neutrogena Formula Norvegese Balsamo Labbra Stick con Blister, 4.8 g | Burrocacao protettivo e idratante, Per labbra secche e"
+          "asin": "B0B8ZG7PR5",
+          "title": "essence JUICY BOMB shiny lipgloss 104 Poppin' Pomegranate | Lucidalabbra ultra brillante con profumo fruttato, Rugiadosa, Veg"
         }
       ]
     },
     "ES": {
       "country": "ES",
-      "observed_at_utc": "2026-12-18T01:40:37.090327+00:00",
+      "observed_at_utc": "2026-12-19T01:32:08.066730+00:00",
       "category": "beauty",
       "limit": 50,
       "provider": "Decodo",
@@ -1532,13 +1532,13 @@
         },
         {
           "rank": 2,
-          "asin": "B0DBF65JYY",
-          "title": "medicube PDRN Pink Peptide Serum with Salmon DNA | Sérum con Péptidos y Niacinamida para Hidratación y una Piel de Aspecto Má"
+          "asin": "B0GHMZXX8Y",
+          "title": "medicube PDRN Pink Collagen Volume Multi Balm Stick | PDRN yColágeno, Bálsamo Multiusos en Barra para Rostro, Ojos y Cuello,"
         },
         {
           "rank": 3,
-          "asin": "B0GHMZXX8Y",
-          "title": "medicube PDRN Pink Collagen Volume Multi Balm Stick | PDRN yColágeno, Bálsamo Multiusos en Barra para Rostro, Ojos y Cuello,"
+          "asin": "B0DBF65JYY",
+          "title": "medicube PDRN Pink Peptide Serum with Salmon DNA | Sérum con Péptidos y Niacinamida para Hidratación y una Piel de Aspecto Má"
         },
         {
           "rank": 4,
@@ -1567,13 +1567,13 @@
         },
         {
           "rank": 9,
-          "asin": "B0DGTMR754",
-          "title": "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen | medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen"
+          "asin": "B0DXLBZF4Q",
+          "title": "Philips OneBlade 360 Auténtico Barbero, afeitadora y recortadora eléctrica facial y corporal, 3x 360 cuchillas, 3x peine para"
         },
         {
           "rank": 10,
-          "asin": "B0DXLBZF4Q",
-          "title": "Philips OneBlade 360 Auténtico Barbero, afeitadora y recortadora eléctrica facial y corporal, 3x 360 cuchillas, 3x peine para"
+          "asin": "B0DGTMR754",
+          "title": "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen | medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen"
         },
         {
           "rank": 11,
@@ -1607,13 +1607,13 @@
         },
         {
           "rank": 17,
-          "asin": "B00ST2GSRK",
-          "title": "La Roche-Posay, Cicaplast Baume B5+, Bálsamo Calmante Reparador, 40 ml | Bálsamo ultrarreparador, pieles irritadas o fragiliz"
+          "asin": "B0DK4Y2YP3",
+          "title": "celimax The Vita A Retinal Shot Tightening Booster, 15ml | 0,1% Retinal, 3% Matryxyl, Retinoide de Alta Potencia, Anti-Edad,"
         },
         {
           "rank": 18,
-          "asin": "B0DK4Y2YP3",
-          "title": "celimax The Vita A Retinal Shot Tightening Booster, 15ml | 0,1% Retinal, 3% Matryxyl, Retinoide de Alta Potencia, Anti-Edad,"
+          "asin": "B00ST2GSRK",
+          "title": "La Roche-Posay, Cicaplast Baume B5+, Bálsamo Calmante Reparador, 40 ml | Bálsamo ultrarreparador, pieles irritadas o fragiliz"
         },
         {
           "rank": 19,
@@ -1622,13 +1622,13 @@
         },
         {
           "rank": 20,
-          "asin": "B09D7QJP1M",
-          "title": "d'alba Loción Solar Tonificante Waterfull SPF50+PA++++ de Trufa Blanca italiana, Crema Solar Teñida con Filtros UV Veganos, L"
+          "asin": "B0BRMYHMS5",
+          "title": "medicube Wrapping Mask Collagen Overnight Peel Off Facial Mask | Hidrata y Reafirma, Ayuda a Mejorar la Firmeza y Luminosidad"
         },
         {
           "rank": 21,
-          "asin": "B0BRMYHMS5",
-          "title": "medicube Wrapping Mask Collagen Overnight Peel Off Facial Mask | Hidrata y Reafirma, Ayuda a Mejorar la Firmeza y Luminosidad"
+          "asin": "B0DCFP3Z14",
+          "title": "Philips OneBlade 360 Auténtico Recortadora y afeitadora eléctrica para barba, 2 cuchillas 360, 3 peines para barba incipiente"
         },
         {
           "rank": 22,
@@ -1637,28 +1637,28 @@
         },
         {
           "rank": 23,
-          "asin": "B0DCFP3Z14",
-          "title": "Philips OneBlade 360 Auténtico Recortadora y afeitadora eléctrica para barba, 2 cuchillas 360, 3 peines para barba incipiente"
+          "asin": "B09D7QJP1M",
+          "title": "d'alba Loción Solar Tonificante Waterfull SPF50+PA++++ de Trufa Blanca italiana, Crema Solar Teñida con Filtros UV Veganos, L"
         },
         {
           "rank": 24,
-          "asin": "B000Q6KKSA",
-          "title": "CALVIN KLEIN CK Be Eau de Toilette unisex | Perfume unisex con notas de bergamota, lavanda, especias blancas y sándalo | Frag"
-        },
-        {
-          "rank": 25,
-          "asin": "B07C5XYT19",
-          "title": "CeraVe, Cerave Loción Hidratante de Rostro, Crema hidratante noche, 52 ml | Hidrata y ayuda a restaurar la barrera protectora"
-        },
-        {
-          "rank": 26,
           "asin": "B0D1G7XF9X",
           "title": "medicube Zero Pore Blackhead Mud Facial Mask | Mascarilla de Barro Coreana Refrescante, Reafirma los Poros, Fórmula Rápida de"
         },
         {
+          "rank": 25,
+          "asin": "B000Q6KKSA",
+          "title": "CALVIN KLEIN CK Be Eau de Toilette unisex | Perfume unisex con notas de bergamota, lavanda, especias blancas y sándalo | Frag"
+        },
+        {
+          "rank": 26,
+          "asin": "B0FKGJYFC8",
+          "title": "Dr. Althea Crema de Alivio 345, Crema Hidratante en Gel con Niacinamida y Pantenol para Pieles Sensibles, 50 ml"
+        },
+        {
           "rank": 27,
-          "asin": "B07M8J529S",
-          "title": "Philips Quitapelusas Eléctrico, Cuchilla 8800RPM, 3 Tamaños de Malla, Negro | para Todo Tipo de Prendas, 3 Cuchillas, Quita B"
+          "asin": "B07C5XYT19",
+          "title": "CeraVe, Cerave Loción Hidratante de Rostro, Crema hidratante noche, 52 ml | Hidrata y ayuda a restaurar la barrera protectora"
         },
         {
           "rank": 28,
@@ -1667,8 +1667,8 @@
         },
         {
           "rank": 29,
-          "asin": "B0FKGJYFC8",
-          "title": "Dr. Althea Crema de Alivio 345, Crema Hidratante en Gel con Niacinamida y Pantenol para Pieles Sensibles, 50 ml"
+          "asin": "B07M8J529S",
+          "title": "Philips Quitapelusas Eléctrico, Cuchilla 8800RPM, 3 Tamaños de Malla, Negro | para Todo Tipo de Prendas, 3 Cuchillas, Quita B"
         },
         {
           "rank": 30,
@@ -1692,33 +1692,33 @@
         },
         {
           "rank": 34,
-          "asin": "B0DX122DHW",
-          "title": "Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum, Facial Serum for Sensitive skin, Hyaluronic Acid, Niacinamide, Spot Car"
-        },
-        {
-          "rank": 35,
           "asin": "B082DDM32Y",
           "title": "Cecotec Cortapelos Bamba PrecisionCare Wet&Dry. Cuchillas Acero Inoxidable con Revestimiento de Titanio, Batería de litio, Au"
         },
         {
+          "rank": 35,
+          "asin": "B0DX122DHW",
+          "title": "Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum, Facial Serum for Sensitive skin, Hyaluronic Acid, Niacinamide, Spot Car"
+        },
+        {
           "rank": 36,
+          "asin": "B0DKF8Y6DN",
+          "title": "Dove Gel de Ducha Hidratante Limpieza delicada para una piel suave, 720 ml"
+        },
+        {
+          "rank": 37,
           "asin": "B0H1CWKZ8J",
           "title": "Braun Mini Depiladora Facial para Mujer, FS1005, Blanco | Rasuradora Facial Portátil con Luz SmartLight, Diseño Compacto, Dep"
         },
         {
-          "rank": 37,
+          "rank": 38,
           "asin": "B0CNQ4DJRV",
           "title": "L'Oréal Paris Infaillible Spray Fijador de Maquillaje hasta 36 Horas, 75ml | Fijación hasta 36 horas, ayuda a mantener el maq"
         },
         {
-          "rank": 38,
+          "rank": 39,
           "asin": "B083JKPCFB",
           "title": "Kérastase, Genesis, Sérum Anti-caída, Fortificante, Activador y Fortalecedor Diario, Para Pelo Débil o Frágil, Sérum Anti-Chu"
-        },
-        {
-          "rank": 39,
-          "asin": "B0BPXT3GBN",
-          "title": "medicube Triple Collagen Cream | Crema Hidratante con Ácido Hialurónico, Manteca de Karité, Efecto Reafirmante, Cosmética Cor"
         },
         {
           "rank": 40,
@@ -1727,28 +1727,28 @@
         },
         {
           "rank": 41,
+          "asin": "B0BPXT3GBN",
+          "title": "medicube Triple Collagen Cream | Crema Hidratante con Ácido Hialurónico, Manteca de Karité, Efecto Reafirmante, Cosmética Cor"
+        },
+        {
+          "rank": 42,
+          "asin": "B0CFY7R1GX",
+          "title": "Philips Serie 5000 Afeitadora Eléctrica Hombre, Máquina de Afeitar Barba con recortadora, 27 cuchillas, Cabezal flexible 360º"
+        },
+        {
+          "rank": 43,
           "asin": "B077D9NGTR",
           "title": "KIKO Milano Smart Colour Blush - 09 | Colorete de color intenso con resultado modulable"
         },
         {
-          "rank": 42,
-          "asin": "B00S2WDIGG",
-          "title": "CALVIN KLEIN CK ONE Eau de Toilette"
-        },
-        {
-          "rank": 43,
-          "asin": "B0B2912ZZ5",
-          "title": "Iroha Nature - Parches para Granos con Ácido Salicílico, Árbol de Té y Centella Asiática, reduce los granos en 8h. Parches pa"
-        },
-        {
           "rank": 44,
-          "asin": "B073H9NVTH",
-          "title": "Maybelline New York SuperStay Matte Ink de Larga Duración, 20 Pioneer | Pintalabios Líquido Mate, Color Altamente Pigmentado,"
+          "asin": "B0FKT4NWH9",
+          "title": "Cecotec Secador de Pelo Compacto y Ligero DryNova 3in1 Berry. 1600W, 110000RPM, Motor Brushless, Voluminizador, Difusor y Con"
         },
         {
           "rank": 45,
-          "asin": "B0CFY7R1GX",
-          "title": "Philips Serie 5000 Afeitadora Eléctrica Hombre, Máquina de Afeitar Barba con recortadora, 27 cuchillas, Cabezal flexible 360º"
+          "asin": "B077N513Z1",
+          "title": "Maybelline New York SuperStay Matte Ink de Larga Duración, 65 Seductres | Pintalabios, Color Altamente Pigmentado, Líquido Ma"
         },
         {
           "rank": 46,
@@ -1757,29 +1757,29 @@
         },
         {
           "rank": 47,
-          "asin": "B07L41H7SN",
-          "title": "Eucerin Aquaphor Pomada Reparadora 45 ml – Crema Corporal Hidratante para Piel Seca y Agrietada - Pomada Cicatrizante con Pan"
+          "asin": "B0B2912ZZ5",
+          "title": "Iroha Nature - Parches para Granos con Ácido Salicílico, Árbol de Té y Centella Asiática, reduce los granos en 8h. Parches pa"
         },
         {
           "rank": 48,
-          "asin": "B08DJ18C85",
-          "title": "Remington Secador de Pelo Ionic Dry 2200, Iónico, Cabello Sin Encrespamiento, 2200 W, Concentrador y Difusor, 3 Temperaturas,"
-        },
-        {
-          "rank": 49,
           "asin": "B00WN2BY7G",
           "title": "Vichy, Dercos Technique, Champú anticaspa, Para cabello graso, 390 ml | Doble eficacia contra la caspa adherente y su reapari"
         },
         {
+          "rank": 49,
+          "asin": "B07L41H7SN",
+          "title": "Eucerin Aquaphor Pomada Reparadora 45 ml – Crema Corporal Hidratante para Piel Seca y Agrietada - Pomada Cicatrizante con Pan"
+        },
+        {
           "rank": 50,
-          "asin": "B0FJM3MZ9T",
-          "title": "Philips Afeitadora Corporal series 3000 - Depiladora Masculina con sistema de protección, Recorta y depila zonas íntimas, Afe"
+          "asin": "B0GVQ6NYR3",
+          "title": "medicube PDRN Collagen Gua Sha Neck Wrinkle Cream - Firming, Contour Care | Built-In Gua Sha Massager with Volufiline 5% - Fo"
         }
       ]
     },
     "CA": {
       "country": "CA",
-      "observed_at_utc": "2026-11-27T23:24:53.949287+00:00",
+      "observed_at_utc": "2026-12-19T01:32:08.066730+00:00",
       "category": "beauty",
       "limit": 50,
       "provider": "Decodo",
@@ -1789,259 +1789,259 @@
       "items": [
         {
           "rank": 1,
-          "asin": "B0B9HPYZJH",
-          "title": "LANEIGE Lip Sleeping Mask: Nourish, Hydrate, Vitamin C, Murumuru & Shea Butter, Antioxidants, Flaky, Dry Lips"
-        },
-        {
-          "rank": 2,
           "asin": "B014E2D6BY",
           "title": "grace & stella Under Eye Mask - Birthday Gifts for Women, Gifts for Mom, Under Eye Patches to Reduce Dark Circles, Puffy Eyes"
         },
         {
-          "rank": 3,
-          "asin": "B08H4FSGDW",
-          "title": "Maybelline New York Lash Sensational Sky High Washable Eyelash Mascara Makeup, Volumizing, Lengthening, Defining, Curling, Mu"
-        },
-        {
-          "rank": 4,
-          "asin": "B07QHPWHQR",
-          "title": "Crest 3D Whitestrips Professional White At-Home Teeth Whitening Kit, 22 Treatments, 20 Levels Whiter"
-        },
-        {
-          "rank": 5,
-          "asin": "B0BT6R8ZXC",
-          "title": "La Roche Posay Cicaplast Baume B5, Multi-Purpose Balm for Dry Skin"
-        },
-        {
-          "rank": 6,
-          "asin": "B0BVC256Q1",
-          "title": "Kitsch Satin Scrunchies for Women 6pcs - Terracotta | Wake Up Frizz-Free, No Crease Hair Ties, Softer Than Silk Scrunchies, S"
-        },
-        {
-          "rank": 7,
-          "asin": "B0DY11V1TV",
-          "title": "MEDIHEAL Collagen Essential Face Sheet Mask, Skin Firming (10ea) | with Peptide, Ceramide for Skin Nourishment & Plumping Hyd"
-        },
-        {
-          "rank": 8,
-          "asin": "B0BFQ9RD5B",
-          "title": "d'alba Piedmont Italian White Truffle First Spray Serum, Vegan Skin Care, Hydrating Face Moisturizer, Glow Serum for Radiant"
-        },
-        {
-          "rank": 9,
-          "asin": "B083GGFTPW",
-          "title": "CeraVe Moisturizing Cream for Dry-Very Dry Skin on the Face & Body, 539g | Rich, Non-Greasy Formula with Hyaluronic Acid & Ce"
-        },
-        {
-          "rank": 10,
-          "asin": "B0B2PYFK7N",
-          "title": "Aquaphor Lip Repair Lip Ointment for Extremely Dry, Chapped and Cracked Lips, Formulated with Panthenol and Vitamins C and E,"
-        },
-        {
-          "rank": 11,
-          "asin": "B0DLLGG2Z8",
-          "title": "Oral-B iO2 Electric Toothbrush, for an Easy Switch to Electric, Night Black, Rechargeable Electric Toothbrushes, iO Series 2"
-        },
-        {
-          "rank": 12,
-          "asin": "B0B2PXNNNB",
-          "title": "Aquaphor Lip Repair Lip Balm, With Shea Butter and Jojoba Oil, 2 x 4.8g | Lip Balm Stick for Dry, Chapped and Cracked Lip, Fr"
-        },
-        {
-          "rank": 13,
-          "asin": "B0CZF2T7CK",
-          "title": "L’Oréal Paris Infallible 3-Second Makeup Setting Spray, Makeup, Microfine Mist for up to 36H Wear, Lightweight, Transfer Proo"
-        },
-        {
-          "rank": 14,
-          "asin": "B00TO9UWC4",
-          "title": "TheraBreath Fresh Breath Alcohol-Free Oral Rinse, Icy Mint, 473 ml | Helps fight bad breath, Certified vegan and gluten-free,"
-        },
-        {
-          "rank": 15,
-          "asin": "B0G15RKM65",
-          "title": "LANEIGE Glaze Craze Tinted Lip Serum: Hydrating Lip Serum for Glossy, Nourished Lips with Plumping Polypeptides"
-        },
-        {
-          "rank": 16,
-          "asin": "B0CTKSB91T",
-          "title": "LANEIGE Water Bank Blue Hyaluronic Cream Moisturizer: Hydrating Korean Face Cream with Squalane & Ceramide for Skin Barrier S"
-        },
-        {
-          "rank": 17,
+          "rank": 2,
           "asin": "B0FJSNWNLW",
           "title": "grace and stella Eye Roller with Cooling Metal Rollerball - Under Eye Cream for Dark Circles - With Caffeine and Ceramide - T"
         },
         {
-          "rank": 18,
-          "asin": "B0CPT8W3RV",
-          "title": "grace & stella Under Eye Masks With Retinol - Revitalizing Under Eye Patches for The Wrinkles & Dark Circles - Gel Eye Mask -"
+          "rank": 3,
+          "asin": "B0BJYCRS51",
+          "title": "BodyRestore Shower Steamers Aromatherapy, Gifts for Women, Bloom 6 Pack | Stocking Stuffers & Birthday Gifts for Women & Men,"
         },
         {
-          "rank": 19,
-          "asin": "B08BMV5VDL",
-          "title": "La Roche Posay Anthelios Ultra Fluid Face & Body Sunscreen SPF 50+ | Ultra Fluid Texture, High UVA/UVB Protection, Invisible"
+          "rank": 4,
+          "asin": "B0BJS1NVKM",
+          "title": "Kitsch Ultra-Petite Satin Scrunchies for Women 6pcs - Eucalyptus | Wake Up Frizz-Free, No Crease Hair Ties, Softer Than Silk"
         },
         {
-          "rank": 20,
-          "asin": "B0B2RM68G2",
-          "title": "BIODANCE Bio-Collagen Real Deep Mask, Bestselling Hydrating Overnight Hydrogel Mask for Glassy Glowy Skin, Pore Minimizing, E"
+          "rank": 5,
+          "asin": "B08H4FSGDW",
+          "title": "Maybelline New York Lash Sensational Sky High Washable Eyelash Mascara Makeup, Volumizing, Lengthening, Defining, Curling, Mu"
         },
         {
-          "rank": 21,
-          "asin": "B08B8X96Q6",
-          "title": "CeraVe Foaming Face Wash with Niacinamide & Hyaluronic Acid, 562mL | Removes Excess Oil & Dirt with Hyaluronic Acid, Niacinam"
-        },
-        {
-          "rank": 22,
-          "asin": "B07KK67VFR",
-          "title": "Burt's Bees 100% Natural Origin Moisturizing Lip Balm for Dry Chapped Lips, Get Soft and Hydrated Lips - Pack of 3 - Original"
-        },
-        {
-          "rank": 23,
-          "asin": "B083JHCCV2",
-          "title": "Boka Toothpaste - Fluoride Free, Nano Hydroxyapatite Toothpaste | Appropriate for Sensitive Teeth - Adult Oral Care - Ela Min"
-        },
-        {
-          "rank": 24,
-          "asin": "B09M7QMB8Y",
-          "title": "Ivory Mild & Gentle Body Wash, Coconut Water Scent, 1.03 L | Plant Based Cleaning Power, Gentle Formula, Free of Dyes Heavy P"
-        },
-        {
-          "rank": 25,
-          "asin": "B07G1VKCND",
-          "title": "Rael Miracle Invisible Spot Cover Hydrocolloid Acne Pimple Patches (96 Ct) | Ultra-Thin Patch for Face, Absorbs Fluid From Bl"
-        },
-        {
-          "rank": 26,
-          "asin": "B0DQ94DT75",
-          "title": "eos Shea Better 24H Moisture Body Lotion, Vanilla Cashmere, 473 ml"
-        },
-        {
-          "rank": 27,
-          "asin": "B0FKGJYFC8",
-          "title": "Dr.Althea 345 Relief Cream, 50ml (Ver.2 - Pack of 1) | PDRN, Hyaluronic Acid for Instant Hydration, Blemish, Post-Acne Vegan"
-        },
-        {
-          "rank": 28,
-          "asin": "B004BD107O",
-          "title": "L’Oréal Paris Telescopic Mascara, Eyelash Lengthening Mascara, Unique Non-Clumping Formula, Delivers Intense Length, For Sens"
-        },
-        {
-          "rank": 29,
-          "asin": "B0B5B5LSNT",
-          "title": "Oral-B Pro 300 Sensitive Clean Vitality Electric Toothbrush | Brushing timer, budget-friendly, 1 mode, from the #1 dentist re"
-        },
-        {
-          "rank": 30,
-          "asin": "B09NYTQ2KM",
-          "title": "PanOxyl Acne Wash, 4% Benzoyl Peroxide, For Face & Body, 85g | Daily Antibacterial Wash, Helps Clear & Prevent Acne, Helps Cl"
-        },
-        {
-          "rank": 31,
+          "rank": 6,
           "asin": "B08H7D3F1R",
           "title": "Kitsch Nylon Hair Ties No Damage 20pcs - Black | Hair Bands for Women, Strong All-Day Hold, Ponytail Holders, Hair Accessorie"
         },
         {
-          "rank": 32,
-          "asin": "B00YPBGIIS",
-          "title": "Neutrogena Hydro Boost Gel Cream Face Moisturizer - Oil-Free Facial Cream with Hyaluronic Acid for Dry Skin - Lightweight, No"
+          "rank": 7,
+          "asin": "B0C7W6GW8P",
+          "title": "e.l.f. Squeeze Me Lip Balm, Strawberry | Moisturizing Lip Balm For A Sheer Tint Of Color, Infused With Hyaluronic Acid, Vegan"
         },
         {
-          "rank": 33,
-          "asin": "B09C2L5CM4",
-          "title": "Hero Cosmetics Mighty Patch Original Hydrocolloid Pimple Patches, 36 Ct | Hydrocolloid acne patches for pimples and blemishes"
+          "rank": 8,
+          "asin": "B07KK67VFR",
+          "title": "Burt's Bees 100% Natural Origin Moisturizing Lip Balm for Dry Chapped Lips, Get Soft and Hydrated Lips - Pack of 3 - Original"
         },
         {
-          "rank": 34,
-          "asin": "B0C6XJMSGP",
-          "title": "Botanic Hearth Rosemary Hair Oil for Hair & Scalp, 6.7 Fl Oz | Lightweight Hair Oil for Daily Hair Care, Suitable for All Hai"
+          "rank": 9,
+          "asin": "B00NYQSIY2",
+          "title": "Vaseline Lip Therapy Jar - Creme Brulee - 7 g | Long-lasting moisturization, with a light scent of crème brulee"
         },
         {
-          "rank": 35,
-          "asin": "B01NBL6TV9",
-          "title": "Neutrogena All-in-One Makeup Removing Cleansing Wipes, Twin Pack, 50 Count | Gentle Makeup Remover Wipe, Removes Waterproof M"
+          "rank": 10,
+          "asin": "B0BNSF38C9",
+          "title": "Kitsch Zig Zag Headbands for Women 2pcs - Black and Tortoise | Fashion Accessories for Slicked Back Styles, Comfortable Wavy"
         },
         {
-          "rank": 36,
-          "asin": "B008D5HAHU",
-          "title": "Batiste Original Dry Shampoo, 200 mL | Refreshes hair and absorbs oil and grease, adds texture and volume, waterless, paraben"
+          "rank": 11,
+          "asin": "B0B2PXNNNB",
+          "title": "Aquaphor Lip Repair Lip Balm, With Shea Butter and Jojoba Oil, 2 x 4.8g | Lip Balm Stick for Dry, Chapped and Cracked Lip, Fr"
         },
         {
-          "rank": 37,
-          "asin": "B083GG19DS",
-          "title": "CeraVe PM Face Moisturizer with Hyaluronic Acid, 89mL | Lightweight Hydrating Night Face Moisturizing Lotion with Niacinamide"
-        },
-        {
-          "rank": 38,
+          "rank": 12,
           "asin": "B071914GGL",
           "title": "The Ordinary Glycolic Acid 7% Exfoliating Toner, Brightening and Smoothing Daily Toner for More Even-Looking Skin Tone"
         },
         {
-          "rank": 39,
-          "asin": "B08PR8YSBT",
-          "title": "CeraVe Salicylic Acid Exfoliating Face Wash, Fragrance-Free, 473mL | Renewing Exfoliating Face Cleanser with Vitamin D for Ro"
+          "rank": 13,
+          "asin": "B0FB9DNJ9T",
+          "title": "grace & stella Lip Balm Butter (Vanilla Ice Cream) - 15 ml/0.5 fl oz | Hydrating Lip Gloss for Soft Lips - With Shea Butter &"
         },
         {
-          "rank": 40,
-          "asin": "B0FX418XT8",
-          "title": "Arencia Vitamin C Booster Shot Serum with Glutathione, Niacinamide and Vitamin E for Dark Spot Care, Fine Lines & Wrinkles, G"
-        },
-        {
-          "rank": 41,
-          "asin": "B07DY2QRF6",
-          "title": "LANEIGE Lip Glowy Balm: Nourishing Sheer-Tinted Balm for Daytime Lip Hydration"
-        },
-        {
-          "rank": 42,
-          "asin": "B00BMJTOSW",
-          "title": "Cetaphil Gentle Skin Cleanser (473ml) - Dermatolgoist Recommended Face Wash | Niacinamide & Vitamin B5, dermatologist recomme"
-        },
-        {
-          "rank": 43,
-          "asin": "B0843XPGNN",
-          "title": "CeraVe Moisturizing Lotion for Normal to Dry Skin, Face & Body, 473mL | Light, Non-Greasy & Fast-Absorbing Formula with Hyalu"
-        },
-        {
-          "rank": 44,
-          "asin": "B07ZL9511J",
-          "title": "Conair Curling Iron, Double Ceramic, 1\" Barrel, White/Rose Gold | Hair curler and hair waver for medium to long hair with 30"
-        },
-        {
-          "rank": 45,
+          "rank": 14,
           "asin": "B0DFWBWQDQ",
           "title": "LA MAESII Lash Cluster Glue, 2 in 1 Lash Bond and Seal, Black Eyelash Glue | 10ml,Waterproof, Long Lasting 72H+, Latex Free,"
         },
         {
+          "rank": 15,
+          "asin": "B0D8JF5LQH",
+          "title": "Shower Steamers Aromatherapy, Stocking Stuffers, Stress Relief Shower Bombs | Gifts for Women, Self Care & Relaxation Gifts f"
+        },
+        {
+          "rank": 16,
+          "asin": "B01MDTVZTZ",
+          "title": "The Ordinary Niacinamide 10% + Zinc 1%, Smoothing Serum for Blemish-Prone Skin, 30 ml"
+        },
+        {
+          "rank": 17,
+          "asin": "B0DQ94DT75",
+          "title": "eos Shea Better 24H Moisture Body Lotion, Vanilla Cashmere, 473 ml"
+        },
+        {
+          "rank": 18,
+          "asin": "B081KFSXLQ",
+          "title": "NIVEA MEN Active Lip Balm, (2 X 4.8g) | Made with Jojoba Oil & Shea Butter, 24H Hydration"
+        },
+        {
+          "rank": 19,
+          "asin": "B09LD7WRVS",
+          "title": "Philips Sonicare 4100 Rechargeable Electric Toothbrush, 1 Brush Head, Black | 700% More Plaque Removal¹, Pressure Sensor, 2 B"
+        },
+        {
+          "rank": 20,
+          "asin": "B0F2XV7B78",
+          "title": "e.l.f. Cream Glide Lip Liner, Creamy High-Pigment, That Merlot Tho | Semi-Matte Finish, Creamy Application, Smooth Glide Lip"
+        },
+        {
+          "rank": 21,
+          "asin": "B00TO9UWC4",
+          "title": "TheraBreath Fresh Breath Alcohol-Free Oral Rinse, Icy Mint, 473 ml | Helps fight bad breath, Certified vegan and gluten-free,"
+        },
+        {
+          "rank": 22,
+          "asin": "B074Q537B9",
+          "title": "GUM Advanced Care Flosser Picks, Infused with Vitamin E & fluroide, Fresh Mint Flavour, Blue, 150 flossers (1 Bag)"
+        },
+        {
+          "rank": 23,
+          "asin": "B07G1VKCND",
+          "title": "Rael Miracle Invisible Spot Cover Hydrocolloid Acne Pimple Patches (96 Ct) | Ultra-Thin Patch for Face, Absorbs Fluid From Bl"
+        },
+        {
+          "rank": 24,
+          "asin": "B0CMJZ8G6Y",
+          "title": "e.l.f. Glow Reviver Lip Oil, Tinted, Hydrating & Non-Sticky, Rose Envy | High-Shine Tinted Lip Oil, Hydrating, Infused with J"
+        },
+        {
+          "rank": 25,
+          "asin": "B0BT6R8ZXC",
+          "title": "La Roche Posay Cicaplast Baume B5, Multi-Purpose Balm for Dry Skin"
+        },
+        {
+          "rank": 26,
+          "asin": "B0FKGJYFC8",
+          "title": "Dr.Althea 345 Relief Cream, 50ml (Ver.2 - Pack of 1) | PDRN, Hyaluronic Acid for Instant Hydration, Blemish, Post-Acne Vegan"
+        },
+        {
+          "rank": 27,
+          "asin": "B0C6XJMSGP",
+          "title": "Botanic Hearth Rosemary Hair Oil for Hair & Scalp, 6.7 Fl Oz | Lightweight Hair Oil for Daily Hair Care, Suitable for All Hai"
+        },
+        {
+          "rank": 28,
+          "asin": "B07S1BNNYD",
+          "title": "Happy Nuts Comfort Cream Deodorant For Men: Anti-Chafing Sweat Defense, Odor Control, Aluminum-Free Mens Deodorant & Hygiene"
+        },
+        {
+          "rank": 29,
+          "asin": "B0BFQ9RD5B",
+          "title": "d'alba Piedmont Italian White Truffle First Spray Serum, Vegan Skin Care, Hydrating Face Moisturizer, Glow Serum for Radiant"
+        },
+        {
+          "rank": 30,
+          "asin": "B07L5QGF38",
+          "title": "Cleverfy Shower Steamers Aromatherapy, Stocking Stuffers for Women, 6 Pack | Holiday & Birthday Gifts for Teenage Girls & Her"
+        },
+        {
+          "rank": 31,
+          "asin": "B0CVRCR6VF",
+          "title": "Medicube Zero Pore Pads 2.0 - Dual-Textured Facial Toner Pads for Exfoliation and Minimizing Pores with 4.5% AHA Lactic Acid"
+        },
+        {
+          "rank": 32,
+          "asin": "B087GNBPXT",
+          "title": "CeraVe Moisturizing Cream for Dry-Very Dry Skin on the Face & Body, 57g | Rich & Hydrating, Non-Greasy & Fast-Absorbing, with"
+        },
+        {
+          "rank": 33,
+          "asin": "B0BQ1JN7MH",
+          "title": "Colgate Kids Powered Vibrating Toothbrush, Pokemon, 1 Pack"
+        },
+        {
+          "rank": 34,
+          "asin": "B08B8X96Q6",
+          "title": "CeraVe Foaming Face Wash with Niacinamide & Hyaluronic Acid, 562mL | Removes Excess Oil & Dirt with Hyaluronic Acid, Niacinam"
+        },
+        {
+          "rank": 35,
+          "asin": "B0B2RM68G2",
+          "title": "BIODANCE Bio-Collagen Real Deep Mask, Bestselling Hydrating Overnight Hydrogel Mask for Glassy Glowy Skin, Pore Minimizing, E"
+        },
+        {
+          "rank": 36,
+          "asin": "B09M7QMB8Y",
+          "title": "Ivory Mild & Gentle Body Wash, Coconut Water Scent, 1.03 L | Plant Based Cleaning Power, Gentle Formula, Free of Dyes Heavy P"
+        },
+        {
+          "rank": 37,
+          "asin": "B09NYTQ2KM",
+          "title": "PanOxyl Acne Wash, 4% Benzoyl Peroxide, For Face & Body, 85g | Daily Antibacterial Wash, Helps Clear & Prevent Acne, Helps Cl"
+        },
+        {
+          "rank": 38,
+          "asin": "B0DXZ4XXTZ",
+          "title": "Goddvenus Cluster Lashes Kit Wispy Natural 300pcs Eyelashes Clusters 10-16mm DIY C Curl Individual Lashes for DIY"
+        },
+        {
+          "rank": 39,
+          "asin": "B08C823YGG",
+          "title": "Dr Teal's Foaming Bath with Pure Epsom Salt, Melatonin Bath, Lavender & Chamomile Essential Oil Blend, 34 fl oz (Packaging Ma"
+        },
+        {
+          "rank": 40,
+          "asin": "B083JHCCV2",
+          "title": "Boka Toothpaste - Fluoride Free, Nano Hydroxyapatite Toothpaste | Appropriate for Sensitive Teeth - Adult Oral Care - Ela Min"
+        },
+        {
+          "rank": 41,
+          "asin": "B0B2PYFK7N",
+          "title": "Aquaphor Lip Repair Lip Ointment for Extremely Dry, Chapped and Cracked Lips, Formulated with Panthenol and Vitamins C and E,"
+        },
+        {
+          "rank": 42,
+          "asin": "B08H786R4B",
+          "title": "Kitsch Wet Dry Brush Detangler, Hair Brush for Women - Flexi Black | Hairbrush for Women, Men & Kids | Detangling Brush for C"
+        },
+        {
+          "rank": 43,
+          "asin": "B09RBCWRXH",
+          "title": "Hypochlorous Acid Spray – Acne Prone Skin – Dry Face – Eczema Prone Skin - Tattoo Aftercare – Piercing Aftercare – Saline Ton"
+        },
+        {
+          "rank": 44,
+          "asin": "B0FB5YDC23",
+          "title": "grace & stella New Brightening Eye Patches for Dark Circles (24 Pairs) - Vitamin C Under Eye Patches for Puffiness - Perfect"
+        },
+        {
+          "rank": 45,
+          "asin": "B01MYEZPC8",
+          "title": "The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides), Multi-Depth Hydration Serum for Plumper, Smoother Skin, 30 ml"
+        },
+        {
           "rank": 46,
-          "asin": "B0FPMGZ18H",
-          "title": "e.l.f. Squeeze Me More Lip Balm Duo, Cherry/Bubblegum | Moisturizing Balm For A Sheer Tint Of Color, Made With Hyaluronic Aci"
+          "asin": "B00FGORS28",
+          "title": "Colgate PreviDent 5000 ppm Booster Plus Toothpaste - Spearmint, 100mL - Fluoride Enamel Protection, Sensitive Teeth Relief, T"
         },
         {
           "rank": 47,
-          "asin": "B0CJH3R48Z",
-          "title": "Paula's Choice SKIN PERFECTING 2% BHA Exfoliant, 118 mL Full Size | Daily Gentle Salicylic Acid Facial Exfoliator for Blackhe"
+          "asin": "B0D8BZTJHR",
+          "title": "Hydrocolloid Patches for Face, 5 Sizes (8/10/12/14/16mm) - Invisible Round Blemish Patches, Fluid-Absorbing Spot Stickers for"
         },
         {
           "rank": 48,
-          "asin": "B0CMYR1CNK",
-          "title": "e.l.f. Cream Glide Lip Liner, Creamy High-Pigment, Mauve Aside | Semi-Matte Finish, Creamy Application, Smooth Glide Lip Penc"
+          "asin": "B01NBL6TV9",
+          "title": "Neutrogena All-in-One Makeup Removing Cleansing Wipes, Twin Pack, 50 Count | Gentle Makeup Remover Wipe, Removes Waterproof M"
         },
         {
           "rank": 49,
-          "asin": "B0GT1SC4KQ",
-          "title": "Moroccanoil Mini Must-Haves - Deluxe Sampler Set | Hydrating, deluxe sample sizes, argan oil-infused"
+          "asin": "B0CPJLVFRL",
+          "title": "grace & stella Award Winning Invisible Skin Rescue Covers with Hydrocolloid (Round, 36 Count) - With Salicylic Acid and Tea T"
         },
         {
           "rank": 50,
-          "asin": "B01MRX9US8",
-          "title": "Crest 3D Whitestrips Vivid White At-home Teeth Whitening Kit, 10 Treatments, 6 Levels Whiter"
+          "asin": "B06WD5J8KY",
+          "title": "The Ordinary Azelaic Acid Suspension 10%, Brightening Formula for Uneven and Blemish-Prone Skin, 30 ml"
         }
       ]
     },
     "JP": {
       "country": "JP",
-      "observed_at_utc": "2026-12-18T01:40:37.090327+00:00",
+      "observed_at_utc": "2026-12-19T01:32:08.066730+00:00",
       "category": "beauty",
       "limit": 50,
       "provider": "Decodo",
@@ -2071,13 +2071,13 @@
         },
         {
           "rank": 5,
-          "asin": "B0C1G32J1F",
-          "title": "キレイキレイ [医薬部外品] 薬用 泡ハンドソープ シトラスフルーティの香り 詰め替え 大容量サイズ 1760ml 殺菌"
+          "asin": "B00C1CACNU",
+          "title": "シークリスタルス エプソムソルト オリジナル 2.2kg 約14回分 入浴剤 無香料 計量スプーン付 浴用化粧品 日本製"
         },
         {
           "rank": 6,
-          "asin": "B00C1CACNU",
-          "title": "シークリスタルス エプソムソルト オリジナル 2.2kg 約14回分 入浴剤 無香料 計量スプーン付 浴用化粧品 日本製"
+          "asin": "B0C1G32J1F",
+          "title": "キレイキレイ [医薬部外品] 薬用 泡ハンドソープ シトラスフルーティの香り 詰め替え 大容量サイズ 1760ml 殺菌"
         },
         {
           "rank": 7,
@@ -2086,23 +2086,23 @@
         },
         {
           "rank": 8,
+          "asin": "B0DBH7FHBW",
+          "title": "リファハートコーム アイラ/ReFa HEART COMB Aira（ローズゴールド）"
+        },
+        {
+          "rank": 9,
           "asin": "B0CJXS8CB2",
           "title": "アテニア (Attenir) スキンクリア クレンズ オイル アロマタイプ リフレシングシトラスの香り 175mL クレンジングオイル メイク落とし | ダブル洗顔不要, 毛穴・角栓・フリーズ角質ケア, 8種の天然植物オイル配合, 濡れた手で使用可能"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "asin": "B0G5XYXCHF",
           "title": "【~10/19最大40%プライム感謝祭】カバーベージュ トーンアップサンクリーム 35ml Tone-Up Sun Cream Cover Up | SPF50+/PA++++ 化粧下地 日焼け止め 美容液 汗と水に強い ウォータープルーフ イージー"
         },
         {
-          "rank": 10,
+          "rank": 11,
           "asin": "B0DK4Y2YP3",
           "title": "CELIMAX(セリマックス) ビタA レチナールショットタイトニングブースター 15ml 美容液 レチナール 0.1% ナイアシンアミド 夜用 ハリ | 夜用美容液 レチナール0.1%配合（整肌成分）パンテノール1%配合（保湿成分）ペプチド配合（整"
-        },
-        {
-          "rank": 11,
-          "asin": "B0DBH7FHBW",
-          "title": "リファハートコーム アイラ/ReFa HEART COMB Aira（ローズゴールド）"
         },
         {
           "rank": 12,
@@ -2126,18 +2126,18 @@
         },
         {
           "rank": 16,
-          "asin": "B07XZ9ZRVZ",
-          "title": "Neutrogena ニュートロジーナ ノルウェーフォーミュラ インテンスリペア ボディクリーム ボディローション ボディミルク 保湿クリーム ボディエマルジョン 超乾燥肌用 無香料 単品 450ml"
+          "asin": "B0C5WZMG4C",
+          "title": "リファエールブラシ/ReFa AILE BRUSH(ローズゴールド)"
         },
         {
           "rank": 17,
-          "asin": "B0FS11314K",
-          "title": "LuLuLun ルルルンプレシャス GREEN Glow Up 32枚入 パック フェイスパック シートマスク 大容量"
+          "asin": "B0BFQ9RD5B",
+          "title": "【d'Alba公式】ファースト スプレーセラム 100ml White Truffle First Spray Serum | イエローミスト ワンステップケア 微細ミスト 大容量ミスト ミスト化粧水 保湿ミスト 保湿セラム 潤いミスト エッセンスミ"
         },
         {
           "rank": 18,
-          "asin": "B0C5WZMG4C",
-          "title": "リファエールブラシ/ReFa AILE BRUSH(ローズゴールド)"
+          "asin": "B07XZ9ZRVZ",
+          "title": "Neutrogena ニュートロジーナ ノルウェーフォーミュラ インテンスリペア ボディクリーム ボディローション ボディミルク 保湿クリーム ボディエマルジョン 超乾燥肌用 無香料 単品 450ml"
         },
         {
           "rank": 19,
@@ -2146,13 +2146,13 @@
         },
         {
           "rank": 20,
-          "asin": "B0BFQ9RD5B",
-          "title": "【d'Alba公式】ファースト スプレーセラム 100ml White Truffle First Spray Serum | イエローミスト ワンステップケア 微細ミスト 大容量ミスト ミスト化粧水 保湿ミスト 保湿セラム 潤いミスト エッセンスミ"
+          "asin": "B079S1WB7S",
+          "title": "[ 憧れのサラツヤ美髪 ] オルナオーガニックヘアオイル無添加（スムースヘアオイル/80ml/植物アロマ） | シリーズ累計販売数1,000万個突破,トリートメント,ヘアトリートメント,ヘア美容液,ヘアオイル メンズ,ヘアミルク,ダメージ補修,髪質改"
         },
         {
           "rank": 21,
-          "asin": "B079S1WB7S",
-          "title": "[ 憧れのサラツヤ美髪 ] オルナオーガニックヘアオイル無添加（スムースヘアオイル/80ml/植物アロマ） | シリーズ累計販売数1,000万個突破,トリートメント,ヘアトリートメント,ヘア美容液,ヘアオイル メンズ,ヘアミルク,ダメージ補修,髪質改"
+          "asin": "B0FS11314K",
+          "title": "LuLuLun ルルルンプレシャス GREEN Glow Up 32枚入 パック フェイスパック シートマスク 大容量"
         },
         {
           "rank": 22,
@@ -2161,18 +2161,18 @@
         },
         {
           "rank": 23,
-          "asin": "B0GWQ7MRDX",
-          "title": "VTCOSMETICS(ブイティコスメテックス) PDRN+ リードルS ブラシヘアセラム 100ml ヘアケア 頭皮ケア ハリ"
+          "asin": "B0GL776DRB",
+          "title": "ビオレ おうちdeエステ ディープクレイ洗顔 １８０ｇ 毛穴 黒ずみ 毛穴汚れ 角栓 クレイ 洗顔料"
         },
         {
           "rank": 24,
-          "asin": "B0DYNVXCGW",
-          "title": "SALONIA サロニア スピーディーイオン ドライヤー ブラック【Amazon.co.jp限定】 | SL-013AB,大風量,速乾,軽量,マイナスイオン,ヘアドライヤー"
+          "asin": "B0H293BM5T",
+          "title": "【メディキューブ X FOREVER:CHERRY】リボンチェリー美ツヤブラシ | ヘアブラシ 櫛"
         },
         {
           "rank": 25,
-          "asin": "B0CJN2ZZVX",
-          "title": "LuLuLun ルルルン ハイドラEXマスク 28枚入り パック フェイスパック シートマスク 顔 保湿 毛穴 大容量"
+          "asin": "B004WBF8EG",
+          "title": "Loretta (ロレッタ) ハードゼリー 300g スタイリング剤 ジェル ヘアワックス アレンジ セット力 キープ ホールド ツヤ ヘアケア | 大容量"
         },
         {
           "rank": 26,
@@ -2181,18 +2181,18 @@
         },
         {
           "rank": 27,
-          "asin": "B004WBF8EG",
-          "title": "Loretta (ロレッタ) ハードゼリー 300g スタイリング剤 ジェル ヘアワックス アレンジ セット力 キープ ホールド ツヤ ヘアケア | 大容量"
+          "asin": "B0DYNVXCGW",
+          "title": "SALONIA サロニア スピーディーイオン ドライヤー ブラック【Amazon.co.jp限定】 | SL-013AB,大風量,速乾,軽量,マイナスイオン,ヘアドライヤー"
         },
         {
           "rank": 28,
-          "asin": "B0GL776DRB",
-          "title": "ビオレ おうちdeエステ ディープクレイ洗顔 １８０ｇ 毛穴 黒ずみ 毛穴汚れ 角栓 クレイ 洗顔料"
+          "asin": "B0DSFSFN6P",
+          "title": "ANUA(アヌア) PDRN100ヒアルロン酸カプセルセラムマスクパック (7枚入り) フェイスマスク スキンケア【公式・正規品】 | 美容液成分配合 水光肌ケア シートマスク パック ゲルマスク うるおい 保湿 ハリ キメ 水分 コラーゲン インナ"
         },
         {
           "rank": 29,
-          "asin": "B0DWKHLZF6",
-          "title": "ビオレｕ 泡 ハンドソープ つめかえ用 1.52Ｌ 【Amazon.co.jp限定】 [医薬部外品]"
+          "asin": "B0CJN2ZZVX",
+          "title": "LuLuLun ルルルン ハイドラEXマスク 28枚入り パック フェイスパック シートマスク 顔 保湿 毛穴 大容量"
         },
         {
           "rank": 30,
@@ -2201,63 +2201,63 @@
         },
         {
           "rank": 31,
-          "asin": "B0DSFSFN6P",
-          "title": "ANUA(アヌア) PDRN100ヒアルロン酸カプセルセラムマスクパック (7枚入り) フェイスマスク スキンケア【公式・正規品】 | 美容液成分配合 水光肌ケア シートマスク パック ゲルマスク うるおい 保湿 ハリ キメ 水分 コラーゲン インナ"
-        },
-        {
-          "rank": 32,
           "asin": "B0C851WQFJ",
           "title": "【イニスフリー】ノーセバム ミネラル パウダー5G 正規品 化粧くずれ 崩れない 毛穴レス 脂性肌 テカリ防止 サラサラ 皮脂 韓国コスメ 化粧直し 持ち運び 敏感肌 ナチュラル仕上げ 脂性肌 人気 コスパ メンズ 透明感 メイクキープ ベタつき防止"
         },
         {
-          "rank": 33,
-          "asin": "B0DLJP1FMD",
-          "title": "NILE 濃密泡スカルプシャンプー メンズ アミノ酸シャンプー ノンシリコン（LAFRANCE（ラフランス）の香り）"
-        },
-        {
-          "rank": 34,
-          "asin": "B0H293BM5T",
-          "title": "【メディキューブ X FOREVER:CHERRY】リボンチェリー美ツヤブラシ | ヘアブラシ 櫛"
-        },
-        {
-          "rank": 35,
-          "asin": "B0FKS6PXSM",
-          "title": "LUX (ラックス) スーパーリッチシャイン ダメージリペア シャンプー 詰め替え 大容量 1690g 【【Amazon.co.jp限定】"
-        },
-        {
-          "rank": 36,
-          "asin": "B09YDCCJBJ",
-          "title": "【AESTURA】 アトバリア365 クリーム 韓国コスメ 保湿クリーム スキンケア 乾燥肌 敏感肌 無香料 無着色 セラミド 低刺激 ダーマコスメ"
-        },
-        {
-          "rank": 37,
-          "asin": "B00TDFX99W",
-          "title": "コラージュフルフル 泡石鹸 ピンク つめかえ用 210mL (医薬部外品)"
-        },
-        {
-          "rank": 38,
-          "asin": "B0FJLZTNLG",
-          "title": "エッセンシャル プレミアム うるおいバリアシャンプー シルキー＆スムース つめかえ用 ３４０ｍｌ"
-        },
-        {
-          "rank": 39,
+          "rank": 32,
           "asin": "B08HGZ5XPH",
           "title": "メディキューブ ゼロ毛穴パッド2.0 (70 Pads) 化粧水 拭き取り化粧水 拭き取りパッド | 化粧水 トナーパッド クーリング 拭き取りパッド メディキューブ マスクパック お風呂上がりパッド 部分パック 朝パック 毛穴開き 毛穴ひきしめ"
         },
         {
-          "rank": 40,
-          "asin": "B0DBK6HXVH",
-          "title": "【melt】 メルト モイストコンディショニングウォーター 髪の化粧水 170ml 休息美容 マインドフルアロマ/ゼラニウム＆ミュゲの香り ヘアミスト ヘアウォーター ヘアトリートメント ドライヤー前 花王"
+          "rank": 33,
+          "asin": "B0DWKHLZF6",
+          "title": "ビオレｕ 泡 ハンドソープ つめかえ用 1.52Ｌ 【Amazon.co.jp限定】 [医薬部外品]"
         },
         {
-          "rank": 41,
+          "rank": 34,
+          "asin": "B0BY2NZFJR",
+          "title": "【医薬部外品】ビオレu 泡ハンドソープ つめかえ用 770ml"
+        },
+        {
+          "rank": 35,
           "asin": "B0GXJZ3QCL",
           "title": "オブジェ (OBgE) ナチュラルカバーファンデーション【日焼け止め スキンケア 毛穴 韓国コスメ】(PRO #2 ベージュ,リニューアル版,単品) | クリームファンデーション bbクリーム メンズ"
         },
         {
+          "rank": 36,
+          "asin": "B0FJLZTNLG",
+          "title": "エッセンシャル プレミアム うるおいバリアシャンプー シルキー＆スムース つめかえ用 ３４０ｍｌ"
+        },
+        {
+          "rank": 37,
+          "asin": "B0GWQ7MRDX",
+          "title": "VTCOSMETICS(ブイティコスメテックス) PDRN+ リードルS ブラシヘアセラム 100ml ヘアケア 頭皮ケア ハリ"
+        },
+        {
+          "rank": 38,
+          "asin": "B0DBK6HXVH",
+          "title": "【melt】 メルト モイストコンディショニングウォーター 髪の化粧水 170ml 休息美容 マインドフルアロマ/ゼラニウム＆ミュゲの香り ヘアミスト ヘアウォーター ヘアトリートメント ドライヤー前 花王"
+        },
+        {
+          "rank": 39,
+          "asin": "B09YDCCJBJ",
+          "title": "【AESTURA】 アトバリア365 クリーム 韓国コスメ 保湿クリーム スキンケア 乾燥肌 敏感肌 無香料 無着色 セラミド 低刺激 ダーマコスメ"
+        },
+        {
+          "rank": 40,
+          "asin": "B00TDFX99W",
+          "title": "コラージュフルフル 泡石鹸 ピンク つめかえ用 210mL (医薬部外品)"
+        },
+        {
+          "rank": 41,
+          "asin": "B0FKS6PXSM",
+          "title": "LUX (ラックス) スーパーリッチシャイン ダメージリペア シャンプー 詰め替え 大容量 1690g 【【Amazon.co.jp限定】"
+        },
+        {
           "rank": 42,
-          "asin": "B08YKCZ6Y1",
-          "title": "KATE(ケイト) リップモンスター 03 口紅 陽炎"
+          "asin": "B0F322WLCW",
+          "title": "リファミルクプロテイン/ReFa MILK PROTEIN (430g（リフィル）, ピンクフローラルベリー, シャンプー・トリートメントセット)"
         },
         {
           "rank": 43,
@@ -2266,44 +2266,44 @@
         },
         {
           "rank": 44,
-          "asin": "B084H16CPB",
-          "title": "【大容量】 サクセス 薬用シャンプー エクストラクール つめかえ用 960ml [医薬部外品] アブラ ワックス ニオイ 一発洗浄"
-        },
-        {
-          "rank": 45,
-          "asin": "B0BY2NZFJR",
-          "title": "【医薬部外品】ビオレu 泡ハンドソープ つめかえ用 770ml"
-        },
-        {
-          "rank": 46,
           "asin": "B0FDD2KWRX",
           "title": "ANUA(アヌア) PDRNヒアルロン酸セラム デイリーマスクパック (30枚入り) フェイスマスク スキンケア【公式・正規品】 | 美容液成分配合 水光肌ケア フェイスパック シートマスク デイリーパック 大容量 うるおい 保湿 ハリ キメ 水分"
         },
         {
-          "rank": 47,
-          "asin": "B0F322WLCW",
-          "title": "リファミルクプロテイン/ReFa MILK PROTEIN (430g（リフィル）, ピンクフローラルベリー, シャンプー・トリートメントセット)"
+          "rank": 45,
+          "asin": "B08YKCZ6Y1",
+          "title": "KATE(ケイト) リップモンスター 03 口紅 陽炎"
         },
         {
-          "rank": 48,
+          "rank": 46,
+          "asin": "B084H16CPB",
+          "title": "【大容量】 サクセス 薬用シャンプー エクストラクール つめかえ用 960ml [医薬部外品] アブラ ワックス ニオイ 一発洗浄"
+        },
+        {
+          "rank": 47,
           "asin": "B00ABV7NA8",
           "title": "【業務用 大容量】キレイキレイ 薬用 泡ハンドソープ 4L シトラスフルーティの香り (医薬部外品) 詰め替え"
         },
         {
-          "rank": 49,
+          "rank": 48,
           "asin": "B0F785ZK2M",
           "title": "オルビス(ORBIS) ORBIS ザ クレンジングオイル 120mL メイク落とし 毛穴 化粧落とし 黒ずみ クレンジング"
         },
         {
+          "rank": 49,
+          "asin": "B0DCGDL4LZ",
+          "title": "ANUA(アヌア) アゼライン酸15 インテンスカーミングセラム 30ml 美容液 スキンケア【公式・正規品】 | アゼライン酸高濃度美容液 毛穴 皮脂トラブルケア シカセラム 角質ケア テカり 油分 油水分バランス オイリー肌 混合肌 ゆらぎ肌 a"
+        },
+        {
           "rank": 50,
-          "asin": "B0GK5RBK1W",
-          "title": "【公式】 ファンケル FANCL マイルド クレンジングオイル 120mL×1本 クレンジング メイク落とし 角栓 毛穴 黒ずみ 化粧落とし | オイルクレンジング,メイク落としオイル,敏感肌,マツエクOK,毛穴クレンジング"
+          "asin": "B0DLJP1FMD",
+          "title": "NILE 濃密泡スカルプシャンプー メンズ アミノ酸シャンプー ノンシリコン（LAFRANCE（ラフランス）の香り）"
         }
       ]
     },
     "SA": {
       "country": "SA",
-      "observed_at_utc": "2026-12-18T01:40:37.090327+00:00",
+      "observed_at_utc": "2026-12-19T01:32:08.066730+00:00",
       "category": "beauty",
       "limit": 50,
       "provider": "Decodo",
@@ -2323,53 +2323,53 @@
         },
         {
           "rank": 3,
-          "asin": "B01AVQUFUW",
-          "title": "كريم كيو في من ايجو، بحجم 500 غرام"
-        },
-        {
-          "rank": 4,
           "asin": "B0CM9Z3SQC",
           "title": "شامبو الترا دو المغذي للشعر بخلاصة الأفوكادو وزبدة الشيا من غارنييه، 1 لتر، للشعر الجاف جدا والمتطاير"
         },
         {
+          "rank": 4,
+          "asin": "B01AVQUFUW",
+          "title": "كريم كيو في من ايجو، بحجم 500 غرام"
+        },
+        {
           "rank": 5,
-          "asin": "B07BXZSCRL",
-          "title": "ميسلر كلين سنجوتر 400 مل من غارنييه"
-        },
-        {
-          "rank": 6,
-          "asin": "B07P83MJFM",
-          "title": "قالب صابون كريم مرطب للجمال من دوف، زهري، 135 غرام (عبوة من 4 قطع)"
-        },
-        {
-          "rank": 7,
           "asin": "B01CKN68JQ",
           "title": "مزيل عرق رول-أون من يورياج برائحة منعشة للجنسين، 1.7 أونصة سائلة، حماية 24 ساعة وخالٍ من الكحول ومضاد للتعرق"
         },
         {
+          "rank": 6,
+          "asin": "B07BXZSCRL",
+          "title": "ميسلر كلين سنجوتر 400 مل من غارنييه"
+        },
+        {
+          "rank": 7,
+          "asin": "B07P83MJFM",
+          "title": "قالب صابون كريم مرطب للجمال من دوف، زهري، 135 غرام (عبوة من 4 قطع)"
+        },
+        {
           "rank": 8,
+          "asin": "B08BKV14JQ",
+          "title": "بيبانثين كريم مرطب بالبروفيتامين ب5 للبشرة الجافة والمتهيجة - 30 غرام | مرطّب يومي بالبروفيتامين ب5 للبشرة الجافة والمتهيّجة،"
+        },
+        {
+          "rank": 9,
           "asin": "B08Y9V8TFM",
           "title": "غسول اليدين لتجديد شباب البشرة 3 × 200 مل من ديرموفيفا، يُعيد نضارة البشرة المتقدمة في السن، بخلاصة البابونج والقراص، اشتر 2"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "asin": "B0GFW4F1N1",
           "title": "هيربل اسينسيز شامبو بيتال سوفت برائحة الورد، 400 مل"
         },
         {
-          "rank": 10,
-          "asin": "B07MW4GKZD",
-          "title": "نيزورال شامبو ضد القشرة 100 مل"
-        },
-        {
           "rank": 11,
-          "asin": "B07NDNRXBV",
-          "title": "مزيل عرق صلب من دوف بدون رائحة للنساء، سعة 40 مليلتر، حماية 72 ساعة ومرطب ونباتي ومناسب للبشرة الحساسة"
+          "asin": "B07MW43DLV",
+          "title": "صبغة شعر كولور ناتشورالز من غارنييه - لون اشقر رمادي فاتح 7.11"
         },
         {
           "rank": 12,
-          "asin": "B07N77NM82",
-          "title": "وسادات إزالة المكياج للبالغين من جونسون اند جونسون، عبوة من 3 قطع × 80 قطعة"
+          "asin": "B07MW4GKZD",
+          "title": "نيزورال شامبو ضد القشرة 100 مل"
         },
         {
           "rank": 13,
@@ -2378,88 +2378,88 @@
         },
         {
           "rank": 14,
-          "asin": "B09R6YBFJJ",
-          "title": "استبدال زيت إصلاح الأضرار بالحليب برو-في من بانتين، 275 مل، متعدد الألوان | كريم بديل للشعر الجاف والتالف بتركيبة بانتين Pro-"
+          "asin": "B07NDNRXBV",
+          "title": "مزيل عرق صلب من دوف بدون رائحة للنساء، سعة 40 مليلتر، حماية 72 ساعة ومرطب ونباتي ومناسب للبشرة الحساسة"
         },
         {
           "rank": 15,
-          "asin": "B07MW43DLV",
-          "title": "صبغة شعر كولور ناتشورالز من غارنييه - لون اشقر رمادي فاتح 7.11"
-        },
-        {
-          "rank": 16,
-          "asin": "B09NQG78ND",
-          "title": "أحمر شفاه سوبر ستاي من الفينيل لامع يدوم طويلا ومقاوم للتنقل من ميبيلين نيو يورك، 35 تشيكي"
-        },
-        {
-          "rank": 17,
           "asin": "B077SJGVZ4",
           "title": "نيفيا لوشن للجسم للبشرة الجافة، زبدة الكاكاو مع هيالورون النقي بنسبة 100%، رطوبة عميقة 48 ساعة، 400 مل"
         },
         {
-          "rank": 18,
-          "asin": "B0CJ5GW8RY",
-          "title": "ماسكارا بانوراما من لوريال باريس، أسود"
-        },
-        {
-          "rank": 19,
+          "rank": 16,
           "asin": "B07MVXZZGP",
           "title": "نيفيا لوشن للجسم من ريبير اند كير، ديكسبانثينول، للبشرة الجافة جدا، 400 مل"
         },
         {
-          "rank": 20,
+          "rank": 17,
+          "asin": "B09R6YBFJJ",
+          "title": "استبدال زيت إصلاح الأضرار بالحليب برو-في من بانتين، 275 مل، متعدد الألوان | كريم بديل للشعر الجاف والتالف بتركيبة بانتين Pro-"
+        },
+        {
+          "rank": 18,
+          "asin": "B09NQG78ND",
+          "title": "أحمر شفاه سوبر ستاي من الفينيل لامع يدوم طويلا ومقاوم للتنقل من ميبيلين نيو يورك، 35 تشيكي"
+        },
+        {
+          "rank": 19,
           "asin": "B00ICO1NUC",
           "title": "كريم سوفت للترطيب والانتعاش من نيفيا - انبوب بسعة 75 مل"
         },
         {
-          "rank": 21,
+          "rank": 20,
           "asin": "B0F83MZK2Y",
           "title": "لوريال باريس شامبو جليكوليك جلوس من الفايف، مركب لامع 3% مع [حمض الجليكوليك]، 400 مل"
         },
         {
-          "rank": 22,
+          "rank": 21,
           "asin": "B01MFDIAQM",
           "title": "جل منظف لطيف من موستيلا - 500 مل"
         },
         {
+          "rank": 22,
+          "asin": "B0CJ5GW8RY",
+          "title": "ماسكارا بانوراما من لوريال باريس، أسود"
+        },
+        {
           "rank": 23,
-          "asin": "B08BKV14JQ",
-          "title": "بيبانثين كريم مرطب بالبروفيتامين ب5 للبشرة الجافة والمتهيجة - 30 غرام | مرطّب يومي بالبروفيتامين ب5 للبشرة الجافة والمتهيّجة،"
-        },
-        {
-          "rank": 24,
-          "asin": "B07MW1NPXJ",
-          "title": "جل كريم للحماية من الشمس والتحكم في الزيوت بعامل حماية من اشعة الشمس بدرجة 50 من يوسيرن، سعة 50 مل، لنوع البشرةزيتية"
-        },
-        {
-          "rank": 25,
-          "asin": "B076F7C6SB",
-          "title": "جونسون غسول الجسم المغذي بتوت العليق، 400مل، يساعد بشرتك على الشعور بمزيد من الحيوية والانتعاش، غسول جل الاستحمام للجسم، للعن"
-        },
-        {
-          "rank": 26,
-          "asin": "B09WJ7D9SP",
-          "title": "كريم مرطب من سيتافيل، مرطب للوجه والجسم للرجال والنساء، للبشرة الجافة إلى الجافة جدًا والحساسة، غير معطر، 453 جرام"
-        },
-        {
-          "rank": 27,
-          "asin": "B0DB8KCXDS",
-          "title": "شامبو الترا دوكس بماء الأرز من غارنييه، 400 مل"
-        },
-        {
-          "rank": 28,
-          "asin": "B07NR5B311",
-          "title": "شامبو وبلسم من هيربل إيسنسز لإصلاح الشعر ومضاد للتجعد والتنعيم والترطيب 400 مليلتر"
-        },
-        {
-          "rank": 29,
           "asin": "B0FN7QV838",
           "title": "فيليبس ماكينة تشذيب وحلاقة للجسم BG7470/15 | رطب وجاف | رأس مرن يتبع انحناءات الجسم | حلاقة ناعمة لطيفة على البشرة | أمشاط 1–"
         },
         {
+          "rank": 24,
+          "asin": "B07NWYSPHY",
+          "title": "فازلين بتروليوم جيلي الاصلي، 450 مل"
+        },
+        {
+          "rank": 25,
+          "asin": "B07N77NM82",
+          "title": "وسادات إزالة المكياج للبالغين من جونسون اند جونسون، عبوة من 3 قطع × 80 قطعة"
+        },
+        {
+          "rank": 26,
+          "asin": "B07NR5B311",
+          "title": "شامبو وبلسم من هيربل إيسنسز لإصلاح الشعر ومضاد للتجعد والتنعيم والترطيب 400 مليلتر"
+        },
+        {
+          "rank": 27,
+          "asin": "B01ED2X73C",
+          "title": "ماكينة حلاقة من جيليت فينوس سيمبل 3 يمكن التخلص منها مصنوعة من البلاستيك للنساء باللون الوردي، عبوة من 12 قطعة"
+        },
+        {
+          "rank": 28,
+          "asin": "B07MW1NPXJ",
+          "title": "جل كريم للحماية من الشمس والتحكم في الزيوت بعامل حماية من اشعة الشمس بدرجة 50 من يوسيرن، سعة 50 مل، لنوع البشرةزيتية"
+        },
+        {
+          "rank": 29,
+          "asin": "B07P8B4GCL",
+          "title": "غسول الجسم برائحة المسك الساحر من لوكس، 700 مل"
+        },
+        {
           "rank": 30,
-          "asin": "B09MBYYNTX",
-          "title": "شامبو وبلسم من فاتيكا مغذي 1000 مليلتر"
+          "asin": "B09WJ7D9SP",
+          "title": "كريم مرطب من سيتافيل، مرطب للوجه والجسم للرجال والنساء، للبشرة الجافة إلى الجافة جدًا والحساسة، غير معطر، 453 جرام"
         },
         {
           "rank": 31,
@@ -2468,18 +2468,18 @@
         },
         {
           "rank": 32,
-          "asin": "B07NWYSPHY",
-          "title": "فازلين بتروليوم جيلي الاصلي، 450 مل"
+          "asin": "B08CG13WY8",
+          "title": "صبغة شعر اوليا من غارنييه، خالية من الامونيا، بزيوت بنسبة 60%، بدرجة لون 4.0 دارك براون"
         },
         {
           "rank": 33,
-          "asin": "B00ST2GSRK",
-          "title": "لاروش بوزيه سيكابلاست بوم +B5 بلسم ملطف ومرطب فائق الترميم، كريم متعدد الاستخدامات لإصلاح البشرة الجافة والمتهيجة، عناية للوج"
+          "asin": "B07G2RCL88",
+          "title": "بيزلَين رول أون مزيل الرائحة لتفتيح البشرة – حماية طبيعية تدوم 48 ساعة، خالٍ من العطر، تفتيح آمن بحمض اللبن واللوميسكن™، حجر"
         },
         {
           "rank": 34,
-          "asin": "B08CG13WY8",
-          "title": "صبغة شعر اوليا من غارنييه، خالية من الامونيا، بزيوت بنسبة 60%، بدرجة لون 4.0 دارك براون"
+          "asin": "B076F7C6SB",
+          "title": "جونسون غسول الجسم المغذي بتوت العليق، 400مل، يساعد بشرتك على الشعور بمزيد من الحيوية والانتعاش، غسول جل الاستحمام للجسم، للعن"
         },
         {
           "rank": 35,
@@ -2488,84 +2488,84 @@
         },
         {
           "rank": 36,
-          "asin": "B01ED2X73C",
-          "title": "ماكينة حلاقة من جيليت فينوس سيمبل 3 يمكن التخلص منها مصنوعة من البلاستيك للنساء باللون الوردي، عبوة من 12 قطعة"
-        },
-        {
-          "rank": 37,
-          "asin": "B079XX76RM",
-          "title": "Bioderma Atoderm Ultra Nourishing Cream"
-        },
-        {
-          "rank": 38,
           "asin": "B0CJWTCSKF",
           "title": "بلسم الفيف هايالورون مويستشر 72 ساعة للشعر الجاف والمجفف من لوريال باريس - 360 مل"
         },
         {
-          "rank": 39,
-          "asin": "B07FBC54Q5",
-          "title": "كريم الجلسرين للبشرة من جليسوليد، 400 مل"
+          "rank": 37,
+          "asin": "B09MBYYNTX",
+          "title": "شامبو وبلسم من فاتيكا مغذي 1000 مليلتر"
         },
         {
-          "rank": 40,
-          "asin": "B07C5SKVL7",
-          "title": "لوشن مرطب من سيرافي"
-        },
-        {
-          "rank": 41,
-          "asin": "B07P8B4GCL",
-          "title": "غسول الجسم برائحة المسك الساحر من لوكس، 700 مل"
-        },
-        {
-          "rank": 42,
-          "asin": "B000SI95R8",
-          "title": "كريم ترطيب كريم من نيفيا عالمي ومتعدد الاغراض للوجه والجسم واليدين من علبة معدنية بسعة 400 مل"
-        },
-        {
-          "rank": 43,
-          "asin": "B07MVV66DH",
-          "title": "غسول الوجه فاست برايت من غارنييه سكين اكتيف بخلاصة الليمون النقي - 100 مل (قد يختلف تصميم العبوة)"
-        },
-        {
-          "rank": 44,
+          "rank": 38,
           "asin": "B085SLRL4Z",
           "title": "ايسكينول منظف عميق للوجه من كلاسيك وايت مع حبيبات معدنية | تركيبة تنظيف دقيقة ومضادة للبكتيريا تزيل الاوساخ والزيوت الزائدة |"
         },
         {
-          "rank": 45,
-          "asin": "B07G2RCL88",
-          "title": "بيزلَين رول أون مزيل الرائحة لتفتيح البشرة – حماية طبيعية تدوم 48 ساعة، خالٍ من العطر، تفتيح آمن بحمض اللبن واللوميسكن™، حجر"
+          "rank": 39,
+          "asin": "B0DB8KCXDS",
+          "title": "شامبو الترا دوكس بماء الأرز من غارنييه، 400 مل"
         },
         {
-          "rank": 46,
+          "rank": 40,
           "asin": "B07VMF3ZSZ",
           "title": "شامبو مرطب الترا دو من غارنييه بحليب اللوز المغذي، سعة 400 مل"
         },
         {
-          "rank": 47,
-          "asin": "B0GFW7MTXZ",
-          "title": "شامبو من هيربل إيسنسز لجميع أنواع الشعر، ينعم ويعزز اللمعان ويغذي وينشط، بمكونات طبيعية وخالٍ من السيليكون، عبوة واحدة بسعة 4"
+          "rank": 41,
+          "asin": "B07FBC54Q5",
+          "title": "كريم الجلسرين للبشرة من جليسوليد، 400 مل"
         },
         {
-          "rank": 48,
+          "rank": 42,
+          "asin": "B000LD6SDY",
+          "title": "مزيل عرق بخاخ من نيفيا برائحة اللؤلؤ للنساء، سعة 150 مليلتر، حماية 48 ساعة وخالي من الكحول ويوحد لون البشرة"
+        },
+        {
+          "rank": 43,
+          "asin": "B00ST2GSRK",
+          "title": "لاروش بوزيه سيكابلاست بوم +B5 بلسم ملطف ومرطب فائق الترميم، كريم متعدد الاستخدامات لإصلاح البشرة الجافة والمتهيجة، عناية للوج"
+        },
+        {
+          "rank": 44,
+          "asin": "B0FX418XT8",
+          "title": "ارينسيا فيتامين سي بوستر شوت 30 مل"
+        },
+        {
+          "rank": 45,
+          "asin": "B079XX76RM",
+          "title": "Bioderma Atoderm Ultra Nourishing Cream"
+        },
+        {
+          "rank": 46,
+          "asin": "B09SV5N9FT",
+          "title": "شامبو الفيف هايالورون للكثافة والترطيب، بترطيب يدوم 72 ساعة من لوريال باريس، بحجم 600 مل"
+        },
+        {
+          "rank": 47,
           "asin": "B08FSTB26N",
           "title": "شفرة حلاقة يدوية من فيذر بتصميم موس الحلاقة الآمن مصنوعة من راتنج وبلاتين للنساء بألوان متعددة، عبوة من 3 قطع"
         },
         {
+          "rank": 48,
+          "asin": "B00E4L0IVW",
+          "title": "جل حلاقة للرجال من نيفيا بالبابونج والهاماميليس مناسب للبشرة الحساسة، 200 مل"
+        },
+        {
           "rank": 49,
-          "asin": "B07MTX97N7",
-          "title": "نيتروجينا جل مائي هيدرو بوست، 50 مل، جل مرطب للوجه، نظام ترطيب كامل للعناية بالبشرة مع حمض الهيالورونيك، خفيف الوزن، غير كومي"
+          "asin": "B0GFW7MTXZ",
+          "title": "شامبو من هيربل إيسنسز لجميع أنواع الشعر، ينعم ويعزز اللمعان ويغذي وينشط، بمكونات طبيعية وخالٍ من السيليكون، عبوة واحدة بسعة 4"
         },
         {
           "rank": 50,
-          "asin": "B07N74D85R",
-          "title": "QV مرطب شفاه للعناية بالشفاه للبشرة الجافة والحساسة - حماية من الشمس بعامل حماية من الشمس 30، خال من اللون والعطور، خفيف وغير"
+          "asin": "B07MTX97N7",
+          "title": "نيتروجينا جل مائي هيدرو بوست، 50 مل، جل مرطب للوجه، نظام ترطيب كامل للعناية بالبشرة مع حمض الهيالورونيك، خفيف الوزن، غير كومي"
         }
       ]
     },
     "EG": {
       "country": "EG",
-      "observed_at_utc": "2026-11-27T23:24:53.949287+00:00",
+      "observed_at_utc": "2026-12-19T01:32:08.066730+00:00",
       "category": "beauty",
       "limit": 50,
       "provider": "Decodo",
@@ -2575,259 +2575,259 @@
       "items": [
         {
           "rank": 1,
-          "asin": "B09KQQCRBV",
-          "title": "مزيل عرق بخاخ من أكس برائحة نعناع مثلج وليمون للرجال، سعة 150 مليلتر، حماية من التعرق وبدون علامات بيضاء أو بقع صفراء"
+          "asin": "B07MMFCTCX",
+          "title": "ماء غارنييه ميسيلار كلاسيك المنظف ومزيل المكياج للوجه لجميع أنواع البشرة 100 مل"
         },
         {
           "rank": 2,
-          "asin": "B07MTTLNF7",
-          "title": "مزيل عرق رول أون من نيفيا برائحة أصلية للرجال، سعة 50 مليلتر، حماية 48 ساعة ويمنع العلامات البيضاء والبقع الصفراء"
+          "asin": "B0FPQQR4R6",
+          "title": "مزيل عرق رول اون للون متساو للنساء ادفانسد كير، يساعد على تبييض البقع الداكنة تحت الإبط، مع فيتامين B3، 50 مل من دوف"
         },
         {
           "rank": 3,
-          "asin": "B09KXYC7QV",
-          "title": "بخاخ جسم للرجال من اكس، 150 مل، لون أسود، الكمثرى وخشب الأرز المجمد"
-        },
-        {
-          "rank": 4,
-          "asin": "B07MMFCTCX",
-          "title": "ماء تنظيف سكين اكتيف ميسيلار كلاسيك من غارنييه، 100 مل"
-        },
-        {
-          "rank": 5,
-          "asin": "B07ZYCC467",
-          "title": "نيفيا مزيل عرق رجالي دييب برون 50 مل"
-        },
-        {
-          "rank": 6,
-          "asin": "B096L5T9JB",
-          "title": "كريم بزبدة الكاكاو للشعر للأطفال من بيندولين، 150 مل"
-        },
-        {
-          "rank": 7,
-          "asin": "B07MV12R61",
-          "title": "غسول اليدين دوف بترطيب عميق مُعزز بـ ¼ كريم مرطب للحصول على يدين ناعمتين وملساء، سعة 500 مل"
-        },
-        {
-          "rank": 8,
-          "asin": "B07LG24QPF",
-          "title": "مزيل عرق رول اون من نيفيا للرجال، مضاد للبكتيريا بلون اسود داكن، برائحة الخشب ، 50 مل"
-        },
-        {
-          "rank": 9,
-          "asin": "B0FKHGKKD2",
-          "title": "جل استحمام معطر برائحة الاوركيد السحرية يدوم لمدة 30 ساعة من لوكس، 500 مل"
-        },
-        {
-          "rank": 10,
-          "asin": "B0C7YK13YG",
-          "title": "دوف قالب صابون بيوتي كريم ابيض مصنوع من كريم مرطب 90 جرام"
-        },
-        {
-          "rank": 11,
-          "asin": "B07FZMWXKR",
-          "title": "شامبو الفيف اكسترا اورديناري بزيت الجوجوبا من لوريال باريس، سعة 400 مل"
-        },
-        {
-          "rank": 12,
-          "asin": "B0CZCC39XQ",
-          "title": "قناع وجه بزيت شجرة الشاي وفيتامين E من ستارفيل، 1 ورقة، سيليكون، أخضر"
-        },
-        {
-          "rank": 13,
-          "asin": "B07ZYD7FLT",
-          "title": "نيفيا مزيل عرق رجالي دييب برون 150 مل"
-        },
-        {
-          "rank": 14,
-          "asin": "B0BTX9YFGZ",
-          "title": "منظف الوجه للبشرة المعرضة لحب الشباب من ستارفيل، 400 مل"
-        },
-        {
-          "rank": 15,
           "asin": "B0BXB2CNQ3",
           "title": "جل هيدرو لتنظيف الوجه من فاكيشن، 200 مل، ابيض/اخضر"
         },
         {
-          "rank": 16,
-          "asin": "B07LBQQ6P4",
-          "title": "غسول الوجه للتفتيح السريع سكين اكتيف من غارنييه - 50 مل - قد يختلف شكل العبوة"
+          "rank": 4,
+          "asin": "B0B74JWMQ6",
+          "title": "كيس قناع الشعر بالصبار من ايفا مع بروتينات الصبار والزبادي 250 مل"
         },
         {
-          "rank": 17,
-          "asin": "B07MVY6123",
-          "title": "مضاد للتعرق بلاك اند وايت انفيزيبل اوريجينال رول للنساء من نيفيا ، 50 مل عديم الرائحة 50.0 ملليلتر"
+          "rank": 5,
+          "asin": "B08ZYCXGWN",
+          "title": "شامبو ألو إيفا لتقوية الشعر بالصبار وزيت الأرجان المغربي - 230 مل"
         },
         {
-          "rank": 18,
-          "asin": "B0DVCDC913",
-          "title": "صابون اليدين المرطب بحماية فائقة متعادل الحموضة من ديفا، سعة 500 مل"
-        },
-        {
-          "rank": 19,
-          "asin": "B0CZ94NRQW",
-          "title": "وسادات قطنية عضوية بيضاء (مزيل المكياج"
-        },
-        {
-          "rank": 20,
-          "asin": "B09P8GM8GJ",
-          "title": "أحمر شفاه من سيبيل ستيك بلون بينكي بيج 303"
-        },
-        {
-          "rank": 21,
-          "asin": "B07NP92L9P",
-          "title": "شفرة حلاقة يدوية من كوين باي لورد بنمط خرطوشة مصنوعة من المطاط للنساء باللون الوردي، عبوة من 4 قطع"
-        },
-        {
-          "rank": 22,
+          "rank": 6,
           "asin": "B092312R94",
           "title": "ماكينة حلاقة شعر قابلة للشحن للرجال من في جي ار، موديل فضي ودهبي V-071"
         },
         {
-          "rank": 23,
-          "asin": "B08YY2X5KR",
-          "title": "بودرة خدود سموث اند وير من سيبيل، روز كوتور 11 - 3.7 جم"
+          "rank": 7,
+          "asin": "B0FKHGKKD2",
+          "title": "جل استحمام معطر برائحة الاوركيد السحرية يدوم لمدة 30 ساعة من لوكس، 500 مل"
         },
         {
-          "rank": 24,
-          "asin": "B0DC5F7P3N",
-          "title": "سيروم معالجة الرموش من كابيكسي بألوان متعددة للجنسين بحجم 10 مل"
+          "rank": 8,
+          "asin": "B08WJL45KJ",
+          "title": "صابونة حمض الساليسليك من خمس خمسات، 50 جم"
         },
         {
-          "rank": 25,
-          "asin": "B0042PY9VU",
-          "title": "كريم سوفت مرطب للجسم من نيفيا ، 100 مل"
+          "rank": 9,
+          "asin": "B0CZ94NRQW",
+          "title": "وسادات قطنية عضوية بيضاء (مزيل المكياج"
         },
         {
-          "rank": 26,
-          "asin": "B07SJ6NYBT",
-          "title": "بخاخ الجسم للرجال من اكس للجلد والكوكيز 150 مل"
+          "rank": 10,
+          "asin": "B07NP92L9P",
+          "title": "شفرة حلاقة يدوية من كوين باي لورد بنمط خرطوشة مصنوعة من المطاط للنساء باللون الوردي، عبوة من 4 قطع"
         },
         {
-          "rank": 27,
-          "asin": "B08WJL2CJV",
-          "title": "ديفا سائل لليدين 500 مل الترا جارد (قد تختلف العبوة)"
-        },
-        {
-          "rank": 28,
+          "rank": 11,
           "asin": "B08WJQ45WP",
           "title": "صابون سائل لليدين مع مضخة من فريدا هاندز، 520 غرام مع زجاجة صابون سائل لليدين من الساحل الشمالي، 520 غرام"
         },
         {
+          "rank": 12,
+          "asin": "B07L7RDCHT",
+          "title": "مايبيلين نيويورك قلم تحديد العين بزيت الارجان من كولوسال كاجال، غير لامع، أسود"
+        },
+        {
+          "rank": 13,
+          "asin": "B0DC5F7P3N",
+          "title": "سيروم معالجة الرموش من كابيكسي بألوان متعددة للجنسين بحجم 10 مل"
+        },
+        {
+          "rank": 14,
+          "asin": "B0B3F5G6RX",
+          "title": "شامبو من كابيكسي لجميع أنواع الشعر، يقاوم تساقط الشعر وينظفه، بمكونات طبيعية خالٍ من البارابين والسلفات، عبوة واحدة سعة 250 م"
+        },
+        {
+          "rank": 15,
+          "asin": "B0C3YXTBCY",
+          "title": "حليب كامل الدسم خالي من اللاكتوز - 1 لتر من لامار"
+        },
+        {
+          "rank": 16,
+          "asin": "B0DFMFFLZW",
+          "title": "فوط قطنية فاخرة بيضاء - 80 قطعة دائرية الشكل، عبوة من 3 قطع | قطن نقي 100% للعناية بالبشرة وازالة المكياج"
+        },
+        {
+          "rank": 17,
+          "asin": "B0C7YK13YG",
+          "title": "دوف قالب صابون بيوتي كريم ابيض مصنوع من كريم مرطب 90 جرام"
+        },
+        {
+          "rank": 18,
+          "asin": "B09KQQH6X2",
+          "title": "بخاخ للجسم بلاك نايت للرجال من ايه اكس اي 150 مل، النعناع البارد وخشب الأرز"
+        },
+        {
+          "rank": 19,
+          "asin": "B09WW53BQQ",
+          "title": "كريم ناعم بالجلسرين من كير اند مور، سعة 75 مل، برائحة الفراولة."
+        },
+        {
+          "rank": 20,
+          "asin": "B00GKRTM38",
+          "title": "كريم بالجلسرين من ايفا سكين كير، 170 جم"
+        },
+        {
+          "rank": 21,
+          "asin": "B01FN772MS",
+          "title": "سيروم زيت الفيف اكسترا اورديناري من لوريال باريس لأنواع الشعر الجاف، 100 مل"
+        },
+        {
+          "rank": 22,
+          "asin": "B00UAGOQOA",
+          "title": "باليت انتنسف كريم اللون 1-0 ملون شعر أسود ، صبغة شعر دائمة، مغذية وطويلة الأمد، تركيبة أكثر عناية بالشعر أثناء الصبغة و بعدها"
+        },
+        {
+          "rank": 23,
+          "asin": "B0DVCSTC9H",
+          "title": "حليب مرطب للجسم من دير - 300 مل - مع زيت جوز الهند | زبدة الشيا | زيت الارغان | مغذي وترطيب | تجديد البشرة | بشرة ناعمة للوجه"
+        },
+        {
+          "rank": 24,
+          "asin": "B09KQQCRBV",
+          "title": "مزيل عرق بخاخ من أكس برائحة نعناع مثلج وليمون للرجال، سعة 150 مليلتر، حماية من التعرق وبدون علامات بيضاء أو بقع صفراء"
+        },
+        {
+          "rank": 25,
+          "asin": "B08YY1ZCN9",
+          "title": "صابون 165 جرام من ريفولي - عبوة من قطعتين - قد يختلف اللون والرائحة"
+        },
+        {
+          "rank": 26,
+          "asin": "B0DKC5YZL1",
+          "title": "بونيه من فيتيلي، متعدد الألوان، مصنوع من الساتان للنساء، بتصميم فيونكة أنيق للنوم"
+        },
+        {
+          "rank": 27,
+          "asin": "B0114E6PQI",
+          "title": "قناع ورقي غني بفيتامين سي من بوبانا، لنوع البشرة كل الأنواعة | قناع ورقي بالكولاجين وفيتامين سي من بوبانا"
+        },
+        {
+          "rank": 28,
+          "asin": "B08WJNDDB9",
+          "title": "شامبو ضد القشرة من سيلينجنا - 120 مل"
+        },
+        {
           "rank": 29,
-          "asin": "B012AIRWB4",
-          "title": "بخاخ مزيل رائحة العرق من نيفيا للرجال، فريش اكتيف، 150 مل"
+          "asin": "B0FKHPTJ8P",
+          "title": "فرشاة مجفف ومصفف شعر كهربائية وان ستيب 3 في 1 - 1200 وات، للتجفيف والتصفيف والفرد"
         },
         {
           "rank": 30,
-          "asin": "B07PNLLPS7",
-          "title": "مزيل عرق رول من نيفيا برائحة مستخلصات المحيط للنساء، سعة 50 مليلتر، حماية 48 ساعة وخالٍ من الكحول ومختبر جلدياً"
+          "asin": "B0BYT7W8GX",
+          "title": "فرشاة ظهر من ميس رويال | فرشاة استحمام للنساء | بني | شعيرات طبيعية | إزالة الجلد الميت | فرشاة جسم للتقشير الجاف | فرشاة جسم"
         },
         {
           "rank": 31,
-          "asin": "B0GHFQTPMJ",
-          "title": "حمض الهيالورونيك لتكبير الشفاه من الببتيد (بيوني بينك) - 9 مل"
+          "asin": "B0G2JJMG83",
+          "title": "كريم كاربامايد توينتي لترطيب عميق مع 20% يوريا للبشرة الجافة والخشنة جدا من هيبتا، 50 جم"
         },
         {
           "rank": 32,
-          "asin": "B0F6YPM9N4",
-          "title": "شامبو الفيف هيالورون بيور المنقي للشعر الدهني من لوريال باريس، 600 مل (عبوة من قطعتين)"
+          "asin": "B0F1YZVL5R",
+          "title": "كريم مغذٍ ومصفف للشعر مضاد للتطاير (200 مل) | مضاد لتجعد الشعر"
         },
         {
           "rank": 33,
-          "asin": "B07PH3GTKZ",
-          "title": "مزيل عرق رول أون من نيفيا للرجال، رائحة منعشة ومنعشة، 50 مل - قد تختلف العبوة"
+          "asin": "B0DVCJSHQT",
+          "title": "جل مرطب للترطيب من دير - 200 جرام - مع الجلسرين | حمض الهيالورونيك | فيتامين E | الصبار | مضاد للأكسدة | ترطيب طويل الأمد | ت"
         },
         {
           "rank": 34,
-          "asin": "B09KQP311K",
-          "title": "بخاخ معطر للجسم دارك تيمبتيشن للرجال من اكس 150 مل"
-        },
-        {
-          "rank": 35,
           "asin": "B0976FWQDX",
           "title": "كريم ترطيب مويست- 1 - 100 مل، من بوركس"
         },
         {
+          "rank": 35,
+          "asin": "B08WJQ4ZGF",
+          "title": "ماسكارا ثلاثية الابعاد من سيبيل - دارك بلاك، أسود | فرشاة مقعرة منحنية، لمسة نهائية مطفية، يدوم طويلاً ومقاوم للتلطخ"
+        },
+        {
           "rank": 36,
-          "asin": "B0BPTGPQ1Z",
-          "title": "شان حليب الجسم 300 مل"
-        },
-        {
-          "rank": 37,
-          "asin": "B091NYH58B",
-          "title": "مضاد العرق رول اون للنساء 60 مل ستارفيل لايتنينج، عديم الرائحة"
-        },
-        {
-          "rank": 38,
           "asin": "B0CQJYSLD2",
           "title": "شفرات دوركو ايف 2 سيمبل 5+1 (للنساء)"
         },
         {
-          "rank": 39,
-          "asin": "B0H2JWC43T",
-          "title": "مرطب شفاه فاكيشن أكوا ريبير بنكهة الفراولة والعلكة، عامل حماية من الشمس SPF 30"
-        },
-        {
-          "rank": 40,
-          "asin": "B08WJJGMC1",
-          "title": "زيت الخروع من امتنان- 25 مل"
-        },
-        {
-          "rank": 41,
+          "rank": 37,
           "asin": "B0FM8CRZHN",
           "title": "كريم بانثينول الوردي لتفتيح وترطيب للمناطق الحساسة، تركيبة تحتوي على بانثينول وفيتامين سي واي وألفا أربوتين ونياسيناميد، للتر"
         },
         {
+          "rank": 38,
+          "asin": "B0BL3PRB3F",
+          "title": "بلانكي كريم الشعر للأطفال - 120 مل"
+        },
+        {
+          "rank": 39,
+          "asin": "B0114EAKD2",
+          "title": "شامبو بزيت جوز الهند من بوبانا، 400 مل 00 | شامبو بزيت جوز الهند"
+        },
+        {
+          "rank": 40,
+          "asin": "B07FZMWXKR",
+          "title": "شامبو الفيف اكسترا اورديناري بزيت الجوجوبا من لوريال باريس، سعة 400 مل"
+        },
+        {
+          "rank": 41,
+          "asin": "B01G3OMSD8",
+          "title": "بديل الزيت مغذي لوريال الفيف 300 مل"
+        },
+        {
           "rank": 42,
-          "asin": "B0BY8VRF96",
-          "title": "جل استحمام من ريفولي، ارجواني، 3 لتر"
+          "asin": "B09RQSLTN3",
+          "title": "طقم شعر استك للنساء من توك، 10قطع، اسود"
         },
         {
           "rank": 43,
-          "asin": "B07MW1FL4H",
-          "title": "فوج دايناميك عطر بخاخ للجسم للرجال يدوم طويلا بدون غاز 120 مل"
+          "asin": "B0CQHPMPD8",
+          "title": "لوشن من روت تو إند للشعر الجاف والتالف 400 مليلتر يرطب ويفك التشابك ويغذي بزبدة الشيا وزيت الأرغان وزيت الجوجوبا طبيعي ومصلح"
         },
         {
           "rank": 44,
-          "asin": "B0CGFC1JNF",
-          "title": "جل استحمام ديفا بيوتي 2 لتر"
+          "asin": "B0114C7JQU",
+          "title": "سيروم شعر بزيت الجوجوبا من بوبانا، 100 مل 00"
         },
         {
           "rank": 45,
-          "asin": "B07G2B781Z",
-          "title": "بخاخ مضاد للتعرق للرجال من نيفيا للرجال، ديب بلاك كاربون مضاد للبكتيريا، 150 مل، فريش"
+          "asin": "B0HLR38PMF",
+          "title": "أحجار راين مناسبة لتزيين للأظافر والأعمال الفنية اليدوية والرسم بالماس مع أدوات التزيين و3 عبوات صمغ مجوهرات B7000 سعة 10 مل"
         },
         {
           "rank": 46,
-          "asin": "B0FPQRTX1D",
-          "title": "مزيل عرق أيروسول من دوف برائحة الخيار للنساء، سعة 150 مل، حماية 72 ساعة مع ترطيب ثلاثي وخالٍ من الكحول"
+          "asin": "B08MW8NF1X",
+          "title": "عصا التدليك من سولو، متوفر بألوان عشوائية، طراز سولو، مصنوعة من السيليكون المرن والناعم، تستخدم تقنية الكشط لتدليك فروة الرأس"
         },
         {
           "rank": 47,
-          "asin": "B09WNH5PKZ",
-          "title": "رول اون لتفتيح البشرة من ستارفيل، بينك فاتح، 60 مل، جوز الهند"
+          "asin": "B0042PY9VU",
+          "title": "كريم سوفت مرطب للجسم من نيفيا ، 100 مل"
         },
         {
           "rank": 48,
-          "asin": "B0GV21Q55M",
-          "title": "لوشن اليوريا بزبدة الشيا والسيراميد بتركيز 20% يوريا للتغذية العميقة لجميع أنواع البشرة من نوفيراكوزميتكس، 200 مل"
+          "asin": "B08WJJGMC1",
+          "title": "زيت الخروع من امتنان- 25 مل"
         },
         {
           "rank": 49,
-          "asin": "B08WJQ4ZGF",
-          "title": "ماسكارا ثلاثية الابعاد من سيبيل - دارك بلاك، أسود | فرشاة منحنية مقعرة"
+          "asin": "B0BTX3LMBT",
+          "title": "جهاز إزالة شعر الوجه للنساء 2 في 1 من اينكستولم، جهاز إزالة شعر الحواجب والوجه قابل لإعادة الشحن، بدون ألم، ماكينة إزالة شعر"
         },
         {
           "rank": 50,
-          "asin": "B08WJLGWBV",
-          "title": "أحمر شفاه ريتش كريم من سيبيلي - وردي ملكي 127 - 5 جم"
+          "asin": "B08X68KZ5R",
+          "title": "بودرة خدود سموث ان وير تيري 07 من سيبيل - 3.7 جرام"
         }
       ]
     },
     "BR": {
       "country": "BR",
-      "observed_at_utc": "2026-12-18T01:40:37.090327+00:00",
+      "observed_at_utc": "2026-12-19T01:32:08.066730+00:00",
       "category": "beauty",
       "limit": 50,
       "provider": "Decodo",
@@ -2842,8 +2842,8 @@
         },
         {
           "rank": 2,
-          "asin": "B0DC74428B",
-          "title": "Dove Óleo de Banho Hidratação Intensa e Limpeza Delicada, Glicerinado com 96% Ingredientes de Origem Natural 240 ml"
+          "asin": "B072MK7BN2",
+          "title": "La Roche-Posay Cicaplast Baume B5+ Cuidado Multirreparador Calmante"
         },
         {
           "rank": 3,
@@ -2852,23 +2852,23 @@
         },
         {
           "rank": 4,
-          "asin": "B072MK7BN2",
-          "title": "La Roche-Posay Cicaplast Baume B5+ Cuidado Multirreparador Calmante"
+          "asin": "B0D84WRDBB",
+          "title": "Gillette Mach3 Carbono Carga para Aparelho de Barbear com Carvão 8 Unidades"
         },
         {
           "rank": 5,
+          "asin": "B0D8RHX3C6",
+          "title": "Dove Sérum Hidratante Corporal Niacinamida 380ml"
+        },
+        {
+          "rank": 6,
           "asin": "B0B5YF3HSW",
           "title": "Bellacotton Algodão Quadrado Baby 100% Algodão Macio – 100 Unidades"
         },
         {
-          "rank": 6,
-          "asin": "B07LFLRQXP",
-          "title": "NIVEA Hidratante Labial Amora Shine 4,8g, Hidratação Intensa 24h, Cor Suave, Brilho Delicado, Cuidado Diário, Manteiga de Kar"
-        },
-        {
           "rank": 7,
-          "asin": "B0D84WRDBB",
-          "title": "Gillette Mach3 Carbono Carga para Aparelho de Barbear com Carvão 8 Unidades"
+          "asin": "B0DC74428B",
+          "title": "Dove Óleo de Banho Hidratação Intensa e Limpeza Delicada, Glicerinado com 96% Ingredientes de Origem Natural 240 ml"
         },
         {
           "rank": 8,
@@ -2877,33 +2877,33 @@
         },
         {
           "rank": 9,
-          "asin": "B0D8RHX3C6",
-          "title": "Dove Sérum Hidratante Corporal Niacinamida 380ml"
+          "asin": "B07LFLRQXP",
+          "title": "NIVEA Hidratante Labial Amora Shine 4,8g, Hidratação Intensa 24h, Cor Suave, Brilho Delicado, Cuidado Diário, Manteiga de Kar"
         },
         {
           "rank": 10,
-          "asin": "B079VXJK79",
-          "title": "Cetaphil Creme Hidratante"
+          "asin": "B00N6AKNQW",
+          "title": "Kit Sabonete, PHEBO, Amarelo, 720g"
         },
         {
           "rank": 11,
-          "asin": "B0DJMP5Z6Z",
-          "title": "Máscara Acidificante de Equilíbrio do pH 250g | Amend Essencial | Equilibra o pH capilar, sela cutículas e combate a porosida"
-        },
-        {
-          "rank": 12,
           "asin": "B07SBXMSGB",
           "title": "Argan Óleo Reparador 50ml , Lola Cosmetics | Fios brilhantes e reparação"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "asin": "B09KCYYZNG",
           "title": "Densidade Acidificante Capilar 250g, Lola Cosmetics | Praticidade no dia a dia – 250g"
         },
         {
-          "rank": 14,
+          "rank": 13,
           "asin": "B08NVMP2YZ",
           "title": "Protetor Solar Facial Neutrogena Sun Fresh Derm Care, Sem Cor, FPS 70, 40g | Pele Oleosa, Não Comedogênico, Antioxidante, Res"
+        },
+        {
+          "rank": 14,
+          "asin": "B0DJMP5Z6Z",
+          "title": "Máscara Acidificante de Equilíbrio do pH 250g | Amend Essencial | Equilibra o pH capilar, sela cutículas e combate a porosida"
         },
         {
           "rank": 15,
@@ -2917,8 +2917,8 @@
         },
         {
           "rank": 17,
-          "asin": "B0HFNYWB9H",
-          "title": "Leave-in Pantene Pro-V Diamond Glow, 60ml | Brilho Diamante, Hidratação"
+          "asin": "B079VXJK79",
+          "title": "Cetaphil Creme Hidratante"
         },
         {
           "rank": 18,
@@ -2927,18 +2927,18 @@
         },
         {
           "rank": 19,
-          "asin": "B0DP82WCWS",
-          "title": "Skin Care Hidratante Facial Garnier Uniform & Matte Toque Seco 85g | Creme com vitamina C e ácido hialurônico, reduz poros e"
+          "asin": "B0HFNYWB9H",
+          "title": "Leave-in Pantene Pro-V Diamond Glow, 60ml | Brilho Diamante, Hidratação"
         },
         {
           "rank": 20,
-          "asin": "B07QC7HJJF",
-          "title": "Pinga Açaí e Pracaxi Óleo Capilar 50ml, Lola Cosmetics"
+          "asin": "B074LTNQBP",
+          "title": "Morte Súbita Máscara Super Hidratante 450g , Lola Cosmetics | Tratamento intensivo, versão subita"
         },
         {
           "rank": 21,
-          "asin": "B074LTNQBP",
-          "title": "Morte Súbita Máscara Super Hidratante 450g , Lola Cosmetics | Tratamento intensivo, versão subita"
+          "asin": "B00XDX9JJY",
+          "title": "NIVEA Sabonete Líquido Óleo de Banho 200ml, Limpeza Corporal, Pele Macia, 55% Óleos Naturais, Sensação Hidratante"
         },
         {
           "rank": 22,
@@ -2947,8 +2947,8 @@
         },
         {
           "rank": 23,
-          "asin": "B09SMBB1KN",
-          "title": "ISDIN Protetor Solar Facial Fusion Water 5 Stars"
+          "asin": "B0DP82WCWS",
+          "title": "Skin Care Hidratante Facial Garnier Uniform & Matte Toque Seco 85g | Creme com vitamina C e ácido hialurônico, reduz poros e"
         },
         {
           "rank": 24,
@@ -2957,23 +2957,23 @@
         },
         {
           "rank": 25,
-          "asin": "B0FQQMJNYM",
-          "title": "Dove Shampoo UV Repair & Glow + Ferúlico 600ml"
+          "asin": "B0CNBX751L",
+          "title": "Coala Sabonete Liquido Maos e Corpo Limpa Hidrata Perfuma 500ml Cha Branco | Limpeza diária, fragrância chá branco"
         },
         {
           "rank": 26,
-          "asin": "B00104MLG6",
-          "title": "Gillette Desodorante Antitranspirante em Gel Cool Wave 113 g"
+          "asin": "B0CBDGMHPD",
+          "title": "Eudora Siàge Promopack Liso Intenso Shampoo 250ml + Condicionador 125ml"
         },
         {
           "rank": 27,
-          "asin": "B079VPDDBF",
-          "title": "NIVEA Sabonete Líquido Frangipani & Oil 250ml, Limpeza Corporal, Pele Macia, Óleos e Vitaminas, Equilíbrio com o pH, Sensação"
+          "asin": "B07CN97914",
+          "title": "Secret Desodorante Antitranspirante em Gel Lavanda 45 g"
         },
         {
           "rank": 28,
-          "asin": "B00N6AKNQW",
-          "title": "Kit Sabonete, PHEBO, Amarelo, 720g"
+          "asin": "B09SMBB1KN",
+          "title": "ISDIN Protetor Solar Facial Fusion Water 5 Stars"
         },
         {
           "rank": 29,
@@ -2982,23 +2982,23 @@
         },
         {
           "rank": 30,
-          "asin": "B07ZD6R4QK",
-          "title": "Hada Labo® Gokujyun Oil Cleansing - Óleo de limpeza facial demaquilante com Ácido Hialurônico 200ml"
+          "asin": "B00104MLG6",
+          "title": "Gillette Desodorante Antitranspirante em Gel Cool Wave 113 g"
         },
         {
           "rank": 31,
-          "asin": "B07Y1T5YZ2",
-          "title": "Óleo Capilar Oil Reflections Wella Professionals 100 ml"
+          "asin": "B0DS692QJR",
+          "title": "GLOSS FRAN BY FRANCINY EHLKE LIPHONEY"
         },
         {
           "rank": 32,
-          "asin": "B07CN97914",
-          "title": "Secret Desodorante Antitranspirante em Gel Lavanda 45 g"
+          "asin": "B07QC7HJJF",
+          "title": "Pinga Açaí e Pracaxi Óleo Capilar 50ml, Lola Cosmetics"
         },
         {
           "rank": 33,
-          "asin": "B0CVXT2K1S",
-          "title": "Pantene Pro-V Óleo Capilar Queratina Milagroso Finalizador Leave-in 95 ml"
+          "asin": "B07ZD6R4QK",
+          "title": "Hada Labo® Gokujyun Oil Cleansing - Óleo de limpeza facial demaquilante com Ácido Hialurônico 200ml"
         },
         {
           "rank": 34,
@@ -3007,89 +3007,89 @@
         },
         {
           "rank": 35,
-          "asin": "B0DS692QJR",
-          "title": "GLOSS FRAN BY FRANCINY EHLKE LIPHONEY"
+          "asin": "B079VPDDBF",
+          "title": "NIVEA Sabonete Líquido Frangipani & Oil 250ml, Limpeza Corporal, Pele Macia, Óleos e Vitaminas, Equilíbrio com o pH, Sensação"
         },
         {
           "rank": 36,
-          "asin": "B0FXNSNJGW",
-          "title": "Kit Fran by Franciny Ehlke Chillicake"
+          "asin": "B0FQQMJNYM",
+          "title": "Dove Shampoo UV Repair & Glow + Ferúlico 600ml"
         },
         {
           "rank": 37,
-          "asin": "B0CNBX751L",
-          "title": "Coala Sabonete Liquido Maos e Corpo Limpa Hidrata Perfuma 500ml Cha Branco | Limpeza diária, fragrância chá branco"
-        },
-        {
-          "rank": 38,
-          "asin": "B0DHJ8QXLB",
-          "title": "Kit Protetor Solar L'Oréal Paris Expertise FPS 70 200ml e FPS 60 Facial 25g | Kit com protetor facial antioleosidade com efei"
-        },
-        {
-          "rank": 39,
           "asin": "B0CB716LLZ",
           "title": "Hidratante Facial Neutrogena Hydro Boost Water Gel, Refil, 50g | Controle de Oleosidade, Textura Ultraleve, Hidratação Intens"
         },
         {
-          "rank": 40,
-          "asin": "B08PW1QTM5",
-          "title": "EUCERIN Aquaphor Reparador Labial 10ml - Repara e protege os lábios ressecados"
-        },
-        {
-          "rank": 41,
-          "asin": "B00T5AVD0C",
-          "title": "Philips OneBlade QP220/51 Lâminas de Reposição Masculinas em Aço Inoxidável – Pacote com 2 Unidades"
-        },
-        {
-          "rank": 42,
+          "rank": 38,
           "asin": "B07JR55K68",
           "title": "Vasenol Geleia de Vaselina Hidratante para Pele Ressecada"
         },
         {
-          "rank": 43,
-          "asin": "B079VW5KT6",
-          "title": "EUCERIN Protetor Solar Facial Oil Control FPS60 50ml, Antioleosidade, Rosto, Proteção UVA, UVB e Luz Visível"
-        },
-        {
-          "rank": 44,
-          "asin": "B08YZGMQ3S",
-          "title": "Hidratante Corporal Neutrogena Body Care Hidrata&Repara, 400ml | Aroma Aloe Vera"
-        },
-        {
-          "rank": 45,
-          "asin": "B00CZC5F0G",
-          "title": "Revlon Profissional Uniq One - Leave-in 150ml"
-        },
-        {
-          "rank": 46,
-          "asin": "B06WPBHQT6",
-          "title": "Shampoo de Ginseng Tío Nacho, Com Geleia Real, 415ml | Lavagem capilar, versão ginseng"
-        },
-        {
-          "rank": 47,
-          "asin": "B07R2DDVVG",
-          "title": "EUCERIN Pomada Reparadora Aquaphor Duopack 10ml, Hidratação Intensiva, Hidratante Labial"
-        },
-        {
-          "rank": 48,
+          "rank": 39,
           "asin": "B0FBDLYLSZ",
           "title": "Creme Facial Hidratante Principia, Com Manteiga de Karité, 50g | 5% de Manteiga de Karité, 5% Glicerina, 2% Niacinamida, Hipo"
         },
         {
-          "rank": 49,
+          "rank": 40,
+          "asin": "B00CZC5F0G",
+          "title": "Revlon Profissional Uniq One - Leave-in 150ml"
+        },
+        {
+          "rank": 41,
+          "asin": "B0DK4975DJ",
+          "title": "NIVEA Kit Loção Hidratante Milk Pele Seca a Extrasseca 400ml (2 unidades)"
+        },
+        {
+          "rank": 42,
+          "asin": "B0BZWCFCNC",
+          "title": "Sabonete em Barra Dove Erva-doce 90g 6 Unidades | Hidratação suave em pack econômico"
+        },
+        {
+          "rank": 43,
           "asin": "B0DPB55MCY",
           "title": "Bepantol Derma Rosa Mosqueta Hidratante Multirrestaurador 20g | Rosa Mosqueta 20g, Com dexpantenol, Uniformiza o tom, Rápida"
         },
         {
+          "rank": 44,
+          "asin": "B0G45G116D",
+          "title": "Shampoo para Cabelos Finos Elseve L'Oréal Paris Colágeno Encorpador 400ml | Mais densidade aos fios, uso diário"
+        },
+        {
+          "rank": 45,
+          "asin": "B08YZGMQ3S",
+          "title": "Hidratante Corporal Neutrogena Body Care Hidrata&Repara, 400ml | Aroma Aloe Vera"
+        },
+        {
+          "rank": 46,
+          "asin": "B0CFGD4BJJ",
+          "title": "Head & Shoulders Shampoo Anticaspa Anticoceira 650 ml"
+        },
+        {
+          "rank": 47,
+          "asin": "B0C2ZP5TR2",
+          "title": "Vult Protetor Labial Amora - 3,5g"
+        },
+        {
+          "rank": 48,
+          "asin": "B00T5AVD0C",
+          "title": "Philips OneBlade QP220/51 Lâminas de Reposição Masculinas em Aço Inoxidável – Pacote com 2 Unidades"
+        },
+        {
+          "rank": 49,
+          "asin": "B0C22PGBGC",
+          "title": "EUCERIN Creme de Olhos Clareador de Olheiras 15ml, Anti-Pigment, Antimanchas, Thiamidol"
+        },
+        {
           "rank": 50,
-          "asin": "B0F56WW6Q3",
-          "title": "NIVEA KIT Sabonete Líquido Óleo de Banho 200ml - 2 Unidades"
+          "asin": "B0C3SQL65C",
+          "title": "Shampoo Antiqueda Vichy Dercos Energy+ Aminexil 1,5% 400g"
         }
       ]
     },
     "AE": {
       "country": "AE",
-      "observed_at_utc": "2026-12-18T01:40:37.090327+00:00",
+      "observed_at_utc": "2026-12-19T01:32:08.066730+00:00",
       "category": "beauty",
       "limit": 50,
       "provider": "Decodo",
@@ -3099,18 +3099,18 @@
       "items": [
         {
           "rank": 1,
+          "asin": "B0DK4Y2YP3",
+          "title": "سيليماكس معزز شد الشبكية من ذا فيتا ايه | 0.1% ريتينال، 3% ماتريكسل | شبكية العين 0.1% + بانثينول 1%، 9 مركب ببتيد، يشد وينعم"
+        },
+        {
+          "rank": 2,
           "asin": "B08LHJ1BHY",
           "title": "سائل غسيل اليدين بيور هاندز من هيمالايا برائحة التولسي والليمون يحمي يديك من الجراثيم - 3 × 250 مل"
         },
         {
-          "rank": 2,
-          "asin": "B0FX418XT8",
-          "title": "سيروم معزز بفيتامين C مع الجلوتاثيون والنياسيناميد وفيتامين E للعناية بالبقع الداكنة والخطوط الدقيقة والتجاعيد، عناية كورية ل"
-        },
-        {
           "rank": 3,
-          "asin": "B0DK4Y2YP3",
-          "title": "سيليماكس معزز شد الشبكية من ذا فيتا ايه | 0.1% ريتينال، 3% ماتريكسل | شبكية العين 0.1% + بانثينول 1%، 9 مركب ببتيد، يشد وينعم"
+          "asin": "B0FX418XT8",
+          "title": "Arencia سيروم فيتامين سي بوستر شوت مع الغلوتاثيون والنياسيناميد 30 مل | عناية بلون البشرة، ألانتوين، فيتامين E، للاستخدام الي"
         },
         {
           "rank": 4,
@@ -3119,18 +3119,18 @@
         },
         {
           "rank": 5,
+          "asin": "B0FKGJYFC8",
+          "title": "د. الثيا كريم 345 ريليف | مرطب للتعافي المهدئ والعناية بالشوائب مع بي دي ار ان ونياسيناميد | للعناية بالبشرة النباتية الكورية"
+        },
+        {
+          "rank": 6,
           "asin": "B07CH8F17Q",
           "title": "سيرافي"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "asin": "B0DGTMR754",
           "title": "medicube قناع جل كولاجين وردي من الحمض النووي للسلمون PDRN | قناع وجه ليلي للبشرة المتوهجة كالزجاج - مرونة، ترطيب، شد وتنعيم"
-        },
-        {
-          "rank": 7,
-          "asin": "B0FKGJYFC8",
-          "title": "د. الثيا كريم 345 ريليف | مرطب للتعافي المهدئ والعناية بالشوائب مع بي دي ار ان ونياسيناميد | للعناية بالبشرة النباتية الكورية"
         },
         {
           "rank": 8,
@@ -3144,33 +3144,33 @@
         },
         {
           "rank": 10,
-          "asin": "B0CW1KV8B6",
-          "title": "ميديكوب وسادات زيرو بور مايلد 2.0 - وسادات تونر مهدئة لطيفة للتقشير وتقليل المسام وإزالة الرؤوس السوداء مع PHA - مثالية لجميع"
+          "asin": "B0CP9S449F",
+          "title": "شامبو مرطب الفيف هيالورون من لوريال باريس، 400 مل + بلسم 360 مل للشعر المجعد والجاف"
         },
         {
           "rank": 11,
+          "asin": "B07RTQ4VM7",
+          "title": "Afnan 9 PM عطر بخاخ أو دي بارفان للرجال، 100 مل | رائحة شرقية حلوة من العنبر والفانيليا، نوتات عليا من البرغموت، قاعدة من الب"
+        },
+        {
+          "rank": 12,
+          "asin": "B07NWYSPHY",
+          "title": "جيلي بترولي مرطب من فازلين، للبشرة الجافة، اصلي لعلاج تلف البشرة، 450 مل"
+        },
+        {
+          "rank": 13,
           "asin": "B08KR1K5G3",
           "title": "لوشن للجسم من نيفيا للبشرة الجافة، زبدة الكاكاو، عناية كاملة 5 في 1، ترطيب عميق 48 ساعة، 2 × 400 مل، عبوة من قطعتين"
         },
         {
-          "rank": 12,
-          "asin": "B07NX27Q9L",
-          "title": "جيلي بترولي مرطب من فازلين، للبشرة الجافة، اصلي لعلاج تلف البشرة، 250 مل"
-        },
-        {
-          "rank": 13,
+          "rank": 14,
           "asin": "B0C6XJMSGP",
           "title": "بوتانيك هيرث مزيج زيت شعر روزماري مع الجوجوبا والخروع والبيوتين، 198 مل | تركيبة خفيفة الوزن ترطب وتحسن قابلية الاحتكاك وتعطي"
         },
         {
-          "rank": 14,
-          "asin": "B07C5XD33D",
-          "title": "سيرا في منظف رغوي للبشرة العادية الى الدهنية مع حمض الهيالورونيك 473 مل | منظف رغوي لطيف مع 3 سيراميد أساسي، يزيل الزيوت الزا"
-        },
-        {
           "rank": 15,
-          "asin": "B07C5R51Q9",
-          "title": "Cerave Hydrating Cleanser for Normal to Dry Skin with Hyaluronic Acid"
+          "asin": "B0CW1KV8B6",
+          "title": "ميديكوب وسادات زيرو بور مايلد 2.0 - وسادات تونر مهدئة لطيفة للتقشير وتقليل المسام وإزالة الرؤوس السوداء مع PHA - مثالية لجميع"
         },
         {
           "rank": 16,
@@ -3179,58 +3179,58 @@
         },
         {
           "rank": 17,
-          "asin": "B07RTQ4VM7",
-          "title": "عطر أفنان 9 بي إم إيديشن للرجال، أو دي بارفان، 100 مل"
+          "asin": "B07C5XD33D",
+          "title": "سيرا في منظف رغوي للبشرة العادية الى الدهنية مع حمض الهيالورونيك 473 مل | منظف رغوي لطيف مع 3 سيراميد أساسي، يزيل الزيوت الزا"
         },
         {
           "rank": 18,
-          "asin": "B0D31ZB4F2",
-          "title": "غسول الجسم المغذي العميق من دوف، لترطيب فوري، اصلي، بدون كبريتات او بارابين، 500 مل، عبوة من قطعتين"
+          "asin": "B0C2Z8QT9V",
+          "title": "ماجيستيك بيور زيت الجوجوبا العضوي - كبير 236 مل | نقي وطبيعي 100% ومعصور على البارد | مرطب للعناية بالبشرة والتدليك والعناية"
         },
         {
           "rank": 19,
-          "asin": "B07P67Q998",
-          "title": "غسول الجسم من لوكس، سحر زهرة الأوركيد الجديد، ٣٠ ساعة من العطر الذي يدوم طويلًا، ٧٠٠ مل"
-        },
-        {
-          "rank": 20,
-          "asin": "B0CP9S449F",
-          "title": "شامبو مرطب الفيف هيالورون من لوريال باريس، 400 مل + بلسم 360 مل للشعر المجعد والجاف"
-        },
-        {
-          "rank": 21,
           "asin": "B0DMTDN158",
           "title": "The Ordinary Glycolic Acid 7% Exfoliating Toner for Brighter, Smoother Skin"
         },
         {
-          "rank": 22,
-          "asin": "B08KQVG7G7",
-          "title": "بخاخ مزيل العرق بيرل آند بيوتي من نيفيا للنساء، ناعم وأملس، حماية فعالة تدوم 48 ساعة، خالٍ من الكحول، مع خلاصة اللؤلؤ وزيت ال"
+          "rank": 20,
+          "asin": "B0FMDKZW63",
+          "title": "د. الثيا بخاخ كريم 345 ريليف | بخاخ مرطب للوجه بخلاصة الارز | عناية مهدئة للبشرة الحساسة | للعناية بالبشرة الكورية النباتية ("
         },
         {
-          "rank": 23,
+          "rank": 21,
           "asin": "B07CG2TD9F",
           "title": "سيرافي لوشن مرطب للبشرة العادية إلى الجافة مع 3 سيراميدات أساسية 236 مل | يرطب ويساعد على استعادة الحاجز الواقي للوجه والجسم،"
         },
         {
-          "rank": 24,
+          "rank": 22,
+          "asin": "B07C5R51Q9",
+          "title": "Cerave Hydrating Cleanser for Normal to Dry Skin with Hyaluronic Acid"
+        },
+        {
+          "rank": 23,
           "asin": "B003TNITJO",
           "title": "هوغو بوس او دي تواليت بوتلد نايت للرجال 100 مل"
         },
         {
-          "rank": 25,
+          "rank": 24,
           "asin": "B07FZNHMTZ",
           "title": "شامبو بيو رينيو بزيت الارجان المغربي من هيربال اسينس، 400 مل + بلسم 400 مل"
         },
         {
+          "rank": 25,
+          "asin": "B07P67Q998",
+          "title": "غسول الجسم من لوكس، سحر زهرة الأوركيد الجديد، ٣٠ ساعة من العطر الذي يدوم طويلًا، ٧٠٠ مل"
+        },
+        {
           "rank": 26,
-          "asin": "B00CH0236K",
-          "title": "كول آند كول سدادات أذن - 100 قطعة - أطراف سميكة مستديرة، مسحات قطنية، قطن بنسبة 100٪، أطراف مزدوجة، مسحات صحية ولطيفة وآمنة ل"
+          "asin": "B0D31ZB4F2",
+          "title": "غسول الجسم المغذي العميق من دوف، لترطيب فوري، اصلي، بدون كبريتات او بارابين، 500 مل، عبوة من قطعتين"
         },
         {
           "rank": 27,
-          "asin": "B0C2Z8QT9V",
-          "title": "ماجيستيك بيور زيت الجوجوبا العضوي - كبير 236 مل | نقي وطبيعي 100% ومعصور على البارد | مرطب للعناية بالبشرة والتدليك والعناية"
+          "asin": "B00CH0236K",
+          "title": "كول آند كول سدادات أذن - 100 قطعة - أطراف سميكة مستديرة، مسحات قطنية، قطن بنسبة 100٪، أطراف مزدوجة، مسحات صحية ولطيفة وآمنة ل"
         },
         {
           "rank": 28,
@@ -3239,8 +3239,8 @@
         },
         {
           "rank": 29,
-          "asin": "B00BUR4WR4",
-          "title": "لوشن الجسم اكسترا دراي من نيفيا، زيت اللوز المغذي وفيتامين E، 400 مل"
+          "asin": "B08KQVG7G7",
+          "title": "بخاخ مزيل العرق بيرل آند بيوتي من نيفيا للنساء، ناعم وأملس، حماية فعالة تدوم 48 ساعة، خالٍ من الكحول، مع خلاصة اللؤلؤ وزيت ال"
         },
         {
           "rank": 30,
@@ -3249,13 +3249,13 @@
         },
         {
           "rank": 31,
-          "asin": "B0FMDKZW63",
-          "title": "د. الثيا بخاخ كريم 345 ريليف | بخاخ مرطب للوجه بخلاصة الارز | عناية مهدئة للبشرة الحساسة | للعناية بالبشرة الكورية النباتية ("
+          "asin": "B00BUR4WR4",
+          "title": "لوشن الجسم اكسترا دراي من نيفيا، زيت اللوز المغذي وفيتامين E، 400 مل"
         },
         {
           "rank": 32,
-          "asin": "B07NF7TM39",
-          "title": "ساعة هواوي فيت 3، شاشة اموليد 1.8 انش، تصميم رفيع للغاية، ادارة لياقة بدنية شاملة، عمر بطارية متين، متوافقة مع اي او اس واندر"
+          "asin": "B09C8VNWBP",
+          "title": "او دي بارفان يارا للنساء من لطافة - 100 مل"
         },
         {
           "rank": 33,
@@ -3264,18 +3264,18 @@
         },
         {
           "rank": 34,
+          "asin": "B07NF7TM39",
+          "title": "ساعة هواوي فيت 3، شاشة اموليد 1.8 انش، تصميم رفيع للغاية، ادارة لياقة بدنية شاملة، عمر بطارية متين، متوافقة مع اي او اس واندر"
+        },
+        {
+          "rank": 35,
           "asin": "B07P61C8SL",
           "title": "لوح كريم بيوتي من دوف، ابيض، 160 غرام"
         },
         {
-          "rank": 35,
+          "rank": 36,
           "asin": "B0BJZXKH12",
           "title": "شامبو بير أناتومي المضاد للقشرة | يقلل من القشرة بنسبة ١٠٠٪ ويقوي الشعر | شامبو معتمد من قبل ديرما بحمض الساليسيليك والبيوتين"
-        },
-        {
-          "rank": 36,
-          "asin": "B00U97BK8K",
-          "title": "La Roche Posay Cicaplast Baume B5+ Ultra Repairing Soothing Balm"
         },
         {
           "rank": 37,
@@ -3284,68 +3284,68 @@
         },
         {
           "rank": 38,
-          "asin": "B01LDT51ZU",
-          "title": "عطر هواس للرجال من راساسي، 100 مل - او دي بارفان"
+          "asin": "B00U97BK8K",
+          "title": "La Roche Posay Cicaplast Baume B5+ Ultra Repairing Soothing Balm"
         },
         {
           "rank": 39,
-          "asin": "B09C8VNWBP",
-          "title": "او دي بارفان يارا للنساء من لطافة - 100 مل"
+          "asin": "B0B881GN1P",
+          "title": "سكين1004 سيروم الشمس مدغشقر سينتيلا هيالو-سيكا ووتر-فيت 50 مل | سيروم صن"
         },
         {
           "rank": 40,
-          "asin": "B07M7XJ3XZ",
-          "title": "غارنييه كولر ناتورلز بني 4 صبغة شعر"
+          "asin": "B07MQP4SSS",
+          "title": "صبغة شعر من غارنييه، مع 3 زيوت مغذية، تغطية رمادية، لون لامع يدوم طويلا، نتيجة مظهر طبيعي، لجميع انواع الشعر، كريم كولور ناتش"
         },
         {
           "rank": 41,
-          "asin": "B0GD6WQZVJ",
-          "title": "BIODANCE Caviar PDRN Eye Patches, Nourishing Under Eye Patches for Dark Circles, Depuffing Eye Mask for Puffy & Tired Eyes, T"
-        },
-        {
-          "rank": 42,
-          "asin": "B0CKM2SSK3",
-          "title": "رصاصي حواس آيس أو دي بارفان 100 مل | شرقي فرنسي فاخر بتركيز عال وثبات ممتاز يدوم طويلاً، برائحة فواحة وجذابة للجنسين ومثالي ل"
-        },
-        {
-          "rank": 43,
-          "asin": "B0DS6DT15B",
-          "title": "غسول اليدين من لايفبوي، العناية المتكاملة ١٠، لحماية أقوى ١٠٠٪ من الجراثيم في ١٠ ثوانٍ، ١٨٠مل"
-        },
-        {
-          "rank": 44,
           "asin": "B076CSFM9C",
           "title": "او دي بارفان شغف عود للجنسين من سويس ارابيان، 75 مل - برائحة العود"
         },
         {
+          "rank": 42,
+          "asin": "B01LDT51ZU",
+          "title": "عطر هواس للرجال من راساسي، 100 مل - او دي بارفان"
+        },
+        {
+          "rank": 43,
+          "asin": "B08KQV9NCD",
+          "title": "بخاخ مضاد للتعرق للنساء من نيفيا، حماية 48 ساعة، اسود وابيض غير مرئي اصلي، 2 × 150 مل"
+        },
+        {
+          "rank": 44,
+          "asin": "B07P9FM3XF",
+          "title": "قالب صابون مرطب بتركيبة مغذية لجميع انواع البشرة من دوف، اصلي، مع كريم مرطب، 125 غرام (عبوة من 4 قطع)"
+        },
+        {
           "rank": 45,
+          "asin": "B0DS6DT15B",
+          "title": "غسول اليدين من لايفبوي، العناية المتكاملة ١٠، لحماية أقوى ١٠٠٪ من الجراثيم في ١٠ ثوانٍ، ١٨٠مل"
+        },
+        {
+          "rank": 46,
           "asin": "B09NQG78ND",
           "title": "مايبيلين نيويورك احمر شفاه لامع مقاوم للانتقال يدوم طويلا من الفينيل من سوبر ستاي - 35 تشيكي"
         },
         {
-          "rank": 46,
-          "asin": "B07MTX7HL2",
-          "title": "شامبو برو-في سموث اند حريري من بانتين، 1000 مل"
-        },
-        {
           "rank": 47,
-          "asin": "B095CRM8NF",
-          "title": "ذي ديرما كو واقي شمس جل اكوا من هيالورونيك بعامل وقاية من اشعة الشمس 50 PA++++ مع فيتامين E، خال من الزيوت، خالي من الزهر الا"
+          "asin": "B09R6CGL7C",
+          "title": "Pantene Pro-V Smooth & Silky Oil Replacement Leave-On Cream to Control Frizz - Repairs Damage & Nourishes Deeply with Vitamin"
         },
         {
           "rank": 48,
-          "asin": "B0BPXT3GBN",
-          "title": "ميديكوب كريم تريبل كولاجين - مرطب للترطيب والشد مع حمض الهيالورونيك، إيلاستين فاخر، زبدة الشيا - للعناية بالتجاعيد ويعزز المر"
+          "asin": "B0GD6WQZVJ",
+          "title": "BIODANCE Caviar PDRN Eye Patches, Nourishing Under Eye Patches for Dark Circles, Depuffing Eye Mask for Puffy & Tired Eyes, T"
         },
         {
           "rank": 49,
-          "asin": "B0CM2PPNMW",
-          "title": "ميديكوب كريم جيلي الكولاجين - نياسيناميد وكولاجين متحلل مجفف بالتجميد - يعزز ترطيب حاجز البشرة ويمنح إشراقة ومظهراً مشدوداً ل"
+          "asin": "B07MTX2HV4",
+          "title": "شامبو وبلسم بانتين برو-في ديلي كير 1000 مل"
         },
         {
           "rank": 50,
-          "asin": "B07P9FM3XF",
-          "title": "قالب صابون مرطب بتركيبة مغذية لجميع انواع البشرة من دوف، اصلي، مع كريم مرطب، 125 غرام (عبوة من 4 قطع)"
+          "asin": "B07NVCXFL1",
+          "title": "ويلا كولستون إنتنس – صبغة شعر ذات لون نابض وطويل الأمد مع تغطية 100% للشيب وزيت الأرغان – 307/1 أشقر رمادي متوسط"
         }
       ]
     }
@@ -3353,51 +3353,63 @@
   "latest_checks": {
     "US": {
       "checked_at_utc": "2026-12-19T01:32:08.066730+00:00",
-      "status": "attempt_reserved"
+      "status": "complete_50",
+      "elapsed_seconds": 85.1
     },
     "GB": {
       "checked_at_utc": "2026-12-19T01:32:08.066730+00:00",
-      "status": "attempt_reserved"
+      "status": "complete_50",
+      "elapsed_seconds": 19.1
     },
     "DE": {
       "checked_at_utc": "2026-12-19T01:32:08.066730+00:00",
-      "status": "attempt_reserved"
+      "status": "complete_50",
+      "elapsed_seconds": 21.16
     },
     "FR": {
       "checked_at_utc": "2026-12-19T01:32:08.066730+00:00",
-      "status": "attempt_reserved"
+      "status": "complete_50",
+      "elapsed_seconds": 27.75
     },
     "IT": {
       "checked_at_utc": "2026-12-19T01:32:08.066730+00:00",
-      "status": "attempt_reserved"
+      "status": "complete_50",
+      "elapsed_seconds": 21.47
     },
     "ES": {
       "checked_at_utc": "2026-12-19T01:32:08.066730+00:00",
-      "status": "attempt_reserved"
+      "status": "complete_50",
+      "elapsed_seconds": 19.44
     },
     "CA": {
       "checked_at_utc": "2026-12-19T01:32:08.066730+00:00",
-      "status": "attempt_reserved"
+      "status": "complete_50",
+      "elapsed_seconds": 20.83
     },
     "JP": {
       "checked_at_utc": "2026-12-19T01:32:08.066730+00:00",
-      "status": "attempt_reserved"
+      "status": "complete_50",
+      "elapsed_seconds": 25.3
     },
     "AE": {
       "checked_at_utc": "2026-12-19T01:32:08.066730+00:00",
-      "status": "attempt_reserved"
+      "status": "complete_50",
+      "elapsed_seconds": 20.27
     },
     "SA": {
       "checked_at_utc": "2026-12-19T01:32:08.066730+00:00",
-      "status": "attempt_reserved"
+      "status": "complete_50",
+      "elapsed_seconds": 23.28
     },
     "EG": {
       "checked_at_utc": "2026-12-19T01:32:08.066730+00:00",
-      "status": "attempt_reserved"
+      "status": "complete_50",
+      "elapsed_seconds": 26.02
     },
     "BR": {
       "checked_at_utc": "2026-12-19T01:32:08.066730+00:00",
-      "status": "attempt_reserved"
+      "status": "complete_50",
+      "elapsed_seconds": 23.92
     }
   },
   "consumed_initial_runs": [
