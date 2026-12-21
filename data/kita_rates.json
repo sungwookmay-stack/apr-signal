@@ -5,8 +5,8 @@
   "method": "협력 포워더 조사 시장 참고운임 · USD/TEU·FEU (APR 계약운임 아님)",
   "source_scope": "미 서안 부산→롱비치 / 미 동안 부산→뉴욕 대표. 항만별 실제 계약운임·해상물량 배분 아님.",
   "latest_month": "2026-12",
-  "latest_access_checked_at_utc": "2026-12-20T01:26:31+00:00",
-  "latest_access_ok": true,
+  "latest_access_checked_at_utc": "2026-12-21T01:30:16+00:00",
+  "latest_access_ok": false,
   "update_frequency": "monthly",
   "freshness_note": "자료 기준월과 최근 접근 확인일은 별개. 접근 성공만으로 전 항로 최신 확인을 뜻하지 않음.",
   "west_latest_month": "2026-12",
@@ -242,7 +242,7 @@
       "feu_usd": 9000,
       "source_url": "https://logisight.net/dashboard",
       "source_type": "KITA_RADIS_SECONDARY_REPORT_UNCONFIRMED_PRIMARY",
-      "verified_on": "2026-12-20"
+      "verified_on": "2026-12-21"
     },
     {
       "month": "2026-12",
@@ -256,5 +256,7 @@
       "verified_on": "2026-12-20"
     }
   ],
-  "errors": []
+  "errors": [
+    "KITA 기본 조회: URLError: <urlopen error timed out>"
+  ]
 }

@@ -18739,68 +18739,56 @@
   ],
   "latest_checks": {
     "US": {
-      "checked_at_utc": "2026-12-20T01:20:11.304292+00:00",
-      "status": "complete_50",
-      "elapsed_seconds": 25.22
+      "checked_at_utc": "2026-12-21T01:30:13.368710+00:00",
+      "status": "http_error",
+      "http_status": 503
     },
     "GB": {
-      "checked_at_utc": "2026-12-20T01:20:11.304292+00:00",
-      "status": "complete_50",
-      "elapsed_seconds": 48.21
+      "checked_at_utc": "2026-12-21T01:30:13.368710+00:00",
+      "status": "attempt_reserved"
     },
     "DE": {
-      "checked_at_utc": "2026-12-20T01:20:11.304292+00:00",
-      "status": "complete_50",
-      "elapsed_seconds": 21.32
+      "checked_at_utc": "2026-12-21T01:30:13.368710+00:00",
+      "status": "attempt_reserved"
     },
     "FR": {
-      "checked_at_utc": "2026-12-20T01:20:11.304292+00:00",
-      "status": "complete_50",
-      "elapsed_seconds": 33.02
+      "checked_at_utc": "2026-12-21T01:30:13.368710+00:00",
+      "status": "attempt_reserved"
     },
     "IT": {
-      "checked_at_utc": "2026-12-20T01:20:11.304292+00:00",
-      "status": "invalid_or_unavailable",
-      "diagnostic_code": "response_shape",
-      "elapsed_seconds": 47.16
+      "checked_at_utc": "2026-12-21T01:30:13.368710+00:00",
+      "status": "attempt_reserved"
     },
     "ES": {
-      "checked_at_utc": "2026-12-20T01:20:11.304292+00:00",
-      "status": "complete_50",
-      "elapsed_seconds": 30.21
+      "checked_at_utc": "2026-12-21T01:30:13.368710+00:00",
+      "status": "attempt_reserved"
     },
     "CA": {
-      "checked_at_utc": "2026-12-20T01:20:11.304292+00:00",
-      "status": "complete_50",
-      "elapsed_seconds": 27.09
+      "checked_at_utc": "2026-12-21T01:30:13.368710+00:00",
+      "status": "attempt_reserved"
     },
     "JP": {
-      "checked_at_utc": "2026-12-20T01:20:11.304292+00:00",
-      "status": "complete_50",
-      "elapsed_seconds": 21.85
+      "checked_at_utc": "2026-12-21T01:30:13.368710+00:00",
+      "status": "attempt_reserved"
     },
     "AE": {
-      "checked_at_utc": "2026-12-20T01:20:11.304292+00:00",
-      "status": "complete_50",
-      "elapsed_seconds": 25.16
+      "checked_at_utc": "2026-12-21T01:30:13.368710+00:00",
+      "status": "attempt_reserved"
     },
     "SA": {
-      "checked_at_utc": "2026-12-20T01:20:11.304292+00:00",
-      "status": "complete_50",
-      "elapsed_seconds": 22.24
+      "checked_at_utc": "2026-12-21T01:30:13.368710+00:00",
+      "status": "attempt_reserved"
     },
     "EG": {
-      "checked_at_utc": "2026-12-20T01:20:11.304292+00:00",
-      "status": "complete_50",
-      "elapsed_seconds": 52.63
+      "checked_at_utc": "2026-12-21T01:30:13.368710+00:00",
+      "status": "attempt_reserved"
     },
     "BR": {
-      "checked_at_utc": "2026-12-20T01:20:11.304292+00:00",
-      "status": "complete_50",
-      "elapsed_seconds": 23.25
+      "checked_at_utc": "2026-12-21T01:30:13.368710+00:00",
+      "status": "attempt_reserved"
     }
   },
-  "status": "partial_data",
+  "status": "provider_http_error",
   "schedule": "월·수·금·토·일 07:30 KST",
   "limit": 50
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T01:19:07+00:00",
+  "updated_at": "2026-12-21T01:29:38+00:00",
   "official_url": "https://www.gafunds.com/kbty/",
   "sec_url": "https://www.sec.gov/Archives/edgar/data/919160/000121390026113359/ea0306550-01_485bpos.htm",
   "fund": "Guinness Atkinson K-Beauty ETF",
@@ -162,9 +162,9 @@
     }
   ],
   "errors": [],
-  "official_checked_at": "2026-12-20T01:19:07+00:00",
+  "official_checked_at": "2026-12-21T01:29:38+00:00",
   "official_data_state": "dated_issuer_data",
-  "holdings_publication_state": "published",
+  "holdings_publication_state": "unverified",
   "launch_expected_date": null,
   "official_metrics": {
     "nav_usd": {
@@ -176,9 +176,9 @@
       "value": 28.38
     }
   },
+  "price_source": "Yahoo Finance 비공식 일별시세",
   "trading_confirmed": true,
   "inception_date": "2026-11-12",
-  "price_source": "Yahoo Finance 비공식 일별시세",
   "issuer_verified_on": "2026-11-28",
   "nav_as_of": "2026-11-27",
   "apr_holdings_history": [

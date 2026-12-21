@@ -3381,7 +3381,8 @@
   "latest_checks": {
     "US": {
       "checked_at_utc": "2026-12-21T01:30:13.368710+00:00",
-      "status": "attempt_reserved"
+      "status": "http_error",
+      "http_status": 503
     },
     "GB": {
       "checked_at_utc": "2026-12-21T01:30:13.368710+00:00",
