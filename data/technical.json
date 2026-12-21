@@ -1,10 +1,10 @@
 {
   "method": "2026-11; SMA5/20/60/120/200 BB20±2σ RSI14 MACD12/26/9 Ichimoku9/26/52 shift26 ATR14 + 3-stage bottom classifier (no lookahead)",
   "bottom": {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "stage": "하락 추세 / 바닥 신호 미확인",
     "kind": "risk",
-    "score": 0,
+    "score": 1,
     "max_score": 10,
     "checks": [
       {
@@ -33,35 +33,35 @@
         "passed": false,
         "points": 0,
         "max_points": 1,
-        "detail": "최근 MACD 히스토그램 -1,202 · 3개 관측값 연속 상승 여부"
+        "detail": "최근 MACD 히스토그램 -1,856 · 3개 관측값 연속 상승 여부"
       },
       {
         "name": "RSI 40 이상으로 복귀·상승",
-        "passed": false,
-        "points": 0,
+        "passed": true,
+        "points": 1,
         "max_points": 1,
-        "detail": "RSI(14) 47.3 · 30 미만은 과매도일 뿐 바닥 아님"
+        "detail": "RSI(14) 47.5 · 30 미만은 과매도일 뿐 바닥 아님"
       },
       {
         "name": "5일 이동평균 회복",
         "passed": false,
         "points": 0,
         "max_points": 1,
-        "detail": "종가 285,500원 / 5일선 297,700원"
+        "detail": "종가 286,000원 / 5일선 294,100원"
       },
       {
         "name": "20일선 3거래일 유지",
         "passed": false,
         "points": 0,
         "max_points": 1,
-        "detail": "현재 20일선 299,575원 · 단일 장중 돌파로 미확정"
+        "detail": "현재 20일선 301,075원 · 단일 장중 돌파로 미확정"
       },
       {
         "name": "10일 전고점·거래량 돌파",
         "passed": false,
         "points": 0,
         "max_points": 1,
-        "detail": "이전 10일 최고종가 306,500원 / 거래량배수 0.93"
+        "detail": "이전 10일 최고종가 304,000원 / 거래량배수 0.43"
       }
     ],
     "data_ready": true,
@@ -93,15 +93,15 @@
     "retest_confirmed": false,
     "breakdown": false,
     "reference": {
-      "recent_20d_low": 231000,
-      "recent_20d_low_date": "2026-11-23",
+      "recent_20d_low": 252500,
+      "recent_20d_low_date": "2026-11-24",
       "prev_20d_low": 231000,
-      "ma5": 297700,
-      "ma20": 299575,
-      "ma60": 296833,
-      "prior_10d_high_close": 306500,
-      "atr14": 19796,
-      "drawdown_60d_pct": -25.0
+      "ma5": 294100,
+      "ma20": 301075,
+      "ma60": 295567,
+      "prior_10d_high_close": 304000,
+      "atr14": 19132,
+      "drawdown_60d_pct": -24.8
     },
     "note": "과매도·투매는 저점 후보에 불과합니다. RSI 상승 다이버전스/저점 재확인 이후 5·20일선 회복과 거래량 동반 전고점 돌파를 구분해 판정합니다. 단계별 규칙은 과거 수익률로 검증된 승률 또는 가격 예측이 아닙니다.",
     "not_prediction": true,
@@ -10751,10 +10751,38 @@
       "prior20_low": 231000.0,
       "atr_pct": 6.93,
       "atr14": 19796.44
+    },
+    {
+      "date": "2026-12-21",
+      "close": 286000.0,
+      "ma5": 294100.0,
+      "ma20": 301075.0,
+      "ma60": 295566.67,
+      "ma120": 338579.17,
+      "ma200": 354427.5,
+      "bb_upper": 332810.27,
+      "bb_mid": 301075.0,
+      "bb_lower": 269339.73,
+      "rsi14": 47.49,
+      "macd": 2704.4626,
+      "macd_signal": 4560.1899,
+      "macd_hist": -1855.7273,
+      "tenkan": 296750.0,
+      "kijun": 280750.0,
+      "cloud_a": 283375.0,
+      "cloud_b": 353000.0,
+      "volume_ratio20": 0.43,
+      "volume": 144712.0,
+      "volume_ma20": 334860.0,
+      "volume_ratio_prior20": 0.41,
+      "prior20_high": 343000.0,
+      "prior20_low": 231000.0,
+      "atr_pct": 6.69,
+      "atr14": 19132.41
     }
   ],
   "last": {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "label": "중립 / 확인 대기",
     "kind": "neutral",
     "score": -4,
@@ -10797,22 +10825,22 @@
     ],
     "averaging_down": "관망 · 반등 신호 부족",
     "entry_stage": "관망 · 반등 신호 부족",
-    "rebound_points": 0,
+    "rebound_points": 1,
     "risk_elevated": true,
     "macd_improving": false,
     "add_criteria": "반등 감시: RSI 상승·MACD 히스토그램 개선·5일선 회복 중 2개 이상. 20일선 접근·볼린저 하단 복귀 시 분할 검토. 120·200일선 아래에서는 반등 실패 위험 상승.",
-    "risk_reference": 245907,
+    "risk_reference": 247735,
     "risk_note": "종가 - 2×ATR은 변동성 참고 가격이며 손절 주문 가격을 뜻하지 않습니다.",
     "overheat": false,
     "not_advice": true,
     "fully_ready": true,
     "bottom_stage": "하락 추세 / 바닥 신호 미확인",
-    "bottom_score": 0,
+    "bottom_score": 1,
     "bottom_kind": "risk",
     "source": "네이버 금융 (일별 종가)"
   },
-  "valid_high_low": 380,
+  "valid_high_low": 381,
   "invalid_high_low_days": 0,
-  "data_days": 380,
+  "data_days": 381,
   "has_real_data": true
 }
