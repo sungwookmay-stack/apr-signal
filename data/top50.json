@@ -18788,7 +18788,7 @@
       "status": "attempt_reserved"
     }
   },
-  "status": "provider_http_error",
+  "status": "excluded_kst_day",
   "schedule": "월·수·금·토·일 07:30 KST",
   "limit": 50
 }
