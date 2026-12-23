@@ -10,12 +10,14 @@
       "EUR": "ECB official historical CSV ZIP"
     },
     "stock_last": "2026-12-22",
-    "usd_fx_last": "2026-12-21",
-    "eur_fx_last": "2026-12-21",
-    "generated_at_utc": "2026-12-22T20:28:33+00:00",
+    "usd_fx_last": "2026-12-22",
+    "eur_fx_last": "2026-12-22",
+    "generated_at_utc": "2026-12-23T02:47:19+00:00",
     "coverage_start": "2025-06-02",
     "complete": true,
-    "errors": [],
+    "errors": [
+      "해상수출 운송비용 최신 확인 실패: 관세청 최신 발표: 관세청 최신 발표 목록 확인 실패: URLError,URLError / NLIC: <urlopen error timed out> (마지막 관측 유지)"
+    ],
     "logistics_source": "관세청 공식 보도자료 · 해상수출 평균 운송비용",
     "note": "주가는 수정주가 또는 공급사 종가. USD 환산=원화 종가/당일 또는 직전 최신 USD/KRW 환율. FX는 중앙은행 참고 환율(서울외국환중개 매매기준율과 다를 수 있음)."
   },
@@ -4980,11 +4982,11 @@
       "open_krw": 286000,
       "high_krw": 288500,
       "low_krw": 280000,
-      "usdkrw": 1333.258616,
-      "eurkrw": 1427.52,
-      "fx_usd_date": "2026-12-21",
-      "fx_eur_date": "2026-12-21",
-      "close_usd": 211.5119
+      "usdkrw": 1338.877456,
+      "eurkrw": 1431.26,
+      "fx_usd_date": "2026-12-22",
+      "fx_eur_date": "2026-12-22",
+      "close_usd": 210.6242
     }
   ],
   "fx": [
@@ -6987,6 +6989,11 @@
       "date": "2026-12-21",
       "usdkrw": 1333.258616,
       "eurkrw": 1427.52
+    },
+    {
+      "date": "2026-12-22",
+      "usdkrw": 1338.877456,
+      "eurkrw": 1431.26
     }
   ],
   "logistics": {
@@ -7427,11 +7434,14 @@
     "source_url": "https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10183384&nttSnUrl=76991cfebcef4794d12db61b0037d195",
     "last_verified_month": "2026-10",
     "last_verified_at_utc": "2026-11-18T10:19:03+00:00",
-    "last_fetch_failed": false,
+    "last_fetch_failed": true,
     "history_verified_this_run": 0,
     "history_backfill_errors": [],
-    "last_checked_at_utc": "2026-12-22T03:27:46+00:00",
-    "last_fetch_errors": [],
+    "last_checked_at_utc": "2026-12-23T02:46:46+00:00",
+    "last_fetch_errors": [
+      "관세청 최신 발표: 관세청 최신 발표 목록 확인 실패: URLError,URLError",
+      "NLIC: <urlopen error timed out>"
+    ],
     "unverified_months": [
       "2025-08",
       "2026-02"

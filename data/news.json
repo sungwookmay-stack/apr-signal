@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T20:28:32+00:00",
-  "status": "이번 수집 신규 76건",
+  "updated_at": "2026-12-23T02:46:43+00:00",
+  "status": "새 기사 수집 실패 또는 결과 없음 — 이전 저장값만 유지",
   "items": [
     {
       "title": "APR sets sights on CES 2027 with new MAXTRI beauty device - The Korea Times",
@@ -59,7 +59,7 @@
       "summary_ko": "미국 People이 메디큐브 신형 적색광 피부관리 기기를 사용한 후기를 소개했습니다. 개인 체험담이며 임상적 효능이나 판매량의 증거는 아닙니다.",
       "summary_basis": "headline_only",
       "translation_status": "editorial_headline",
-      "localized_at": "2026-12-22",
+      "localized_at": "2026-12-23",
       "publisher": "People.com"
     },
     {
@@ -254,7 +254,7 @@
       "summary_ko": "미국 NBC가 메디큐브 제품 여러 개를 사용해 본 리뷰를 소개했습니다. 소비자 노출도와 리뷰이지 판매 실적을 보여주는 기사는 아닙니다.",
       "summary_basis": "headline_only",
       "translation_status": "editorial_headline",
-      "localized_at": "2026-12-22",
+      "localized_at": "2026-12-23",
       "publisher": "NBC News"
     },
     {
@@ -1454,7 +1454,7 @@
       "summary_ko": "미국 소비자 관점에서 메디큐브 부스터 프로 기기의 장단점을 살펴보는 리뷰 보도입니다. 평판과 판매량은 다르게 판단해야 합니다.",
       "summary_basis": "headline_only",
       "translation_status": "editorial_headline",
-      "localized_at": "2026-12-22",
+      "localized_at": "2026-12-23",
       "publisher": "Harper's BAZAAR"
     },
     {
@@ -2399,7 +2399,7 @@
       "summary_ko": "칠레 현지 매체가 메디큐브의 PN 스킨부스터 출시 소식과 주사형 제품의 작용 방식에 관해 소개했습니다. 매출 규모나 인허가는 기사 제목에서 확인되지 않습니다.",
       "summary_basis": "headline_only",
       "translation_status": "editorial_headline",
-      "localized_at": "2026-12-22",
+      "localized_at": "2026-12-23",
       "publisher": "DUPLOS.CL"
     },
     {
@@ -2489,7 +2489,7 @@
       "summary_ko": "메디큐브가 스킨케어에서 의료미용 분야로 사업을 확장하면서 칠레를 첫 출시 시장으로 선정했다는 현지 보도입니다. 실제 현지 판매와 재주문은 별도 확인이 필요합니다.",
       "summary_basis": "headline_only",
       "translation_status": "editorial_headline",
-      "localized_at": "2026-12-22",
+      "localized_at": "2026-12-23",
       "publisher": "FayerWayer"
     },
     {
@@ -2504,7 +2504,7 @@
       "summary_ko": "메디큐브가 스킨케어에서 의료미용 분야로 사업을 확장하면서 칠레를 첫 출시 시장으로 선정했다는 현지 보도입니다. 실제 현지 판매와 재주문은 별도 확인이 필요합니다.",
       "summary_basis": "headline_only",
       "translation_status": "editorial_headline",
-      "localized_at": "2026-12-22",
+      "localized_at": "2026-12-23",
       "publisher": "Publimetro"
     },
     {
@@ -2519,7 +2519,7 @@
       "summary_ko": "미국 NBC가 Ulta의 조기 블랙프라이데이 행사에 메디큐브가 포함됐다고 소개했습니다. 할인 행사 참여와 실제 판매액은 구분해서 봐야 합니다.",
       "summary_basis": "headline_only",
       "translation_status": "editorial_headline",
-      "localized_at": "2026-12-22",
+      "localized_at": "2026-12-23",
       "publisher": "NBC News"
     },
     {
@@ -2549,7 +2549,7 @@
       "summary_ko": "미국 뷰티 매체 Byrdie가 메디큐브의 인기 뷰티기기 사용 목적을 소개했습니다. 제품에 대한 관심 보도이며 판매량 자료는 아닙니다.",
       "summary_basis": "headline_only",
       "translation_status": "editorial_headline",
-      "localized_at": "2026-12-22",
+      "localized_at": "2026-12-23",
       "publisher": "Byrdie"
     },
     {
@@ -2579,7 +2579,7 @@
       "summary_ko": "미국 UPI가 메디큐브의 코스트코 약 400개 매장 진출을 보도했습니다. 입점 매장 수와 소비자 판매 실적은 별개입니다.",
       "summary_basis": "headline_only",
       "translation_status": "editorial_headline",
-      "localized_at": "2026-12-22",
+      "localized_at": "2026-12-23",
       "publisher": "upi"
     },
     {
@@ -2594,7 +2594,7 @@
       "summary_ko": "미국 UPI가 메디큐브의 코스트코 약 400개 매장 진출을 보도했습니다. 입점 매장 수와 소비자 판매 실적은 별개입니다.",
       "summary_basis": "headline_only",
       "translation_status": "editorial_headline",
-      "localized_at": "2026-12-22",
+      "localized_at": "2026-12-23",
       "publisher": "www.upi.com"
     },
     {
@@ -2640,7 +2640,7 @@
       "summary_ko": "미국 코스트코 입점을 통한 오프라인 유통 확대를 다룬 보도입니다. 초기 입점과 이후 재주문·판매량을 구분해서 관찰해야 합니다.",
       "summary_basis": "headline_only",
       "translation_status": "editorial_headline",
-      "localized_at": "2026-12-22"
+      "localized_at": "2026-12-23"
     },
     {
       "title": "Apr jumps as Chile launch of Medicube skin boosters signals Latin push - Chosunbiz",
@@ -2684,7 +2684,7 @@
       "summary_ko": "메디큐브 스킨케어 제품의 프라임데이 할인 정보를 소개한 기사입니다. 할인율과 실제 판매량은 별도 확인이 필요합니다.",
       "summary_basis": "headline_only",
       "translation_status": "editorial_headline",
-      "localized_at": "2026-12-22",
+      "localized_at": "2026-12-23",
       "publisher": "The Independent"
     },
     {
@@ -2706,13 +2706,13 @@
   "korean_digest": {
     "method": "curated headline + free machine translation; article body not accessed",
     "headline_only": true,
-    "localized": 14,
+    "localized": 12,
     "editorial": 12,
-    "new_or_native": 2,
+    "new_or_native": 0,
     "pending": 0,
-    "free_translation_chars_reserved_today": 128,
+    "free_translation_chars_reserved_today": 0,
     "free_translation_chars_daily_cap": 4000,
-    "free_translation_chars_reserved_24h": 304,
+    "free_translation_chars_reserved_24h": 128,
     "skipped_quota": 0,
     "errors": []
   },
