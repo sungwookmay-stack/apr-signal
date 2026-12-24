@@ -10,9 +10,9 @@
       "EUR": "ECB official historical CSV ZIP"
     },
     "stock_last": "2026-12-23",
-    "usd_fx_last": "2026-12-22",
-    "eur_fx_last": "2026-12-22",
-    "generated_at_utc": "2026-12-23T20:03:03+00:00",
+    "usd_fx_last": "2026-12-23",
+    "eur_fx_last": "2026-12-23",
+    "generated_at_utc": "2026-12-24T02:53:06+00:00",
     "coverage_start": "2025-06-02",
     "complete": true,
     "errors": [],
@@ -4993,11 +4993,11 @@
       "open_krw": 284500,
       "high_krw": 303000,
       "low_krw": 279500,
-      "usdkrw": 1338.877456,
-      "eurkrw": 1431.26,
-      "fx_usd_date": "2026-12-22",
-      "fx_eur_date": "2026-12-22",
-      "close_usd": 222.2011
+      "usdkrw": 1338.696385,
+      "eurkrw": 1429.46,
+      "fx_usd_date": "2026-12-23",
+      "fx_eur_date": "2026-12-23",
+      "close_usd": 222.2311
     }
   ],
   "fx": [
@@ -7005,6 +7005,11 @@
       "date": "2026-12-22",
       "usdkrw": 1338.877456,
       "eurkrw": 1431.26
+    },
+    {
+      "date": "2026-12-23",
+      "usdkrw": 1338.696385,
+      "eurkrw": 1429.46
     }
   ],
   "logistics": {
@@ -7445,19 +7450,16 @@
     "source_url": "https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10183384&nttSnUrl=76991cfebcef4794d12db61b0037d195",
     "last_verified_month": "2026-10",
     "last_verified_at_utc": "2026-11-18T10:19:03+00:00",
-    "last_fetch_failed": true,
+    "last_fetch_failed": false,
     "history_verified_this_run": 0,
     "history_backfill_errors": [],
-    "last_checked_at_utc": "2026-12-23T02:46:46+00:00",
-    "last_fetch_errors": [
-      "관세청 최신 발표: 관세청 최신 발표 목록 확인 실패: URLError,URLError",
-      "NLIC: <urlopen error timed out>"
-    ],
+    "last_checked_at_utc": "2026-12-24T02:52:53+00:00",
+    "last_fetch_errors": [],
     "unverified_months": [
       "2025-08",
       "2026-02"
     ],
-    "last_successful_check_utc": "2026-12-22T03:27:46+00:00",
+    "last_successful_check_utc": "2026-12-24T02:52:53+00:00",
     "verification_method": "official_release_web_content_review",
     "publication_date": "2026-11-16"
   }
