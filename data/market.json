@@ -10,9 +10,9 @@
       "EUR": "ECB official historical CSV ZIP"
     },
     "stock_last": "2026-12-28",
-    "usd_fx_last": "2026-12-24",
-    "eur_fx_last": "2026-12-24",
-    "generated_at_utc": "2026-12-28T23:54:05+00:00",
+    "usd_fx_last": "2026-12-28",
+    "eur_fx_last": "2026-12-28",
+    "generated_at_utc": "2026-12-29T04:21:28+00:00",
     "coverage_start": "2025-06-02",
     "complete": true,
     "errors": [],
@@ -5019,11 +5019,11 @@
       "open_krw": 282500,
       "high_krw": 287500,
       "low_krw": 279500,
-      "usdkrw": 1334.754558,
-      "eurkrw": 1427.52,
-      "fx_usd_date": "2026-12-24",
-      "fx_eur_date": "2026-12-24",
-      "close_usd": 210.151
+      "usdkrw": 1339.402454,
+      "eurkrw": 1430.08,
+      "fx_usd_date": "2026-12-28",
+      "fx_eur_date": "2026-12-28",
+      "close_usd": 209.4217
     }
   ],
   "fx": [
@@ -7041,6 +7041,11 @@
       "date": "2026-12-24",
       "usdkrw": 1334.754558,
       "eurkrw": 1427.52
+    },
+    {
+      "date": "2026-12-28",
+      "usdkrw": 1339.402454,
+      "eurkrw": 1430.08
     }
   ],
   "logistics": {
@@ -7484,13 +7489,13 @@
     "last_fetch_failed": false,
     "history_verified_this_run": 0,
     "history_backfill_errors": [],
-    "last_checked_at_utc": "2026-12-28T02:17:45+00:00",
+    "last_checked_at_utc": "2026-12-29T04:21:18+00:00",
     "last_fetch_errors": [],
     "unverified_months": [
       "2025-08",
       "2026-02"
     ],
-    "last_successful_check_utc": "2026-12-28T02:17:45+00:00",
+    "last_successful_check_utc": "2026-12-29T04:21:18+00:00",
     "verification_method": "official_release_web_content_review",
     "publication_date": "2026-11-16"
   }

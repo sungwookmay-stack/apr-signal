@@ -27775,7 +27775,7 @@
       "elapsed_seconds": 49.93
     }
   },
-  "status": "complete",
+  "status": "excluded_kst_day",
   "schedule": "월·수·금·토·일 07:30 KST",
   "limit": 50
 }
