@@ -1,7 +1,7 @@
 {
   "attempts_by_month": {
     "2026-11": 133,
-    "2026-12": 120
+    "2026-12": 132
   },
   "attempts_by_day": {
     "2026-11-12": [
@@ -288,6 +288,20 @@
       "BR"
     ],
     "2026-12-28": [
+      "US",
+      "GB",
+      "DE",
+      "FR",
+      "IT",
+      "ES",
+      "CA",
+      "JP",
+      "AE",
+      "SA",
+      "EG",
+      "BR"
+    ],
+    "2026-12-30": [
       "US",
       "GB",
       "DE",
@@ -3450,64 +3464,52 @@
   },
   "latest_checks": {
     "US": {
-      "checked_at_utc": "2026-12-28T02:18:48.315245+00:00",
-      "status": "complete_50",
-      "elapsed_seconds": 23.98
+      "checked_at_utc": "2026-12-30T02:56:42.687015+00:00",
+      "status": "attempt_reserved"
     },
     "GB": {
-      "checked_at_utc": "2026-12-28T02:18:48.315245+00:00",
-      "status": "complete_50",
-      "elapsed_seconds": 26.1
+      "checked_at_utc": "2026-12-30T02:56:42.687015+00:00",
+      "status": "attempt_reserved"
     },
     "DE": {
-      "checked_at_utc": "2026-12-28T02:18:48.315245+00:00",
-      "status": "complete_50",
-      "elapsed_seconds": 29.59
+      "checked_at_utc": "2026-12-30T02:56:42.687015+00:00",
+      "status": "attempt_reserved"
     },
     "FR": {
-      "checked_at_utc": "2026-12-28T02:18:48.315245+00:00",
-      "status": "complete_50",
-      "elapsed_seconds": 53.37
+      "checked_at_utc": "2026-12-30T02:56:42.687015+00:00",
+      "status": "attempt_reserved"
     },
     "IT": {
-      "checked_at_utc": "2026-12-28T02:18:48.315245+00:00",
-      "status": "complete_50",
-      "elapsed_seconds": 54.54
+      "checked_at_utc": "2026-12-30T02:56:42.687015+00:00",
+      "status": "attempt_reserved"
     },
     "ES": {
-      "checked_at_utc": "2026-12-28T02:18:48.315245+00:00",
-      "status": "complete_50",
-      "elapsed_seconds": 57.49
+      "checked_at_utc": "2026-12-30T02:56:42.687015+00:00",
+      "status": "attempt_reserved"
     },
     "CA": {
-      "checked_at_utc": "2026-12-28T02:18:48.315245+00:00",
-      "status": "complete_50",
-      "elapsed_seconds": 23.57
+      "checked_at_utc": "2026-12-30T02:56:42.687015+00:00",
+      "status": "attempt_reserved"
     },
     "JP": {
-      "checked_at_utc": "2026-12-28T02:18:48.315245+00:00",
-      "status": "complete_50",
-      "elapsed_seconds": 24.13
+      "checked_at_utc": "2026-12-30T02:56:42.687015+00:00",
+      "status": "attempt_reserved"
     },
     "AE": {
-      "checked_at_utc": "2026-12-28T02:18:48.315245+00:00",
-      "status": "complete_50",
-      "elapsed_seconds": 22.85
+      "checked_at_utc": "2026-12-30T02:56:42.687015+00:00",
+      "status": "attempt_reserved"
     },
     "SA": {
-      "checked_at_utc": "2026-12-28T02:18:48.315245+00:00",
-      "status": "complete_50",
-      "elapsed_seconds": 21.51
+      "checked_at_utc": "2026-12-30T02:56:42.687015+00:00",
+      "status": "attempt_reserved"
     },
     "EG": {
-      "checked_at_utc": "2026-12-28T02:18:48.315245+00:00",
-      "status": "complete_50",
-      "elapsed_seconds": 23.88
+      "checked_at_utc": "2026-12-30T02:56:42.687015+00:00",
+      "status": "attempt_reserved"
     },
     "BR": {
-      "checked_at_utc": "2026-12-28T02:18:48.315245+00:00",
-      "status": "complete_50",
-      "elapsed_seconds": 49.93
+      "checked_at_utc": "2026-12-30T02:56:42.687015+00:00",
+      "status": "attempt_reserved"
     }
   },
   "consumed_initial_runs": [
