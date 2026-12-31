@@ -1,10 +1,14 @@
 {
   "day": "2026-12-31",
-  "reserved_chars": 58,
-  "calls": 1,
+  "reserved_chars": 116,
+  "calls": 2,
   "events": [
     {
       "at_utc": "2026-12-31T02:56:58+00:00",
+      "chars": 58
+    },
+    {
+      "at_utc": "2026-12-31T20:58:42+00:00",
       "chars": 58
     }
   ]
